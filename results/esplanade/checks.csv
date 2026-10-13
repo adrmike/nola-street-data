@@ -1,0 +1,137 @@
+layer,objectid,recorded_ft,lidar_ft,lidar_minus_recorded,n_pts,street
+manhole_rim,2321,0.58002883,0.085,-0.495,7,
+manhole_rim,3407,1.38153546,0.63,-0.752,11,
+manhole_rim,3982,0.5043802,-0.054,-0.559,8,
+manhole_rim,6939,0.75859738,0.545,-0.214,10,
+manhole_rim,8352,0.36540789,0.338,-0.027,7,
+manhole_rim,8909,0.33354033,0.289,-0.045,7,
+manhole_rim,9580,0.21890614,-0.246,-0.465,7,
+manhole_rim,11408,1.16584348,0.958,-0.208,5,
+manhole_rim,12689,1.45975144,1.175,-0.285,7,
+manhole_rim,13145,1.05876461,0.364,-0.695,7,
+manhole_rim,13490,0.48159329,0.085,-0.396,7,
+manhole_rim,14356,1.48347648,0.912,-0.571,8,
+manhole_rim,15076,1.28719457,1.191,-0.096,7,
+manhole_rim,15889,0.48251059,0.115,-0.368,11,
+manhole_rim,18574,0.83521746,0.443,-0.392,6,
+manhole_rim,19184,0.81306322,0.344,-0.469,13,
+manhole_rim,19952,1.12521038,0.781,-0.344,6,
+manhole_rim,20810,0.92253215,0.174,-0.749,8,
+manhole_rim,20941,1.36856644,0.856,-0.512,8,
+manhole_rim,21525,0.51121787,0.11,-0.401,10,
+manhole_rim,21670,0.54143992,-0.322,-0.863,8,
+manhole_rim,21761,0.98346541,0.272,-0.711,7,
+manhole_rim,21820,0.26686172,-0.138,-0.405,6,
+manhole_rim,23510,0.74476103,0.233,-0.512,9,
+manhole_rim,27348,0.54823185,0.226,-0.322,7,
+manhole_rim,27937,0.22953536,-0.167,-0.397,5,
+manhole_rim,27993,0.26141745,-0.131,-0.393,7,
+manhole_rim,28107,0.96370453,0.364,-0.6,10,
+manhole_rim,28628,0.33293245,0.105,-0.228,7,
+manhole_rim,28854,0.45891587,0.154,-0.305,10,
+manhole_rim,29100,0.76460371,0.066,-0.699,8,
+manhole_rim,29385,1.30952044,1.004,-0.306,11,
+manhole_rim,29916,0.08185109,-0.604,-0.686,8,
+manhole_rim,30694,0.71584276,0.427,-0.289,8,
+manhole_rim,30758,1.12377152,0.741,-0.382,7,
+manhole_rim,31931,-0.0545472,-0.756,-0.702,6,
+manhole_rim,32454,0.47276489,0.066,-0.407,7,
+manhole_rim,33699,0.08346645,0.098,0.015,7,
+manhole_rim,34882,0.1829394,-0.016,-0.199,7,
+manhole_rim,35081,0.41668968,0.023,-0.394,6,
+manhole_rim,35448,0.58015279,-0.03,-0.61,8,
+manhole_rim,35882,-0.0403001,-0.41,-0.37,5,
+manhole_rim,36266,1.0,0.564,-0.436,6,
+manhole_rim,36323,0.53678522,0.098,-0.438,6,
+manhole_rim,36444,0.49282851,0.217,-0.276,8,
+manhole_rim,36557,0.03537947,0.19,0.155,8,
+manhole_rim,37002,0.5527512,0.241,-0.312,6,
+manhole_rim,37693,0.5686859,0.187,-0.382,6,
+manhole_rim,38989,0.320706,-0.197,-0.518,8,
+manhole_rim,39196,-0.35380034,-0.592,-0.238,6,
+manhole_rim,41890,0.0960751,-0.707,-0.803,6,
+manhole_rim,42010,1.37945739,0.719,-0.661,10,
+manhole_rim,42464,0.7348682,0.509,-0.226,5,
+manhole_rim,43958,0.00877018,-0.535,-0.544,9,
+manhole_rim,44188,0.58135272,0.267,-0.314,6,
+manhole_rim,44389,-0.56909279,-1.104,-0.535,8,
+manhole_rim,45436,1.50812967,1.184,-0.324,9,
+manhole_rim,46245,0.68948722,0.259,-0.43,10,
+manhole_rim,47655,0.45942228,0.187,-0.272,7,
+manhole_rim,47821,0.01016421,-0.167,-0.177,9,
+catch_basin,291,-0.4,0.338,0.738,10,Esplanade Avenue
+catch_basin,1305,-0.7,-0.568,0.132,10,North Roman Street
+catch_basin,6697,0.1,0.233,0.133,6,Bayou Road
+catch_basin,7505,0.3,0.203,-0.097,8,Bayou Road
+catch_basin,10023,-0.6,-0.925,-0.325,13,Barracks Street
+catch_basin,11864,-0.5,-0.528,-0.028,9,North Prieur Street
+catch_basin,12909,0.3,0.279,-0.021,15,Barracks Street
+catch_basin,14400,-0.5,-0.755,-0.255,8,Barracks Street
+catch_basin,16131,-0.7,-0.285,0.415,7,North Prieur Street
+catch_basin,17004,-0.2,-0.184,0.016,12,North Roman Street
+catch_basin,18113,2.7,-0.81,-3.51,9,Barracks Street
+catch_basin,19977,-1.3,-1.07,0.23,9,Governor Nicholls Street
+catch_basin,20142,-1.0,-0.781,0.219,10,North Galvez Street
+catch_basin,20858,-0.5,-0.312,0.188,9,North Galvez Street
+catch_basin,22733,0.1,0.082,-0.018,9,North Roman Street
+catch_basin,24535,-0.2,-0.21,-0.01,7,North Prieur Street
+catch_basin,24905,-0.9,-0.659,0.241,13,North Galvez Street
+catch_basin,25050,0.1,0.138,0.038,6,Esplanade Avenue
+catch_basin,25587,0.3,0.272,-0.028,10,North Johnson Street
+catch_basin,25606,-0.2,0.003,0.203,7,Esplanade Avenue
+catch_basin,26157,-0.1,0.299,0.399,9,North Prieur Street
+catch_basin,26404,-0.6,-0.407,0.193,11,Barracks Street
+catch_basin,28713,0.3,0.079,-0.221,5,Esplanade Avenue
+catch_basin,29134,-0.8,-0.738,0.062,6,Columbus Street
+catch_basin,29619,-1.1,-1.184,-0.084,7,Ursulines Avenue
+catch_basin,31658,-0.1,0.033,0.133,10,Kerlerec Street
+catch_basin,31850,-0.1,-0.084,0.016,12,Kerlerec Street
+catch_basin,32891,0.2,-0.18,-0.38,5,North Prieur Street
+catch_basin,33371,-1.6,-1.486,0.114,6,Ursulines Avenue
+catch_basin,39057,-0.9,-0.21,0.69,13,North Prieur Street
+catch_basin,40246,-0.5,-0.525,-0.025,13,Barracks Street
+catch_basin,41795,-0.7,-0.436,0.264,7,Columbus Street
+catch_basin,42417,0.5,0.495,-0.005,11,Esplanade Avenue
+catch_basin,43314,-0.2,-0.312,-0.112,9,North Roman Street
+catch_basin,43960,0.4,0.328,-0.072,5,North Prieur Street
+catch_basin,44108,-0.4,-0.322,0.078,6,Barracks Street
+catch_basin,44426,0.1,0.087,-0.013,6,North Roman Street
+catch_basin,44575,-0.3,-0.167,0.133,11,Kerlerec Street
+catch_basin,44976,-1.4,-0.276,1.124,10,North Prieur Street
+catch_basin,46410,-1.7,-1.621,0.079,10,Governor Nicholls Street
+catch_basin,47384,-0.1,-0.2,-0.1,6,Kerlerec Street
+catch_basin,49869,-0.9,-0.558,0.342,6,Columbus Street
+catch_basin,50135,-0.3,-0.069,0.231,9,North Johnson Street
+catch_basin,52067,-0.4,-0.381,0.019,8,North Prieur Street
+catch_basin,52086,-1.0,-0.666,0.334,9,North Johnson Street
+catch_basin,52120,0.4,0.115,-0.285,7,Bayou Road
+catch_basin,52535,-0.3,-0.113,0.187,8,Kerlerec Street
+catch_basin,52573,-0.3,0.008,0.308,6,North Prieur Street
+catch_basin,52617,-1.8,-1.567,0.233,8,Governor Nicholls Street
+catch_basin,58324,-0.4,-0.187,0.213,6,Esplanade Avenue
+catch_basin,59849,-0.9,-0.522,0.378,7,Barracks Street
+catch_basin,60549,-1.5,-1.512,-0.012,8,Governor Nicholls Street
+catch_basin,60987,-0.1,-0.156,-0.056,10,Barracks Street
+catch_basin,64105,-0.5,-0.285,0.215,8,Barracks Street
+catch_basin,66084,-0.3,-0.381,-0.081,13,Barracks Street
+catch_basin,66757,-0.4,0.259,0.659,5,North Roman Street
+catch_basin,67528,-0.1,-0.113,-0.013,10,Kerlerec Street
+catch_basin,67604,0.1,0.361,0.261,12,Bayou Road
+catch_basin,67676,-0.5,-0.223,0.277,5,Esplanade Avenue
+catch_basin,68999,0.8,-0.039,-0.839,7,Barracks Street
+catch_basin,70712,-0.4,-0.203,0.197,8,Barracks Street
+catch_basin,71093,-0.3,-0.371,-0.071,8,North Johnson Street
+catch_basin,71571,-0.1,0.026,0.126,10,Bayou Road
+catch_basin,72608,-0.8,-0.764,0.036,7,Esplanade Avenue
+catch_basin,72640,-0.1,-0.377,-0.277,6,Barracks Street
+catch_basin,73365,-1.1,-0.965,0.135,5,Columbus Street
+catch_basin,74510,0.3,0.236,-0.064,10,Esplanade Avenue
+catch_basin,74976,-1.0,-1.017,-0.017,6,Columbus Street
+catch_basin,75143,-0.5,-0.661,-0.161,8,Barracks Street
+catch_basin,76455,-1.1,-0.089,1.011,13,Barracks Street
+catch_basin,77111,-1.8,-1.667,0.133,9,Governor Nicholls Street
+catch_basin,78621,-0.6,-0.656,-0.056,9,Barracks Street
+catch_basin,79037,-0.4,-0.643,-0.243,11,Barracks Street
+catch_basin,80444,-1.3,-0.702,0.598,7,Columbus Street
+catch_basin,81399,-1.5,-1.079,0.421,7,North Prieur Street
+catch_basin,81551,-1.0,-0.607,0.393,11,Columbus Street

@@ -1,0 +1,31 @@
+ground points: 264,730  over 1500 x 1490 ft
+bridge deck points: 0
+manholes: 124  catch basins: 137  curb features: 1
+
+A/B. recorded vs lidar ground (lidar minus recorded):
+  manhole rims : n=70  median -0.24 ft  robust sd 0.22 ft  | share > 0: 19%
+  catch basins : n=57  median +0.94 ft  robust sd 1.00 ft  | share > 0: 93%
+  catch basins off by >5 ft (bad records): 3
+  catch basins 2.5-7 ft below lidar (invert-like): 17  by street (invert-like / checked): Camp Street 7/10, Poydras Street 6/10, Magazine Street 3/8, Saint Charles Avenue 1/22
+
+C. gutter profiles along mapped curb lines:
+  profiles: 39  stations with data: 2312
+  station noise (robust sd about a 30 ft running median): 0.044 ft
+  typical along-curb grade over 30 ft: 0.34%  (= 0.10 ft of fall per 30 ft)
+
+D. are inlets at low points? (median of 15-40 ft either side minus at-inlet; >0 = inlet is low)
+  inlets  : n=28  median +0.11 ft  robust sd 0.15 ft  | share > 0: 75%
+  control : n=14  median +0.03 ft  robust sd 0.12 ft  | share > 0: 64%
+  inlet minus control median: +0.09 ft
+
+E. inlet locations vs mapped curb lines (plausibility, not ground truth):
+  inlets: 137  median distance to curb line: 0.9 ft
+  within 3 ft: 88%  | 3-10 ft: 7%  | over 10 ft: 4%
+  inlet pairs closer than 3 ft (likely duplicates): 0
+  bridge deck within 10 ft: 0 inlets, 0 of the 6 over 10 ft from a curb line
+  by type (n, median ft to curb line, n over 10 ft, n with Elevation >5 ft off lidar, n with deck within 10 ft):
+    Vertical No. 1 Grate(11.5x55)    80     0.9     0     2     0
+    Mountable                        51     1.0     6     1     0
+    Drop Inlet (24x30)                3     0.3     0     0     0
+    (null)                            2     3.7     0     0     0
+                                      1     1.4     0     0     0

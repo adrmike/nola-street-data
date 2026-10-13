@@ -1,0 +1,67 @@
+120 random 250 m tiles (seed 1) of 2920 with >= 5 manholes
+offsets are lidar ground minus recorded, ft; bridge-deck basins and |offset| >= 5 ft excluded
+
+all records: rims n=1937 median -0.31 robust sd 0.37 | basins n=2799 median +0.24 robust sd 0.37
+basins with lidar ground: 2828; on bridge deck: 29; invert-like (2.5-7 ft below lidar, not on deck): 1
+tiles with >= 3 of each: 118
+  per-tile rim median:    median -0.30  p10 -0.78  p90 +0.12
+  per-tile basin median:  median +0.22  p10 -0.18  p90 +0.56
+  per-tile rim - basin:   median -0.54  p10 -0.86  p90 -0.25
+  correlation of per-tile rim and basin medians: r = 0.76
+
+  west of lon -90.03   tiles  76  rim -0.35  basin +0.21  rim-basin -0.57
+  east of lon -90.03   tiles  42  rim -0.12  basin +0.33  rim-basin -0.47
+
+by neighborhood (tiles with >= 3 of each; neighborhood = most common among the tile's basins):
+  LITTLE WOODS                   tiles  9  rim +0.06  basin +0.48
+  OLD AURORA                     tiles  6  rim +0.05  basin +0.37
+  LOWER NINTH WARD               tiles  5  rim -0.65  basin +0.26
+  CENTRAL CITY                   tiles  5  rim -0.15  basin +0.22
+  MILNEBURG                      tiles  4  rim -0.51  basin +0.25
+  READ BLVD EAST                 tiles  4  rim +0.26  basin +0.51
+  DILLARD                        tiles  4  rim -0.33  basin +0.30
+  LOWER GARDEN DISTRICT          tiles  4  rim -0.14  basin +0.15
+  GENTILLY TERRACE               tiles  4  rim -0.62  basin +0.18
+  LAKEVIEW                       tiles  4  rim -0.31  basin +0.32
+  AUDUBON                        tiles  4  rim -0.32  basin +0.30
+  TALL TIMBERS - BRECHTEL        tiles  3  rim -0.92  basin -0.18
+  PLUM ORCHARD                   tiles  3  rim -0.33  basin +0.12
+  SEVENTH WARD                   tiles  3  rim -0.18  basin +0.30
+  WEST LAKE FOREST               tiles  3  rim +0.10  basin +0.43
+  UPTOWN                         tiles  3  rim -0.14  basin +0.45
+  TREME - LAFITTE                tiles  2  rim -0.57  basin +0.12
+  HOLLYGROVE                     tiles  2  rim -0.41  basin +0.27
+  MID-CITY                       tiles  2  rim -0.38  basin +0.02
+  FILMORE                        tiles  2  rim -0.56  basin +0.24
+  PINES VILLAGE                  tiles  2  rim -0.94  basin -0.21
+  FRENCH QUARTER                 tiles  2  rim -0.19  basin +0.34
+  ST. CLAUDE                     tiles  2  rim -0.62  basin -0.17
+  CITY PARK                      tiles  2  rim -0.04  basin +0.26
+  IRISH CHANNEL                  tiles  2  rim -0.38  basin +0.20
+  CENTRAL BUSINESS DISTRICT      tiles  2  rim -0.19  basin +0.27
+  WEST RIVERSIDE                 tiles  2  rim -0.49  basin +0.19
+  ST. BERNARD AREA               tiles  2  rim -0.37  basin +0.17
+  GENTILLY WOODS                 tiles  2  rim -0.69  basin -0.23
+  VILLAGE DE LEST                tiles  2  rim -0.03  basin +0.44
+  NEW AURORA - ENGLISH TURN      tiles  1  rim +0.69  basin +1.36
+  MILAN                          tiles  1  rim -0.35  basin +0.12
+  B. W. COOPER                   tiles  1  rim -0.24  basin +0.27
+  ALGIERS POINT                  tiles  1  rim -0.81  basin +0.08
+  BEHRMAN                        tiles  1  rim -0.36  basin +0.18
+  FAIRGROUNDS                    tiles  1  rim -0.32  basin +0.21
+  FISCHER DEV                    tiles  1  rim -0.62  basin -0.25
+  BROADMOOR                      tiles  1  rim -0.31  basin +0.05
+  U.S. NAVAL BASE                tiles  1  rim -0.75  basin -0.15
+  ST. ROCH                       tiles  1  rim -0.91  basin -0.19
+  TOURO                          tiles  1  rim -0.25  basin +0.36
+  DESIRE AREA                    tiles  1  rim -0.36  basin -0.18
+  VIAVANT - VENETIAN ISLES       tiles  1  rim -0.69  basin -0.36
+  READ BLVD WEST                 tiles  1  rim +0.34  basin +0.73
+  LAKEWOOD                       tiles  1  rim -0.33  basin +0.42
+  TULANE - GRAVIER               tiles  1  rim -0.19  basin +0.26
+  NAVARRE                        tiles  1  rim -0.35  basin +0.22
+  WEST END                       tiles  1  rim -0.37  basin +0.32
+  LEONIDAS                       tiles  1  rim -0.35  basin +0.08
+  EAST RIVERSIDE                 tiles  1  rim -0.25  basin +0.37
+  LAKE TERRACE & OAKS            tiles  1  rim -0.80  basin +0.08
+  MARLYVILLE - FONTAINEBLEAU     tiles  1  rim -0.02  basin +0.24

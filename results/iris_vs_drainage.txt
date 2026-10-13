@@ -1,0 +1,36 @@
+as of 2026-10-13 20:12 UTC
+records: Drainage/0 81,602  Iris/0 80,553
+  Drainage/0   GISID null/blank: 0  records sharing a GISID: 0
+  Iris/0       GISID null/blank: 0  records sharing a GISID: 0
+  GISIDs unique in both and matched: 80,553
+  GISIDs only in Drainage/0: 1,049  only in Iris/0: 0
+
+== matched records: position (ft, state plane)
+  Drainage shape vs Iris shape                   n=80,553  median +0.00  p05 +0.00  p95 +0.00  max|.| 4.59
+  identical position (< 0.01 ft)                 80,511
+  over 3 ft apart                                2
+  Iris X,Y attributes vs Iris shape              n=80,552  median +0.00  p05 +0.00  p95 +3723293.69  max|.| 3771686.16
+
+== matched records: Iris Z minus Drainage Elevation (ft)
+  all with both populated                        n=71,020  median +0.00  p05 -0.04  p95 +0.05  max|.| 0.22
+  equal to 0.01 ft                               15,488 of 71,020
+  equal to 0.1 ft                                71,019 of 71,020
+  CMID present                                   n=71,020  median +0.00  p05 -0.04  p95 +0.05  max|.| 0.22
+  CMID null                                      n=0
+  Iris Z populated, Drainage Elevation not       319
+  Drainage Elevation populated, Iris Z not       0
+
+== +20 ft tail
+  Drainage Elevation > 20: 803  Iris Z > 20: 804
+  matched GISIDs: in both tails 803  Drainage tail only 0  Iris tail only 1
+  Iris tail with CMID present: 804
+
+== Iris Cyclomedia fields
+  CMID present: 71,380 of 80,553
+  CMrecordedat by month (CMID present / absent):
+    '18991230'                   0    9,172
+    2023-01                 20,362        0
+    2023-02                 28,455        0
+    2023-03                 22,540        0
+    2023-04                     23        0
+    None                         0        1

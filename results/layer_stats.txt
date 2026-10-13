@@ -1,0 +1,121 @@
+as of 2026-10-13 20:53 UTC
+source https://maps.nola.gov/server/rest/services/OpenGov/OpenGov_Drainage/MapServer
+
+== Catch basins (layer 0)
+  records                                       81,602
+  Elevation populated (not null, not 0)         71,053   87.1%
+  Elevation null                                    83    0.1%
+  Elevation = 0                                 10,466   12.8%
+  Elevation_unit populated                           0    0.0%
+  Installed populated                               43    0.1%
+  created_user populated                            43    0.1%
+  created_date range                           2026-09-05 01:17 UTC .. 2026-09-05 01:17 UTC  (null on 81,559)
+  last_edited_date range                       2026-09-04 23:09 UTC .. 2026-09-05 07:08 UTC  (null on 0)
+  Elevation < -25 ft                                 0    0.0%
+  Elevation > 20 ft (the tail), share of populated     803    1.1%
+  tail Elevation min / max / mean / sd (ft)    20.1 / 67.4 / 30.4 / 10.6
+  tail created_user populated                        0    0.0%
+  tail Installed populated                           0    0.0%
+  created_date range                           null .. null  (null on 803)
+  last_edited_date range                       2026-09-05 00:21 UTC .. 2026-09-05 01:17 UTC  (null on 0)
+
+-- CatchBasinType: citywide, in tail, share of the type that is in the tail
+  Vertical No. 1 Grate(11.5x55)                 52,119     18    0.0%
+  Mountable                                     21,908    202    0.9%
+  Vertical (DOTD)                                4,307    169    3.9%
+  Drop Inlet (DOTD)                              1,666    414   24.8%
+  (null)                                         1,281      0    0.0%
+  Drop Inlet (24x30)                               256      0    0.0%
+  (blank)                                           61      0    0.0%
+  Drop Inlet (Special)                               2      0    0.0%
+  Open Grate Manhole                                 1      0    0.0%
+  Rollover                                           1      0    0.0%
+  DOTD types, share of all records               5,973    7.3%
+  DOTD types, share of tail                        583   72.6%
+
+-- Street, tail records (top 20)
+  (null)                                           181
+  South Claiborne Avenue                           132
+  North Claiborne Avenue                            70
+  South Broad Street                                42
+  Poydras Street                                    27
+  Lafayette Street                                  25
+  Earhart Boulevard                                 24
+  Florida Avenue                                    21
+  Almonaster Avenue                                 20
+  Tulane Avenue                                     15
+  Chef Menteur Highway                              13
+  Canal Street                                      13
+  Chef Menteur Hwy                                  12
+  Howard Avenue                                     11
+  Hope Street                                       11
+  Bolivar Street                                    10
+  Constitution Place                                10
+  South Galvez Street                               10
+  Old Gentilly Road                                  8
+  Elysian Fields Avenue                              8
+
+-- Neighborhood, tail records (top 10)
+  TULANE - GRAVIER                                 255
+  B. W. COOPER                                     100
+  DESIRE AREA                                       78
+  ST. ROCH                                          56
+  TREME - LAFITTE                                   47
+  CENTRAL BUSINESS DISTRICT                         41
+  GERT TOWN                                         33
+  LITTLE WOODS                                      31
+  VIAVANT - VENETIAN ISLES                          31
+  PINES VILLAGE                                     20
+  top 6 neighborhoods, share of tail               577   71.9%
+
+== Manholes (layer 1)
+  records                                       48,317
+  RimEl_Ft populated (not null, not 0)          48,307  100.0%
+  RimEl_Ft min / max (ft)                      -100.00 / 20.14
+  RimEl_Ft < -25 ft                                 93    0.2%
+  RimEl_Ft = -100 ft                                93    0.2%
+  created_user populated                             0    0.0%
+  created_date range                           null .. null  (null on 48,317)
+  last_edited_date range                       2025-09-06 18:33 UTC .. 2025-12-02 19:14 UTC  (null on 48,315)
+
+== Drain lines (layer 2)
+  records                                       72,959
+  HEIGHT populated (not null, not 0)            70,315   96.4%
+  WIDTH populated (not null, not 0)              3,392    4.6%
+  most common HEIGHT values (value, n)         [(10.0, 16661), (15.0, 14006), (18.0, 10048), (12.0, 8073), (21.0, 6331), (24.0, 6101), (30.0, 1839), (36.0, 1769), (27.0, 1641), (42.0, 519)]
+  invert or elevation fields                   none
+  all fields                                   OBJECTID, FROM_NODE, TO_NODE, TYPE, PROFILE, HEIGHT, WIDTH, LENGTH, UPSTREAM, SYSTEM, Label, PIPEID, NODEID, GISID, DPWZONE, BASIN, JIDSTLAB, CD2015x, CD2025x, Shape, Shape.STLength(), created_user, created_date, last_edited_user, last_edited_date, GlobalID
+  created_date range                           null .. null  (null on 72,959)
+  last_edited_date range                       null .. null  (null on 72,959)
+
+== OpenGovAssets_Iris vs OpenGov_Drainage (count, sum of a numeric field, OBJECTID range)
+  OpenGov_Drainage/1                           n=48,317  sum(RimEl_Ft)=-66231.17  OBJECTID 1..48317
+  OpenGovAssets_Iris/1                         n=48,317  sum(RimEl_Ft)=-66231.17  OBJECTID 1..48317
+  OpenGov_Drainage/2                           n=72,959  sum(HEIGHT)=1313826.04  OBJECTID 1..72959
+  OpenGovAssets_Iris/4                         n=72,960  sum(HEIGHT)=1313836.04  OBJECTID 1..72960
+  Iris/0 catch basins records                   80,553
+  Z populated (not null, not 0)                 71,339   88.6%
+  CMID populated                                71,380   88.6%
+  CMssurl populated                             71,380   88.6%
+  Z > 20 ft                                        804    1.0%
+
+== Pavement segments (https://maps.nola.gov/server/rest/services/OpenGov/OpenGov_Pavement/MapServer)
+  records                                       25,129
+  Width populated (not null, not 0)             19,062   75.9%
+  RightOfWayWidth populated (not null, not 0)   19,073   75.9%
+  NumberofLanes populated (not null, not 0)          0    0.0%
+  SpeedZone populated (not null, not 0)              0    0.0%
+  CurrentInspectionOCI populated (not null, not 0)       0    0.0%
+  EstimatedOCI populated (not null, not 0)           0    0.0%
+  Jurisdiction populated                             0    0.0%
+  FunctionalClassification = 'None' (string)    17,148   68.2%
+  Width / RightOfWayWidth range (ft)           8-76 / 12-160
+  Width_unit values                            [('ft', 25129)]
+  FunctionalClassification                     [('None', 17148), ('Minor Arterial', 3076), ('Major Collector', 2444), ('Principal Arterial', 1233), ('Interstate', 540), ('Minor Collector', 494), ('', 186), ('X', 8)]
+  created_date range                           null .. null  (null on 25,129)
+  last_edited_date range                       2026-07-06 23:29 UTC .. 2026-10-13 15:21 UTC  (null on 0)
+
+== Edge of Pavement polygon (https://maps.nola.gov/server/rest/services/Basemap/Vector_Basemap/FeatureServer/2)
+  layer name                                   Edge of payment
+  records                                           14
+  editingInfo.lastEditDate                     null

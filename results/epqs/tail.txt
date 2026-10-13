@@ -1,0 +1,44 @@
+
+== TAIL: catch basins above +20 ft (n=40) ==
+     12657  value=  30.60  lidar_ground=  -0.46  ground-value=-31.06  src=10/6/2021 @1m
+     59643  value=  31.40  lidar_ground=   4.27  ground-value=-27.13  src=10/6/2021 @1m
+     79959  value=  23.90  lidar_ground=  -1.24  ground-value=-25.14  src=10/6/2021 @1m
+      5728  value=  20.20  lidar_ground=   0.55  ground-value=-19.65  src=10/6/2021 @1m
+     25211  value=  28.90  lidar_ground=  -5.56  ground-value=-34.46  src=10/6/2021 @1m
+     10921  value=  25.80  lidar_ground=   2.95  ground-value=-22.85  src=10/6/2021 @1m
+     52666  value=  25.10  lidar_ground=  -0.96  ground-value=-26.06  src=10/6/2021 @1m
+     79571  value=  30.70  lidar_ground=  -2.54  ground-value=-33.24  src=10/6/2021 @1m
+     47978  value=  24.80  lidar_ground=   3.54  ground-value=-21.26  src=10/6/2021 @1m
+     50062  value=  21.40  lidar_ground=   1.74  ground-value=-19.66  src=10/6/2021 @1m
+     68733  value=  31.50  lidar_ground=   1.30  ground-value=-30.20  src=10/6/2021 @1m
+     39004  value=  26.30  lidar_ground=   3.65  ground-value=-22.65  src=10/6/2021 @1m
+     21063  value=  21.50  lidar_ground=  -0.93  ground-value=-22.43  src=10/6/2021 @1m
+      8580  value=  67.30  lidar_ground=  -1.33  ground-value=-68.63  src=10/6/2021 @1m
+     51732  value=  26.80  lidar_ground=   3.68  ground-value=-23.12  src=10/6/2021 @1m
+      2482  value=  34.10  lidar_ground=  -1.91  ground-value=-36.01  src=10/6/2021 @1m
+     40416  value=  38.20  lidar_ground=   4.02  ground-value=-34.18  src=10/6/2021 @1m
+     45761  value=  66.80  lidar_ground=  -1.33  ground-value=-68.13  src=10/6/2021 @1m
+     62858  value=  44.20  lidar_ground=   6.11  ground-value=-38.09  src=10/6/2021 @1m
+     79856  value=  26.60  lidar_ground=  -1.00  ground-value=-27.60  src=10/6/2021 @1m
+     80266  value=  25.60  lidar_ground=   0.91  ground-value=-24.69  src=10/6/2021 @1m
+       269  value=  30.70  lidar_ground=   1.30  ground-value=-29.40  src=10/6/2021 @1m
+     72822  value=  26.50  lidar_ground=   3.71  ground-value=-22.79  src=10/6/2021 @1m
+     47529  value=  28.30  lidar_ground=  -0.45  ground-value=-28.75  src=10/6/2021 @1m
+     26392  value=  25.80  lidar_ground=  -2.29  ground-value=-28.09  src=10/6/2021 @1m
+     75760  value=  66.90  lidar_ground=  -1.33  ground-value=-68.23  src=10/6/2021 @1m
+     22870  value=  30.20  lidar_ground=  -4.26  ground-value=-34.46  src=10/6/2021 @1m
+     61223  value=  29.40  lidar_ground=   0.94  ground-value=-28.46  src=10/6/2021 @1m
+      9523  value=  25.80  lidar_ground=   6.37  ground-value=-19.43  src=10/6/2021 @1m
+     31332  value=  31.00  lidar_ground=   1.63  ground-value=-29.37  src=10/6/2021 @1m
+      2531  value=  33.60  lidar_ground=   4.65  ground-value=-28.95  src=10/6/2021 @1m
+      1990  value=  25.90  lidar_ground=  -2.07  ground-value=-27.97  src=10/6/2021 @1m
+      2225  value=  56.20  lidar_ground=   6.74  ground-value=-49.46  src=10/6/2021 @1m
+     68237  value=  24.60  lidar_ground=  -3.43  ground-value=-28.03  src=10/6/2021 @1m
+     57797  value=  28.20  lidar_ground=  -1.62  ground-value=-29.82  src=10/6/2021 @1m
+      1097  value=  31.80  lidar_ground=   1.67  ground-value=-30.13  src=10/6/2021 @1m
+     39067  value=  27.60  lidar_ground=  -1.69  ground-value=-29.29  src=10/6/2021 @1m
+     72161  value=  30.10  lidar_ground=  -2.85  ground-value=-32.95  src=10/6/2021 @1m
+     21325  value=  27.10  lidar_ground=  -0.14  ground-value=-27.24  src=10/6/2021 @1m
+     44254  value=  25.20  lidar_ground=   0.88  ground-value=-24.32  src=10/6/2021 @1m
+  -> median -28.61 ft | mean -31.33 | sd 12.09 | n=40
+  -> EPQS sources: {'10/6/2021 @1m': 40}

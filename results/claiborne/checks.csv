@@ -1,0 +1,97 @@
+layer,objectid,recorded_ft,lidar_ft,lidar_minus_recorded,n_pts,street
+manhole_rim,128,-1.82309413,-2.106,-0.283,5,
+manhole_rim,335,-2.38537153,-2.369,0.017,7,
+manhole_rim,909,-2.22993037,-2.352,-0.122,6,
+manhole_rim,1688,-2.31816216,-2.703,-0.385,5,
+manhole_rim,4274,-2.41056665,-2.854,-0.444,9,
+manhole_rim,4346,-1.84189351,-2.06,-0.218,10,
+manhole_rim,4984,0.33723537,-0.059,-0.396,7,
+manhole_rim,8091,-2.24262575,-2.497,-0.254,8,
+manhole_rim,8666,-2.16113461,-2.444,-0.283,6,
+manhole_rim,9119,-1.17962086,-0.932,0.248,7,
+manhole_rim,10269,-2.27079744,-2.641,-0.37,5,
+manhole_rim,10468,-2.25515465,-2.602,-0.347,7,
+manhole_rim,12697,-0.52566282,-0.722,-0.196,6,
+manhole_rim,14136,-1.75423628,-2.218,-0.464,8,
+manhole_rim,17211,-1.66483431,-2.221,-0.556,9,
+manhole_rim,17443,-2.48808179,-2.764,-0.276,6,
+manhole_rim,20126,-2.24075858,-2.785,-0.545,6,
+manhole_rim,23006,-2.81239669,-3.163,-0.35,6,
+manhole_rim,24333,-2.51762124,-2.815,-0.297,5,
+manhole_rim,24599,-0.65479332,-1.302,-0.648,6,
+manhole_rim,26613,-2.28579803,-2.7,-0.414,5,
+manhole_rim,26844,-2.05762951,-2.388,-0.331,7,
+manhole_rim,29046,-2.32251294,-2.946,-0.624,9,
+manhole_rim,29819,-1.02211976,-1.253,-0.231,8,
+manhole_rim,31260,-1.04632763,-1.649,-0.602,8,
+manhole_rim,31603,-2.73634093,-3.323,-0.587,7,
+manhole_rim,33043,-1.40290118,-1.332,0.071,5,
+manhole_rim,34105,-0.47280433,-0.843,-0.37,10,
+manhole_rim,34384,-1.99218227,-3.041,-1.049,5,
+manhole_rim,34580,-2.90353681,-3.009,-0.105,7,
+manhole_rim,35258,-0.97016106,-1.637,-0.667,7,
+manhole_rim,38304,-0.38765995,-0.781,-0.393,10,
+manhole_rim,38788,-1.23960553,-1.414,-0.174,6,
+manhole_rim,39145,-1.84087708,-2.507,-0.666,5,
+manhole_rim,40028,-2.59934051,-2.986,-0.386,9,
+manhole_rim,40868,-2.02311951,-2.037,-0.014,5,
+manhole_rim,41674,-1.96137645,-2.405,-0.443,6,
+manhole_rim,41820,-2.11717888,-2.667,-0.55,7,
+manhole_rim,41855,-2.36221965,-2.677,-0.315,5,
+manhole_rim,43897,-1.89280271,-2.067,-0.174,6,
+manhole_rim,46152,-1.94771107,-2.7,-0.752,7,
+manhole_rim,47201,-1.94704786,-2.408,-0.461,6,
+catch_basin,498,39.5,-2.041,-41.541,7,Bolivar Street
+catch_basin,744,16.3,-1.801,-18.101,8,South Claiborne Avenue
+catch_basin,975,-1.5,-1.316,0.184,7,W Stadium Dr
+catch_basin,1667,-1.2,-0.84,0.36,5,Poydras Street
+catch_basin,2485,-2.7,-2.533,0.167,5,Poydras Street
+catch_basin,7877,-2.9,-1.837,1.063,5,Poydras Street
+catch_basin,8962,-3.1,-3.068,0.032,5,South Claiborne Avenue
+catch_basin,12152,46.4,-1.762,-48.162,5,Poydras Street
+catch_basin,12644,47.3,-1.207,-48.507,6,Poydras Street
+catch_basin,12910,-3.2,-2.449,0.751,8,Poydras Street
+catch_basin,13627,23.0,-1.263,-24.263,8,South Claiborne Avenue
+catch_basin,14257,40.2,-2.329,-42.529,5,Bolivar Street
+catch_basin,14596,31.4,-2.27,-33.67,11,Lafayette Street
+catch_basin,15607,18.9,-1.939,-20.839,9,Poydras Street
+catch_basin,15866,32.9,-2.211,-35.111,7,Bolivar Street
+catch_basin,18682,-3.8,-3.451,0.349,5,South Claiborne Avenue
+catch_basin,19309,-3.0,-2.444,0.556,6,Poydras Street
+catch_basin,19714,42.1,-2.618,-44.718,6,Bolivar Street
+catch_basin,19908,-3.5,-3.064,0.436,8,Bolivar Street
+catch_basin,22377,18.7,-1.647,-20.347,9,South Claiborne Avenue
+catch_basin,23608,-3.1,-2.001,1.099,6,Bertrand Street
+catch_basin,25706,-3.6,-3.225,0.375,8,Poydras Street
+catch_basin,27934,-2.5,-1.942,0.558,6,Poydras Street
+catch_basin,28551,-2.4,-2.343,0.057,5,Poydras Street
+catch_basin,28874,-3.0,-2.844,0.156,7,South Claiborne Avenue
+catch_basin,30961,-3.7,-2.969,0.731,5,Poydras Street
+catch_basin,32079,-2.8,-2.779,0.021,6,Poydras Street
+catch_basin,32098,-2.5,-2.254,0.246,5,Poydras Street
+catch_basin,32311,-3.3,-3.169,0.131,5,South Derbigny Street
+catch_basin,33107,12.3,-2.142,-14.442,8,South Claiborne Avenue
+catch_basin,34738,48.6,-2.53,-51.13,5,Poydras Street
+catch_basin,35184,-0.7,-0.751,-0.051,6,
+catch_basin,36331,-1.7,-1.778,-0.078,7,South Claiborne Avenue
+catch_basin,39119,-3.1,-2.969,0.131,7,South Claiborne Avenue
+catch_basin,42781,-2.7,-2.461,0.239,7,Poydras Street
+catch_basin,46554,-3.1,-3.051,0.049,6,South Derbigny Street
+catch_basin,46930,-3.2,-2.835,0.365,5,Poydras Street
+catch_basin,47456,-3.8,-2.838,0.962,6,Perdido Street
+catch_basin,49461,12.3,-1.135,-13.435,8,Poydras Street
+catch_basin,51013,38.8,-2.224,-41.024,5,Bolivar Street
+catch_basin,54284,-3.5,-3.051,0.449,5,Poydras Street
+catch_basin,56657,-5.2,-2.159,3.041,5,Poydras Street
+catch_basin,56727,-1.0,-0.873,0.127,7,
+catch_basin,57172,48.5,-1.309,-49.809,5,South Claiborne Avenue
+catch_basin,61404,-3.0,-2.828,0.172,7,Poydras Street
+catch_basin,69161,-2.7,-2.53,0.17,9,South Claiborne Avenue
+catch_basin,70491,-0.9,-0.971,-0.071,5,Poydras Street
+catch_basin,72035,-1.4,-1.44,-0.04,7,Poydras Street
+catch_basin,73750,23.6,-0.981,-24.581,5,South Claiborne Avenue
+catch_basin,74104,-1.6,-1.968,-0.368,8,South Claiborne Avenue
+catch_basin,75541,-3.4,-3.133,0.267,5,Bolivar Street
+catch_basin,75932,-2.9,-2.026,0.874,6,Poydras Street
+catch_basin,77201,21.4,-1.631,-23.031,6,Poydras Street
+catch_basin,77658,30.6,-2.005,-32.605,5,Lafayette Street

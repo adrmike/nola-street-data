@@ -1,0 +1,137 @@
+layer,objectid,recorded_ft,lidar_ft,lidar_minus_recorded,n_pts,street
+manhole_rim,49,-5.44540832,-5.564,-0.119,7,
+manhole_rim,189,-4.77328826,-5.138,-0.364,10,
+manhole_rim,486,-4.40295304,-4.774,-0.371,6,
+manhole_rim,573,-4.24221463,-5.19,-0.948,11,
+manhole_rim,748,-4.20746967,-5.105,-0.898,12,
+manhole_rim,928,-4.08927215,-4.797,-0.707,7,
+manhole_rim,1994,-3.4,-3.927,-0.527,7,
+manhole_rim,2156,-4.37571581,-4.718,-0.342,6,
+manhole_rim,2557,-4.26703206,-4.754,-0.487,5,
+manhole_rim,4174,-4.50372151,-5.279,-0.775,8,
+manhole_rim,4882,-4.58503829,-4.721,-0.136,8,
+manhole_rim,10594,-5.22598914,-5.732,-0.506,7,
+manhole_rim,12129,-4.23858741,-4.921,-0.683,6,
+manhole_rim,13508,-4.41210091,-4.859,-0.447,10,
+manhole_rim,13987,-4.58213751,-5.253,-0.67,6,
+manhole_rim,14018,-5.42394043,-5.758,-0.334,9,
+manhole_rim,16419,-4.38054118,-4.767,-0.387,10,
+manhole_rim,17460,-3.5937971,-4.337,-0.743,6,
+manhole_rim,17927,-3.95163339,-4.37,-0.418,8,
+manhole_rim,18027,-5.43293389,-5.838,-0.405,8,
+manhole_rim,18475,-4.83766649,-5.248,-0.41,10,
+manhole_rim,18817,-3.32832204,-4.094,-0.766,17,
+manhole_rim,18945,-3.56269276,-4.18,-0.617,9,
+manhole_rim,20616,-4.2,-4.544,-0.344,5,
+manhole_rim,20882,-3.45355996,-3.85,-0.396,12,
+manhole_rim,21143,-4.63590305,-5.351,-0.715,11,
+manhole_rim,23237,-4.29381758,-5.144,-0.851,9,
+manhole_rim,23575,-4.10294621,-5.108,-1.005,6,
+manhole_rim,24612,-4.84937481,-5.207,-0.357,8,
+manhole_rim,25372,-4.51889696,-5.367,-0.849,8,
+manhole_rim,25769,-4.32213716,-5.182,-0.86,8,
+manhole_rim,26505,-3.67312007,-4.505,-0.831,6,
+manhole_rim,29056,-4.66746456,-4.665,0.002,6,
+manhole_rim,30586,-4.40760167,-4.967,-0.56,10,
+manhole_rim,32129,-5.01567644,-5.472,-0.457,9,
+manhole_rim,32227,-4.38244846,-4.734,-0.352,5,
+manhole_rim,32293,-5.21284999,-5.735,-0.522,8,
+manhole_rim,32348,-3.95659255,-4.373,-0.417,6,
+manhole_rim,32625,-3.77297417,-4.608,-0.835,6,
+manhole_rim,32640,-4.38864562,-4.764,-0.375,11,
+manhole_rim,32860,-4.43226394,-5.305,-0.873,8,
+manhole_rim,34347,-5.00740645,-5.394,-0.386,5,
+manhole_rim,34902,-4.86138748,-5.354,-0.493,7,
+manhole_rim,35099,-4.0,-4.669,-0.669,8,
+manhole_rim,35736,-5.32028432,-5.774,-0.454,7,
+manhole_rim,35886,-4.24013004,-4.875,-0.635,9,
+manhole_rim,37111,-4.36468799,-5.069,-0.704,8,
+manhole_rim,37533,-4.89426651,-5.394,-0.499,9,
+manhole_rim,37957,-4.15400194,-4.672,-0.518,7,
+manhole_rim,38134,-4.9502247,-5.515,-0.565,11,
+manhole_rim,41103,-4.440737,-4.852,-0.412,8,
+manhole_rim,41276,-4.11660354,-4.593,-0.477,5,
+manhole_rim,44752,-4.21881465,-4.475,-0.256,10,
+manhole_rim,45109,-4.55619628,-5.115,-0.559,9,
+manhole_rim,45772,-4.9961103,-5.584,-0.588,9,
+manhole_rim,47347,-3.30713697,-3.98,-0.673,11,
+manhole_rim,47674,-4.33956666,-5.026,-0.687,8,
+catch_basin,44,-5.2,-5.364,-0.164,5,South Salcedo Street
+catch_basin,829,-4.8,-4.099,0.701,12,Gravier Street
+catch_basin,924,-5.2,-5.144,0.056,11,Tulane Avenue
+catch_basin,1304,-5.5,-5.217,0.283,9,Tulane Avenue
+catch_basin,2645,-5.1,-4.99,0.11,13,Tulane Avenue
+catch_basin,6125,-5.3,-5.33,-0.03,12,Tulane Avenue
+catch_basin,6184,-3.8,-3.796,0.004,13,Gravier Street
+catch_basin,6359,-5.0,-4.869,0.131,6,South Rendon Street
+catch_basin,8452,-5.9,-5.886,0.014,5,Baudin Street
+catch_basin,8845,-5.2,-5.085,0.115,9,Tulane Avenue
+catch_basin,11155,-5.6,-5.351,0.249,7,Tulane Avenue
+catch_basin,11198,-5.3,-5.361,-0.061,7,South Norman C Francis Parkway
+catch_basin,11870,-5.4,-4.897,0.503,6,South Gayoso Street
+catch_basin,13082,-5.6,-5.121,0.479,9,South Salcedo Street
+catch_basin,13532,-4.1,-4.137,-0.037,13,Gravier Street
+catch_basin,14614,-5.4,-5.312,0.088,7,Tulane Avenue
+catch_basin,14724,-4.9,-4.613,0.287,9,Gravier Street
+catch_basin,18254,-5.6,-5.605,-0.005,6,South Lopez Street
+catch_basin,19159,-5.4,-4.977,0.423,9,South Lopez Street
+catch_basin,19493,-6.2,-5.945,0.255,7,Baudin Street
+catch_basin,20148,-5.6,-5.043,0.557,11,Gravier Street
+catch_basin,20793,-5.1,-5.407,-0.307,6,Baudin Street
+catch_basin,21082,-4.8,-4.808,-0.008,12,South Gayoso Street
+catch_basin,21267,-5.2,-4.436,0.764,7,Gravier Street
+catch_basin,21294,-5.3,-4.951,0.349,7,South Salcedo Street
+catch_basin,21690,-5.5,-5.34,0.16,8,Gravier Street
+catch_basin,22324,-5.3,-5.144,0.156,5,d'Hemecourt Street
+catch_basin,22670,-5.3,-5.249,0.051,5,Gravier Street
+catch_basin,22745,-4.5,-4.587,-0.087,7,Gravier Street
+catch_basin,23979,-3.3,-3.707,-0.407,11,South Norman C Francis Parkway
+catch_basin,24235,-5.2,-5.082,0.118,8,Gravier Street
+catch_basin,24554,-5.3,-5.207,0.093,17,Perdido Street
+catch_basin,25294,-5.0,-5.217,-0.217,11,Tulane Avenue
+catch_basin,27544,-4.7,-4.836,-0.136,7,Tulane Avenue
+catch_basin,27923,-5.9,-5.463,0.437,6,Tulane Avenue
+catch_basin,27976,-4.5,-4.485,0.015,12,Gravier Street
+catch_basin,29269,-3.9,-3.98,-0.08,12,South Rendon Street
+catch_basin,30085,-4.6,-4.964,-0.364,7,Gravier Street
+catch_basin,30326,-5.4,-5.18,0.22,7,Tulane Avenue
+catch_basin,30360,-5.5,-5.745,-0.245,5,South Lopez Street
+catch_basin,30466,-5.6,-5.174,0.426,11,Baudin Street
+catch_basin,32931,-4.8,-4.623,0.177,9,Gravier Street
+catch_basin,33275,-5.0,-4.861,0.139,10,South Rendon Street
+catch_basin,34110,-4.9,-4.342,0.558,8,Gravier Street
+catch_basin,36038,-5.7,-5.502,0.198,8,Baudin Street
+catch_basin,36633,-5.3,-5.138,0.162,10,Tulane Avenue
+catch_basin,37300,-5.6,-5.389,0.211,6,Tulane Avenue
+catch_basin,39292,-5.7,-5.253,0.447,10,Gravier Street
+catch_basin,41218,-4.3,-4.249,0.051,13,South Rendon Street
+catch_basin,42188,-4.7,-4.61,0.09,9,Perdido Street
+catch_basin,42803,-4.7,-4.757,-0.057,7,Gravier Street
+catch_basin,44347,-4.5,-4.888,-0.388,10,South Rendon Street
+catch_basin,45603,-5.6,-5.686,-0.086,7,Baudin Street
+catch_basin,47454,-4.8,-4.741,0.059,9,South Rendon Street
+catch_basin,47484,-4.8,-4.639,0.161,5,South Gayoso Street
+catch_basin,48335,-5.5,-5.502,-0.002,7,Gravier Street
+catch_basin,49850,-4.3,-4.124,0.176,6,Gravier Street
+catch_basin,52726,-5.4,-5.118,0.282,6,Tulane Avenue
+catch_basin,56336,-6.2,-6.302,-0.102,8,South Lopez Street
+catch_basin,56382,-5.7,-6.007,-0.307,7,South Lopez Street
+catch_basin,57542,-6.1,-5.912,0.188,10,Baudin Street
+catch_basin,58663,-4.5,-4.642,-0.142,11,Gravier Street
+catch_basin,59116,-5.4,-5.581,-0.181,6,Tulane Avenue
+catch_basin,59548,-4.8,-4.708,0.092,12,South Norman C Francis Parkway
+catch_basin,60124,-3.7,-3.847,-0.147,14,Gravier Street
+catch_basin,60178,-5.5,-5.282,0.218,6,Gravier Street
+catch_basin,62826,-5.6,-5.351,0.249,7,Tulane Avenue
+catch_basin,63147,-5.5,-5.61,-0.11,7,Tulane Avenue
+catch_basin,64668,-4.7,-4.537,0.163,6,South Gayoso Street
+catch_basin,65268,-4.8,-4.519,0.281,8,Gravier Street
+catch_basin,69185,-6.0,-5.625,0.375,10,Baudin Street
+catch_basin,69550,-5.7,-5.801,-0.101,8,South Lopez Street
+catch_basin,69555,-5.5,-5.648,-0.148,8,Baudin Street
+catch_basin,69676,-4.6,-4.564,0.036,9,Gravier Street
+catch_basin,73593,-5.4,-5.438,-0.038,6,Gravier Street
+catch_basin,76364,-5.0,-5.057,-0.057,12,Gravier Street
+catch_basin,77125,-4.3,-4.885,-0.585,11,Gravier Street
+catch_basin,79640,-5.2,-5.184,0.016,9,Perdido Street
+catch_basin,80719,-5.1,-5.141,-0.041,6,Gravier Street

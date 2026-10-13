@@ -1,0 +1,1252 @@
+objectid,type,street,neighborhood,recorded_ft,ground_ft,n_ground,deck_ft,n_deck,label
+35,Mountable,Tchoupitoulas Street,ST. THOMAS DEV,12.8,13.25,4,,0,ground
+51,Mountable,Stars And Stripes Blvd,LITTLE WOODS,32.4,5.72,9,32.69,14,deck
+134,Vertical (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,10.6,10.9,11,,0,ground
+243,Mountable,Almonaster Avenue,DESIRE AREA,32.2,,0,32.45,4,deck
+269,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.7,1.29,13,30.75,37,deck
+355,Mountable,Jahncke Dry Dock,HOLY CROSS,11.8,11.86,7,,0,ground
+425,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,26.4,,2,26.64,16,deck
+498,Drop Inlet (DOTD),Bolivar Street,TULANE - GRAVIER,39.5,-2.04,7,39.73,18,deck
+635,Mountable,Arts Street,DESIRE AREA,24.1,-0.11,3,24.22,10,deck
+667,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,12.6,,0,12.91,18,deck
+734,Mountable,Arts Street,DESIRE AREA,27.6,0.64,7,27.56,15,deck
+735,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,26.4,,1,26.64,10,deck
+744,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,16.3,-1.8,8,16.25,14,deck
+810,Vertical No. 1 Grate(11.5x55),Laurel Street,WEST RIVERSIDE,11.3,8.84,6,,0,neither
+925,Mountable,Lakeshore Dr,LITTLE WOODS,47.3,1.93,6,47.47,8,deck
+1018,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,16.2,0.89,12,16.24,16,deck
+1097,Drop Inlet (DOTD),Arts Street,DESIRE AREA,31.8,,0,95.84,15,neither
+1101,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,10.1,-2.49,13,10.45,28,deck
+1104,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,24.1,1.58,12,24.46,23,deck
+1154,Vertical (DOTD),South Galvez Street,TULANE - GRAVIER,28.8,0.52,3,29.1,13,deck
+1176,Drop Inlet (DOTD),Press Street,ST. CLAUDE,27.1,,0,26.9,13,deck
+1216,Mountable,Soccer Field Drive,AUDUBON,20.6,20.61,7,,0,ground
+1279,Drop Inlet (DOTD),CHEF MENTEUR ONRAMP,DESIRE AREA,66.5,,0,66.17,11,deck
+1565,Drop Inlet (DOTD),N Claiborne Ave,ST. CLAUDE,29.8,,0,29.51,15,deck
+1621,Drop Inlet (DOTD),Bolivar Street,TULANE - GRAVIER,33.9,-2.02,5,34.13,7,deck
+1702,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,20.5,0.82,8,20.6,11,deck
+1762,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,17.6,1.14,4,17.31,10,deck
+1764,Drop Inlet (DOTD),Airline Hwy,DIXON,26.0,,0,51.11,18,neither
+1816,Vertical No. 1 Grate(11.5x55),Lakeshore Dr,LAKE TERRACE & OAKS,19.9,20.2,4,,0,ground
+1835,Drop Inlet (DOTD),ALMONASTER EXIT,DESIRE AREA,10.8,-1.65,7,10.24,12,deck
+1842,Drop Inlet (DOTD),Julia St,TULANE - GRAVIER,30.2,0.51,6,30.28,13,deck
+1905,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,28.3,-0.64,7,28.47,17,deck
+1915,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.9,,0,23.91,17,deck
+1945,Mountable,FRANCE RD OVERPASS,DESIRE AREA,17.2,1.13,3,17.23,11,deck
+1967,Vertical No. 1 Grate(11.5x55),Bartholomew Street,LAKE TERRACE & OAKS,15.0,15.18,8,,0,ground
+1990,Drop Inlet (DOTD),I-10 W Onramp,TULANE - GRAVIER,25.9,-2.01,10,26.02,7,deck
+2062,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.6,,0,23.96,15,deck
+2068,Drop Inlet (DOTD),Florida Avenue,ST. ROCH,25.3,,0,25.29,16,deck
+2223,Mountable,Franklin Ave,ST. ROCH,24.7,-2.27,3,24.41,12,deck
+2225,Drop Inlet (DOTD),Chef Menteur Hwy,PINES VILLAGE,56.2,6.7,7,56.12,15,deck
+2350,Vertical No. 1 Grate(11.5x55),Constitution Place,ST. ROCH,23.7,,0,23.49,5,deck
+2404,Vertical No. 1 Grate(11.5x55),Convention Center Boulevard,LOWER GARDEN DISTRICT,10.9,8.39,12,,0,neither
+2407,Mountable,Lincoln Beach Boulevard,LITTLE WOODS,38.7,6.88,3,38.93,29,deck
+2482,Mountable,Cherlyn Drive,DESIRE AREA,34.1,,1,33.72,20,deck
+2484,Drop Inlet (DOTD),Downman Exit,VIAVANT - VENETIAN ISLES,10.9,0.76,8,10.85,9,deck
+2494,Drop Inlet (DOTD),Chef Menteur Highway,PINES VILLAGE,41.3,4.28,7,41.04,27,deck
+2531,Mountable,Lakeshore Dr,LITTLE WOODS,33.6,,0,33.36,9,deck
+2610,Drop Inlet (DOTD),I-10 E,TULANE - GRAVIER,25.5,-1.49,6,25.8,13,deck
+2682,Vertical (DOTD),Allen Toussaint Boulevard,DIXON,14.1,-3.32,8,14.71,26,deck
+2683,Vertical (DOTD),,LAKE TERRACE & OAKS,13.1,13.41,4,,0,ground
+2835,Drop Inlet (DOTD),Hope Street,ST. ROCH,19.4,,0,19.61,13,deck
+2850,Mountable,Dryades Street,BYWATER,21.9,,0,22.07,15,deck
+2894,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,18.4,0.75,8,18.32,6,deck
+2911,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,-0.31,9,30.75,17,deck
+3005,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,12.7,-0.22,7,13.02,15,deck
+3072,Mountable,Arts Street,DESIRE AREA,33.4,4.01,4,33.34,14,deck
+3240,Drop Inlet (DOTD),Chef Menteur Hwy,DESIRE AREA,67.0,,0,66.71,14,deck
+3282,Mountable,Tchoupitoulas Street,ST. THOMAS DEV,13.7,13.72,7,,0,ground
+3329,Drop Inlet (DOTD),North Claiborne Avenue,VIAVANT - VENETIAN ISLES,12.2,0.78,8,12.39,10,deck
+3480,Mountable,South Broad Street,GERT TOWN,30.2,,0,30.81,18,deck
+3594,Mountable,Riverview Dr,AUDUBON,18.8,18.75,7,,0,ground
+3618,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.8,1.06,10,26.98,25,deck
+3779,Mountable,Julia Street,CENTRAL BUSINESS DISTRICT,16.2,,0,,0,neither
+3959,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,0.35,7,30.76,16,deck
+3994,Vertical (DOTD),Poydras Street,TULANE - GRAVIER,22.7,-1.43,4,22.74,14,deck
+4210,Mountable,Ursulines Avenue,LITTLE WOODS,44.1,,0,43.72,10,deck
+4239,Mountable,Lakeshore Dr,,48.1,,0,47.95,8,deck
+4260,Vertical (DOTD),S Claiborne Av Overpas,TULANE - GRAVIER,25.9,,0,25.89,12,deck
+4264,Drop Inlet (DOTD),S CLAIBORNE EXIT,B. W. COOPER,25.7,1.34,5,25.79,27,deck
+4277,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,29.4,,1,29.52,30,deck
+4300,Vertical No. 1 Grate(11.5x55),Constitution Place,ST. ROCH,22.5,-4.47,9,22.31,21,deck
+4317,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,25.1,1.98,13,25.38,29,deck
+4345,Mountable,Almonaster Avenue,FLORIDA AREA,16.8,-6.76,4,17.17,17,deck
+4411,Drop Inlet (DOTD),Chef Menteur Hwy,VIAVANT - VENETIAN ISLES,66.8,,0,66.59,10,deck
+4531,Mountable,South Broad Street,GERT TOWN,30.1,,0,30.31,19,deck
+4542,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,22.1,,0,22.32,15,deck
+4562,Mountable,Leroy Johnson Dr,PONTCHARTRAIN PARK,15.5,2.92,8,15.67,9,deck
+4598,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.9,,0,27.11,35,deck
+4617,Drop Inlet (DOTD),Leon c Simon dr,LAKE TERRACE & OAKS,37.7,6.97,10,37.6,27,deck
+4760,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,23.5,,0,23.91,15,deck
+4818,Mountable,South Broad Street,GERT TOWN,29.3,,0,29.46,18,deck
+4877,Vertical No. 1 Grate(11.5x55),Canal boulevard,ST. ROCH,24.7,-1.93,3,24.39,24,deck
+4895,Mountable,FRANCE RD OVERPASS,DESIRE AREA,22.3,3.12,13,22.12,15,deck
+4916,Mountable,South Broad Street,GERT TOWN,30.2,,0,30.85,15,deck
+4922,Vertical (DOTD),Carondelet Street,LAKE TERRACE & OAKS,10.2,10.39,7,,0,ground
+4946,Mountable,South Broad Street,B. W. COOPER,29.9,,0,30.55,25,deck
+5066,Drop Inlet (DOTD),Gravier Street,TULANE - GRAVIER,30.0,-2.32,7,30.1,7,deck
+5185,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,10.7,10.96,7,,0,ground
+5196,Mountable,Jourdan Rd Overpass,VIAVANT - VENETIAN ISLES,19.7,,0,19.81,17,deck
+5199,Mountable,Leroy Johnson Dr,PONTCHARTRAIN PARK,33.6,8.09,4,33.65,23,deck
+5262,Drop Inlet (DOTD),Earhart Boulevard,B. W. COOPER,22.8,1.41,7,23.12,32,deck
+5302,Mountable,Solomon Place,DESIRE AREA,11.1,,0,10.94,15,deck
+5377,Vertical No. 1 Grate(11.5x55),State Street,WEST RIVERSIDE,11.0,11.01,11,,0,ground
+5410,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,22.1,,0,22.04,16,deck
+5428,Vertical No. 1 Grate(11.5x55),Henry Clay Avenue,AUDUBON,10.3,8.62,10,,0,neither
+5498,Drop Inlet (DOTD),I-10 E,B. W. COOPER,32.0,,0,32.17,6,deck
+5554,Mountable,Constitution Place,ST. ROCH,12.7,-5.74,12,12.65,12,deck
+5608,Mountable,Feliciana Street,ST. CLAUDE,10.3,,0,10.17,10,deck
+5728,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,20.2,0.53,10,20.06,10,deck
+5877,Drop Inlet (DOTD),Pontalba Street,B. W. COOPER,12.7,0.34,4,13.14,14,deck
+5878,Drop Inlet (DOTD),Hope Street,ST. ROCH,23.5,-3.29,5,23.86,4,deck
+6030,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,35.1,4.31,21,34.71,39,deck
+6100,Mountable,Almonaster Avenue,FLORIDA AREA,29.2,-3.0,4,29.45,15,deck
+6171,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.6,,0,23.81,10,deck
+6218,Mountable,South Broad Street,GERT TOWN,28.1,,0,28.07,18,deck
+6233,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,28.8,-1.18,3,29.05,18,deck
+6250,Mountable,Reindeer Street,LITTLE WOODS,46.9,-1.56,8,,0,neither
+6450,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,11.9,-0.68,9,11.99,15,deck
+6534,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.4,,0,24.4,7,deck
+6673,Mountable,FRANCE RD OVERPASS,DESIRE AREA,23.4,3.61,5,23.65,17,deck
+6756,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,13.9,-0.16,13,14.27,13,deck
+6768,Drop Inlet (DOTD),Elysian Fields Avenue,SEVENTH WARD,11.7,,0,11.99,12,deck
+6807,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.7,0.49,8,30.76,13,deck
+6834,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,27.1,-1.69,4,27.3,4,deck
+6925,Drop Inlet (DOTD),North Claiborne Avenue,ST. CLAUDE,21.9,,0,21.78,17,deck
+6952,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,20.9,0.77,4,20.89,14,deck
+6964,Mountable,Florida Avenue,ST. ROCH,23.0,-4.61,13,23.01,8,deck
+6989,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,15.8,0.44,8,15.66,4,deck
+7011,Vertical No. 1 Grate(11.5x55),South Broad Street,GERT TOWN,30.0,,0,30.22,18,deck
+7039,Drop Inlet (DOTD),Tulane Avenue,MID-CITY,19.6,,0,19.79,16,deck
+7061,Vertical (DOTD),Pauger Street,TULANE - GRAVIER,26.0,3.6,10,25.98,29,deck
+7087,Mountable,Eliza Street,GERT TOWN,19.3,,0,19.27,13,deck
+7198,Mountable,North Robertson Street,PONTCHARTRAIN PARK,12.3,6.99,4,12.39,17,deck
+7261,Drop Inlet (DOTD),Tulane Avenue,TULANE - GRAVIER,28.1,-2.09,5,28.23,17,deck
+7263,Drop Inlet (DOTD),Chef Menteur Hwy,GENTILLY WOODS,66.9,,0,66.82,13,deck
+7523,Vertical (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,10.4,11.06,15,,0,ground
+7541,Drop Inlet (DOTD),Chef Menteur Hwy,PINES VILLAGE,67.3,,0,67.17,14,deck
+7575,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.4,,0,24.37,12,deck
+7608,Drop Inlet (DOTD),Hope Street,ST. ROCH,23.5,,0,23.79,15,deck
+7828,Mountable,North Robertson Street,LITTLE WOODS,21.6,,0,21.59,9,deck
+7887,Mountable,Eleonore Street,WEST RIVERSIDE,10.7,10.69,10,,0,ground
+7928,Mountable,Lakeshore Dr,LITTLE WOODS,37.6,,0,37.52,8,deck
+7951,Drop Inlet (DOTD),Elysian Fields Ave,ST. ROCH,25.2,1.06,6,25.57,4,deck
+7954,Vertical (DOTD),PONTCH EX E,B. W. COOPER,26.3,,0,46.47,35,neither
+7974,Drop Inlet (DOTD),Airline Hwy,DIXON,26.8,,0,27.12,26,deck
+7989,Drop Inlet (DOTD),Florida Avenue,ST. ROCH,24.8,,0,24.94,14,deck
+8011,Vertical (DOTD),North Villeré Street,CENTRAL BUSINESS DISTRICT,26.4,,0,46.29,30,neither
+8074,Drop Inlet (DOTD),Lincoln Beach Boulevard,LITTLE WOODS,23.5,2.49,11,23.34,33,deck
+8243,Mountable,Almonaster Avenue,FLORIDA AREA,18.3,,0,20.5,12,neither
+8314,Mountable,Painters Street,DESIRE AREA,28.6,3.93,8,28.56,15,deck
+8324,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,29.1,-1.4,3,29.27,31,deck
+8369,Drop Inlet (DOTD),Feliciana Street,ST. CLAUDE,12.4,,0,12.3,16,deck
+8430,Vertical No. 1 Grate(11.5x55),Constitution Place,ST. ROCH,18.7,-5.86,15,18.48,25,deck
+8449,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,11.5,,0,11.94,16,deck
+8473,Mountable,FRANCE RD OVERPASS,DESIRE AREA,17.4,2.65,6,17.19,12,deck
+8514,Drop Inlet (DOTD),Leon c Simon dr,LAKE TERRACE & OAKS,17.5,8.16,7,17.59,23,deck
+8580,Drop Inlet (DOTD),Chef Menteur Hwy,PINES VILLAGE,67.3,,0,67.2,15,deck
+8594,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.5,,0,24.25,10,deck
+8658,Mountable,Constitution Place,ST. ROCH,22.5,-3.27,7,22.22,9,deck
+8910,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,26.9,-1.23,3,27.04,15,deck
+8922,Mountable,South Broad Street,MID-CITY,11.1,,0,11.77,11,deck
+8924,Vertical (DOTD),Poydras Street,TULANE - GRAVIER,19.0,,0,47.01,18,neither
+9047,Mountable,Jourdan Road,VIAVANT - VENETIAN ISLES,15.1,4.15,4,15.03,35,deck
+9050,Drop Inlet (DOTD),Chef Menteur Hwy,VIAVANT - VENETIAN ISLES,66.8,,0,66.55,9,deck
+9082,Drop Inlet (DOTD),Chef Menteur Hwy,GENTILLY WOODS,67.4,,0,67.01,15,deck
+9145,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,19.1,,0,19.44,31,deck
+9227,Vertical (DOTD),Napoleon Avenue,CENTRAL BUSINESS DISTRICT,26.0,3.36,4,26.3,21,deck
+9377,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,10.9,11.0,7,,0,ground
+9405,Mountable,South Norman C Francis Parkway,MID-CITY,14.9,,0,15.11,15,deck
+9423,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,26.4,,1,26.66,15,deck
+9455,Mountable,Leroy Johnson Dr,LAKE TERRACE & OAKS,13.9,2.47,5,13.8,14,deck
+9492,Vertical No. 1 Grate(11.5x55),Franklin Avenue,ST. ROCH,12.3,-4.27,5,11.98,33,deck
+9523,Mountable,Colbert Street,LITTLE WOODS,25.8,6.24,5,25.88,12,deck
+9529,Mountable,South Norman C Francis Parkway,GERT TOWN,12.9,,0,12.99,14,deck
+9531,Drop Inlet (DOTD),Feliciana Street,ST. CLAUDE,12.5,,0,11.98,11,deck
+9633,Mountable,S Broad St,MID-CITY,26.2,,0,26.61,18,deck
+9644,Drop Inlet (DOTD),Feliciana Street,ST. CLAUDE,10.1,-0.33,3,9.71,12,deck
+9671,Drop Inlet (DOTD),Tulane Avenue,TULANE - GRAVIER,29.1,-2.0,7,29.15,10,deck
+9846,Mountable,Clouet Street,PONTCHARTRAIN PARK,12.8,6.11,4,12.66,23,deck
+9847,Drop Inlet (DOTD),PONTCH EX W,CENTRAL BUSINESS DISTRICT,21.6,1.14,8,21.57,11,deck
+9865,Mountable,S Broad St,MID-CITY,16.5,-2.22,8,17.28,12,deck
+9910,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.3,,0,126.61,15,neither
+9969,Mountable,Almonaster Avenue,FLORIDA AREA,26.1,,0,26.56,16,deck
+9988,Drop Inlet (DOTD),Tulane Avenue,MID-CITY,12.4,,1,12.56,10,deck
+10004,Mountable,Arts Street,DESIRE AREA,26.4,1.08,4,26.32,14,deck
+10017,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,24.4,,0,26.79,34,neither
+10195,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.7,,0,23.92,6,deck
+10474,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,0.38,3,30.72,13,deck
+10516,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,29.4,,1,30.45,13,neither
+10575,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,17.9,,0,18.2,15,deck
+10583,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,25.3,,0,25.41,13,deck
+10588,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,15.3,0.58,9,15.49,16,deck
+10632,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.7,1.38,15,30.81,37,deck
+10652,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.9,-2.43,4,25.78,26,deck
+10806,Mountable,Tchoupitoulas Street,CENTRAL BUSINESS DISTRICT,10.8,6.79,6,,0,neither
+10820,Drop Inlet (DOTD),Tulane Avenue,CENTRAL BUSINESS DISTRICT,12.7,-2.51,17,,0,neither
+10824,Drop Inlet (DOTD),Conti Street,TULANE - GRAVIER,30.7,-0.08,9,30.71,15,deck
+10835,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.7,1.67,7,27.14,29,deck
+10903,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.6,1.86,7,27.04,26,deck
+10921,Vertical (DOTD),Napoleon Avenue,CENTRAL BUSINESS DISTRICT,25.8,3.06,7,25.59,12,deck
+10999,Mountable,Soccer Field Drive,AUDUBON,19.1,18.82,7,,0,ground
+11045,Drop Inlet (DOTD),North Claiborne Avenue,ST. CLAUDE,21.9,,2,21.64,18,deck
+11126,Mountable,Washington Avenue,AUDUBON,19.2,19.48,8,,0,ground
+11278,Mountable,Poydras Street,CENTRAL BUSINESS DISTRICT,15.9,16.05,9,,0,ground
+11366,Mountable,Florida Ave,BYWATER,27.1,,0,27.25,12,deck
+11370,Mountable,Soccer Field Drive,AUDUBON,18.9,18.9,8,,0,ground
+11389,Mountable,Soccer Field Drive,AUDUBON,20.6,20.59,8,,0,ground
+11431,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,16.2,-2.65,4,16.39,33,deck
+11447,Vertical No. 1 Grate(11.5x55),Florida Avenue,ST. ROCH,23.4,-4.82,8,22.91,29,deck
+11567,Drop Inlet (DOTD),Hope Street,ST. ROCH,14.4,0.16,5,14.72,5,deck
+11575,Vertical (DOTD),West Stadium Drive,CENTRAL BUSINESS DISTRICT,24.7,-0.86,7,24.5,12,deck
+11619,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,25.0,,0,25.58,36,deck
+11621,Drop Inlet (DOTD),Leon c Simon dr,LAKE TERRACE & OAKS,33.5,6.67,3,33.55,22,deck
+11637,Mountable,France Road,DESIRE AREA,18.1,3.03,4,18.26,9,deck
+11833,Vertical (DOTD),Allen Toussaint Boulevard,DIXON,17.4,-2.46,3,18.04,27,deck
+11874,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,16.6,1.02,11,17.02,14,deck
+11971,Vertical No. 1 Grate(11.5x55),Poydras Street,CENTRAL BUSINESS DISTRICT,10.3,,0,,0,neither
+11981,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,45.1,6.16,6,44.82,9,deck
+11989,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,16.7,,0,,0,neither
+12008,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.7,-2.03,6,25.78,8,deck
+12013,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,29.6,-1.11,5,29.71,33,deck
+12060,Mountable,France Road,DESIRE AREA,19.8,,0,19.91,12,deck
+12132,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,15.8,0.66,9,15.97,13,deck
+12152,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,46.4,-1.76,5,46.87,11,deck
+12170,Mountable,Constitution Place,ST. ROCH,21.6,,0,17.05,33,neither
+12232,Vertical No. 1 Grate(11.5x55),Stroelitz Street,HOLLYGROVE,16.6,-4.01,9,16.82,11,deck
+12249,Vertical (DOTD),Saint Roch Avenue,LAKE TERRACE & OAKS,17.6,17.82,9,,0,ground
+12259,Drop Inlet (DOTD),Chef Menteur Highway,PINES VILLAGE,48.9,4.68,8,48.56,14,deck
+12294,Mountable,South Broad Street,GERT TOWN,28.1,,0,28.53,14,deck
+12313,Drop Inlet (DOTD),Chef Menteur Hwy,DESIRE AREA,66.9,,0,66.65,8,deck
+12325,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,10.7,-0.63,3,11.07,14,deck
+12404,Vertical No. 1 Grate(11.5x55),PORT OF NO PL,CENTRAL BUSINESS DISTRICT,18.4,18.68,7,,0,ground
+12569,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,17.8,0.85,3,17.86,14,deck
+12626,Drop Inlet (DOTD),Hope Street,ST. ROCH,16.8,,2,17.18,5,deck
+12644,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,47.3,-1.21,6,47.7,9,deck
+12657,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,-0.37,5,30.76,14,deck
+12792,Drop Inlet (DOTD),Lakeshore Dr,LAKESHORE - LAKE VISTA,10.7,11.0,6,,0,ground
+12895,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,27.9,,0,28.02,13,deck
+12951,Drop Inlet (DOTD),Lafitte Avenue,TREME - LAFITTE,30.0,-0.73,12,30.15,24,deck
+12974,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.5,,0,24.0,16,deck
+12989,Mountable,South Norman C Francis Parkway,MID-CITY,11.1,,0,10.94,13,deck
+13002,Mountable,Henry Clay Ave,WEST RIVERSIDE,10.8,11.01,11,,0,ground
+13062,Mountable,Almonaster Avenue,FLORIDA AREA,17.4,,0,17.37,12,deck
+13070,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,30.5,,0,30.49,12,deck
+13228,Drop Inlet (DOTD),Gravier Street,TULANE - GRAVIER,30.3,-2.55,6,30.34,11,deck
+13240,Vertical (DOTD),Lakeshore Dr,LAKESHORE - LAKE VISTA,11.9,12.18,6,,0,ground
+13359,Drop Inlet (DOTD),Hope Street,ST. ROCH,23.5,,0,23.63,14,deck
+13365,Mountable,S Broad St,MID-CITY,22.3,0.74,9,22.79,10,deck
+13370,Drop Inlet (DOTD),Hope Street,ST. ROCH,21.9,,0,21.9,11,deck
+13469,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,18.6,0.82,6,18.77,13,deck
+13627,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.0,-1.26,8,22.86,9,deck
+13628,Mountable,Alonzo Street,WEST RIVERSIDE,11.7,11.58,10,,0,ground
+13666,Mountable,South Broad Street,GERT TOWN,29.6,,0,30.12,20,deck
+13977,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,10.2,10.58,6,,0,ground
+13996,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,28.8,-1.13,7,28.89,32,deck
+14053,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,52.3,7.19,6,52.05,16,deck
+14195,Mountable,France Road,DESIRE AREA,10.7,2.09,3,10.47,9,deck
+14196,Mountable,Killdeer Street,DESIRE AREA,10.4,,0,10.05,15,deck
+14257,Drop Inlet (DOTD),Bolivar Street,TULANE - GRAVIER,40.2,-2.33,5,40.67,11,deck
+14350,Drop Inlet (DOTD),Chef Menteur Highway,PINES VILLAGE,45.0,4.33,8,44.87,17,deck
+14425,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.9,-2.08,10,26.14,21,deck
+14504,Drop Inlet (DOTD),Chef Menteur Hwy,PINES VILLAGE,67.2,,0,66.86,17,deck
+14507,Mountable,France Rd,DESIRE AREA,29.8,0.53,9,29.55,6,deck
+14573,Drop Inlet (DOTD),Montegut Street,ST. CLAUDE,14.8,,0,14.73,19,deck
+14596,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,31.4,-2.27,11,31.7,21,deck
+14878,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,33.6,,0,33.07,19,deck
+14910,Vertical (DOTD),S Claiborne Av Overpas,TULANE - GRAVIER,25.9,,0,25.52,18,deck
+14943,Drop Inlet (DOTD),Iberville Street,TULANE - GRAVIER,30.6,,0,30.83,17,deck
+15028,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,29.4,-0.91,3,29.5,13,deck
+15050,Vertical (DOTD),South Claiborne Avenue,CENTRAL BUSINESS DISTRICT,24.2,,0,24.12,6,deck
+15125,Vertical No. 1 Grate(11.5x55),Franklin Avenue,ST. ROCH,12.7,-5.73,11,12.51,29,deck
+15222,Mountable,S Broad St,MID-CITY,13.6,,0,14.07,16,deck
+15294,Drop Inlet (DOTD),Leon c Simon dr,LAKE TERRACE & OAKS,21.5,7.93,9,21.54,30,deck
+15296,Mountable,South Norman C Francis Parkway,MID-CITY,14.9,,0,15.03,12,deck
+15300,Mountable,North Villeré Street,DESIRE AREA,26.2,,0,25.97,17,deck
+15330,Mountable,Constitution Place,ST. ROCH,16.8,-5.53,11,16.35,7,deck
+15346,Mountable,France Road,DESIRE AREA,12.3,2.14,7,12.72,11,deck
+15596,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.4,,0,129.02,16,neither
+15607,Vertical (DOTD),Poydras Street,CENTRAL BUSINESS DISTRICT,18.9,-1.94,9,18.62,8,deck
+15615,Drop Inlet (DOTD),South Broad Street,MID-CITY,29.4,,0,30.21,16,deck
+15680,Drop Inlet (DOTD),North Robertson Street,TREME - LAFITTE,24.4,-0.32,3,24.49,15,deck
+15832,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.9,1.3,10,27.1,25,deck
+15866,Drop Inlet (DOTD),Bolivar Street,TULANE - GRAVIER,32.9,-2.21,7,33.16,22,deck
+15941,Vertical No. 1 Grate(11.5x55),Camp Street,LOWER GARDEN DISTRICT,17.8,3.2,8,,0,neither
+16020,Vertical (DOTD),PONTCH EX E,CENTRAL BUSINESS DISTRICT,26.5,,0,46.15,28,neither
+16081,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,16.6,17.02,10,,0,ground
+16112,Mountable,South Broad Street,GERT TOWN,30.3,,0,30.83,18,deck
+16237,Mountable,Lincoln Beach Boulevard,,48.3,,0,47.9,8,deck
+16339,Drop Inlet (DOTD),Tulane Avenue,MID-CITY,16.1,,0,16.26,10,deck
+16391,Mountable,South Broad Street,GERT TOWN,14.8,,0,15.69,16,deck
+16407,Mountable,Lakeshore Dr,PONTCHARTRAIN PARK,41.2,6.56,6,41.33,21,deck
+16459,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,18.1,0.28,12,18.21,28,deck
+16485,Mountable,S Broad St,B. W. COOPER,34.0,,0,30.48,16,neither
+16656,Vertical (DOTD),West Stadium Drive,CENTRAL BUSINESS DISTRICT,25.1,0.2,10,24.64,3,deck
+16692,Drop Inlet (DOTD),Chef Menteur Hwy,VIAVANT - VENETIAN ISLES,66.9,,0,66.48,11,deck
+16935,Mountable,Julia Street,CENTRAL BUSINESS DISTRICT,10.3,10.62,4,,0,ground
+17091,Mountable,Ursulines Avenue,LITTLE WOODS,41.3,,0,40.97,4,deck
+17172,Mountable,Press Street,ST. CLAUDE,16.6,,0,16.67,12,deck
+17175,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,10.5,10.73,9,,0,ground
+17373,Mountable,Almonaster Avenue,FLORIDA AREA,24.7,,0,26.38,11,neither
+17409,Drop Inlet (DOTD),I-10 W Onramp,DIXON,27.1,,0,27.43,11,deck
+17575,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,21.2,,0,21.3,14,deck
+17618,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,46.9,,0,22.27,11,neither
+17744,Vertical No. 1 Grate(11.5x55),PORT OF NO PL,CENTRAL BUSINESS DISTRICT,18.5,18.78,10,,0,ground
+17763,Drop Inlet (DOTD),Taft Place,GERT TOWN,19.3,,0,19.55,10,deck
+17766,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.7,1.45,10,30.78,32,deck
+17930,Mountable,Almonaster Avenue,FLORIDA AREA,30.9,,0,31.02,12,deck
+18025,Vertical No. 1 Grate(11.5x55),North Peters Street,FRENCH QUARTER,10.5,10.32,6,,0,ground
+18112,Vertical (DOTD),PORT OF NO PL,LOWER GARDEN DISTRICT,18.6,18.83,6,151.98,30,ground
+18216,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,11.6,,2,11.92,6,deck
+18224,Drop Inlet (DOTD),Palmetto St,DIXON,21.7,,0,21.98,14,deck
+18247,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.9,1.31,14,27.18,20,deck
+18292,Mountable,North Robertson Street,DESIRE AREA,20.1,,0,20.11,18,deck
+18334,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.0,-1.21,5,30.11,27,deck
+18373,Mountable,Alvar Street,DESIRE AREA,34.4,,0,34.03,14,deck
+18455,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.9,-2.19,3,25.72,4,deck
+18655,Drop Inlet (DOTD),South Galvez Street,TULANE - GRAVIER,26.8,,0,27.0,14,deck
+18747,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.8,,0,27.13,31,deck
+18797,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,19.4,0.88,4,19.64,13,deck
+18811,Drop Inlet (DOTD),Solomon Place,B. W. COOPER,17.6,0.6,8,18.34,5,deck
+18888,Vertical (DOTD),Poydras Street,CENTRAL BUSINESS DISTRICT,23.8,-2.63,3,23.75,6,deck
+18912,Mountable,North Carrollton Avenue,B. W. COOPER,18.9,,0,19.84,16,deck
+18938,Drop Inlet (DOTD),Chef Menteur Hwy,GENTILLY WOODS,67.4,,0,66.88,15,deck
+18964,Mountable,Lakeshore Dr,LITTLE WOODS,41.3,,0,41.19,12,deck
+18972,Vertical No. 1 Grate(11.5x55),PORT OF NO PL,CENTRAL BUSINESS DISTRICT,18.6,18.69,8,,0,ground
+18976,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,48.9,,0,49.16,14,deck
+19072,Mountable,STARS AND STRIPES BL,LITTLE WOODS,23.5,3.15,10,23.02,14,deck
+19114,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,11.5,12.05,3,,0,ground
+19139,Drop Inlet (DOTD),I-10 E,B. W. COOPER,27.9,0.12,4,28.24,10,deck
+19169,Mountable,Almonaster Avenue,FLORIDA AREA,20.2,,0,20.45,14,deck
+19217,Mountable,Almonaster Avenue,DESIRE AREA,31.4,,0,32.46,6,neither
+19256,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,28.7,-1.21,9,28.88,28,deck
+19272,Mountable,Almonaster Avenue,FLORIDA AREA,23.2,,0,23.4,16,deck
+19334,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.8,,0,26.74,24,deck
+19355,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,-0.2,4,30.71,17,deck
+19500,Mountable,FRANCE RD OVERPASS,DESIRE AREA,32.5,,1,32.49,17,deck
+19523,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,-0.06,4,30.72,16,deck
+19540,Mountable,Barracks Street,LITTLE WOODS,43.9,,1,43.63,12,deck
+19567,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.7,1.14,19,30.78,35,deck
+19573,Mountable,PORT OF NO PL,LOWER GARDEN DISTRICT,16.6,16.79,21,,0,ground
+19629,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.3,,0,131.93,5,neither
+19714,Drop Inlet (DOTD),Bolivar Street,TULANE - GRAVIER,42.1,-2.62,6,42.57,8,deck
+19770,Vertical No. 1 Grate(11.5x55),Florida Avenue,ST. ROCH,18.9,,0,18.66,11,deck
+19893,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,11.6,,0,11.71,13,deck
+19986,Vertical (DOTD),Poydras Street,TULANE - GRAVIER,23.4,,0,51.35,14,neither
+19993,Mountable,Convention Center Boulevard,CENTRAL BUSINESS DISTRICT,10.4,11.16,7,,0,ground
+20039,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.9,1.42,10,27.02,20,deck
+20092,Mountable,Almonaster Avenue,FLORIDA AREA,14.5,,0,14.07,3,deck
+20104,Mountable,Soccer Field Drive,AUDUBON,17.0,17.29,8,,0,ground
+20196,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.3,,0,23.38,11,deck
+20288,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,48.9,,0,49.17,20,deck
+20397,Mountable,South Broad Street,GERT TOWN,30.1,,0,30.25,18,deck
+20462,Drop Inlet (DOTD),North Robertson Street,TREME - LAFITTE,13.8,,0,13.92,16,deck
+20479,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,14.8,,0,15.34,19,deck
+20503,Mountable,Florida Avenue,ST. ROCH,16.1,,0,15.88,24,deck
+20598,Drop Inlet (DOTD),Solomon Place,B. W. COOPER,23.4,,2,23.61,7,deck
+20607,Drop Inlet (DOTD),Arts Street,DESIRE AREA,30.9,1.21,4,96.76,19,neither
+20975,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.4,11.44,9,123.07,18,ground
+21039,Mountable,Constitution Place,ST. ROCH,20.9,-4.89,6,20.48,12,deck
+21063,Drop Inlet (DOTD),Saint Ferdinand Street,ST. CLAUDE,21.5,,0,21.24,16,deck
+21073,Vertical (DOTD),Carondelet Street,LAKE TERRACE & OAKS,10.5,10.52,11,,0,ground
+21109,Drop Inlet (DOTD),South Broad Street,B. W. COOPER,29.4,,0,29.78,16,deck
+21145,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.4,1.96,4,26.63,22,deck
+21151,Vertical No. 1 Grate(11.5x55),City Park Avenue,MID-CITY,25.7,0.32,6,,0,neither
+21204,Drop Inlet (DOTD),Airline Hwy,DIXON,21.7,,2,21.85,32,deck
+21209,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.7,0.22,13,30.75,19,deck
+21304,Drop Inlet (DOTD),PONTCH EX W,CENTRAL BUSINESS DISTRICT,20.3,2.98,4,20.25,10,deck
+21325,Drop Inlet (DOTD),North Claiborne Avenue,ST. CLAUDE,27.1,,0,26.91,19,deck
+21351,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,27.6,-1.49,8,27.48,15,deck
+21463,Mountable,Painters Street,DESIRE AREA,31.5,1.61,9,31.51,14,deck
+21507,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,31.6,-0.07,3,31.45,8,deck
+21528,Mountable,Jahncke Dry Dock,HOLY CROSS,13.9,13.83,6,,0,ground
+21591,Mountable,Painters Street,DESIRE AREA,28.7,0.2,14,28.85,17,deck
+21649,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.9,,0,25.34,8,deck
+21877,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.0,,0,26.69,32,deck
+21884,Drop Inlet (DOTD),Franklin Avenue,B. W. COOPER,32.6,5.84,3,32.55,9,deck
+21890,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,21.4,,0,21.61,33,deck
+21933,Mountable,River Drive,AUDUBON,18.2,18.31,12,,0,ground
+21976,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,28.0,-0.62,7,28.32,14,deck
+22002,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,20.6,2.11,10,20.67,16,deck
+22177,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,12.3,12.61,8,,0,ground
+22201,Drop Inlet (DOTD),Airline Hwy,DIXON,25.0,-1.83,7,25.39,23,deck
+22377,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,18.7,-1.65,9,18.7,18,deck
+22532,Mountable,France Road,DESIRE AREA,18.4,2.6,3,18.11,16,deck
+22568,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.6,,0,24.68,17,deck
+22658,Mountable,Leon c Simon dr,PONTCHARTRAIN PARK,17.5,,0,17.66,30,deck
+22870,Mountable,South Broad Street,GERT TOWN,30.2,,0,30.45,19,deck
+22895,Mountable,Basin Street,DESIRE AREA,23.3,,0,23.13,18,deck
+22968,Drop Inlet (DOTD),Elysian Fields Avenue,SEVENTH WARD,11.8,,0,11.89,15,deck
+22991,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,14.8,,0,15.17,19,deck
+22996,Mountable,,VIAVANT - VENETIAN ISLES,16.7,0.37,8,16.22,9,deck
+23276,Drop Inlet (DOTD),Cleveland Avenue,TULANE - GRAVIER,26.8,,0,26.95,13,deck
+23298,Mountable,Harmony Street,VIAVANT - VENETIAN ISLES,33.8,,0,33.51,18,deck
+23329,Mountable,State Street,WEST RIVERSIDE,12.1,11.95,12,,0,ground
+23356,Drop Inlet (DOTD),South Johnson Street,TULANE - GRAVIER,25.6,-1.92,5,25.71,8,deck
+23419,Mountable,Constitution Place,ST. ROCH,18.7,-5.74,10,18.62,13,deck
+23638,Drop Inlet (DOTD),I-10 E,B. W. COOPER,32.3,,0,32.34,14,deck
+23651,Mountable,Mazant Street,BYWATER,14.5,,0,14.48,14,deck
+23710,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,18.8,0.96,5,18.7,8,deck
+23729,Mountable,Constitution Place,ST. ROCH,23.9,-3.49,3,23.66,12,deck
+23740,Drop Inlet (DOTD),Lafitte Avenue,TREME - LAFITTE,30.5,1.16,7,30.59,39,deck
+23845,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,16.1,,0,,0,neither
+24052,Vertical No. 1 Grate(11.5x55),Constitution Place,ST. ROCH,18.8,,0,18.45,15,deck
+24074,Drop Inlet (DOTD),Saint Ferdinand Street,ST. CLAUDE,16.7,,0,16.61,15,deck
+24075,Vertical (DOTD),Poydras Street,TULANE - GRAVIER,23.6,,0,23.51,11,deck
+24187,Mountable,France Road,DESIRE AREA,11.1,1.16,9,10.7,14,deck
+24203,Mountable,Almonaster Avenue,FLORIDA AREA,30.0,,1,31.29,17,neither
+24236,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,28.4,-0.69,8,28.64,14,deck
+24240,Vertical (DOTD),S Claiborne Av Overpas,TULANE - GRAVIER,26.1,3.23,17,26.21,25,deck
+24386,Mountable,Julia Street,CENTRAL BUSINESS DISTRICT,10.4,11.17,7,,0,ground
+24418,Drop Inlet (DOTD),Magnolia Street,CENTRAL BUSINESS DISTRICT,22.9,-0.54,5,22.72,6,deck
+24424,Mountable,STARS AND STRIPES BL,LITTLE WOODS,10.9,,0,10.59,11,deck
+24449,Mountable,South Broad Street,GERT TOWN,29.3,,0,29.89,17,deck
+24453,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,23.0,0.81,12,23.2,22,deck
+24472,Drop Inlet (DOTD),Bruxelles Street,B. W. COOPER,28.6,,0,28.7,11,deck
+24511,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.6,,0,26.72,18,deck
+24541,Mountable,,DESIRE AREA,19.3,3.17,5,19.12,18,deck
+24564,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,16.8,16.66,3,,0,ground
+24577,Drop Inlet (DOTD),Hope Street,SEVENTH WARD,16.7,,0,16.87,14,deck
+24610,Drop Inlet (DOTD),,DIXON,21.7,-2.75,6,21.99,27,deck
+24691,Drop Inlet (DOTD),Cleveland Avenue,TULANE - GRAVIER,26.6,-0.96,3,26.75,14,deck
+24696,Mountable,,DESIRE AREA,14.9,,0,14.31,17,deck
+24808,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.8,,0,24.67,10,deck
+24835,Mountable,,DESIRE AREA,17.1,,0,16.91,16,deck
+24869,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.9,,0,23.91,9,deck
+24921,Drop Inlet (DOTD),South Galvez Street,TULANE - GRAVIER,25.6,-1.59,3,25.78,11,deck
+24928,Mountable,,MID-CITY,22.8,,0,23.13,17,deck
+24936,Drop Inlet (DOTD),,VIAVANT - VENETIAN ISLES,66.3,,0,65.96,9,deck
+25034,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.6,,0,27.17,39,deck
+25035,Drop Inlet (DOTD),,TULANE - GRAVIER,31.7,0.95,5,32.0,7,deck
+25135,Drop Inlet (DOTD),Lafitte Avenue,TREME - LAFITTE,30.4,-0.17,5,30.45,30,deck
+25211,Mountable,Florida Avenue,FLORIDA DEV,28.9,,0,28.8,13,deck
+25234,Mountable,,LITTLE WOODS,29.6,,0,29.63,10,deck
+25256,Mountable,,VIAVANT - VENETIAN ISLES,12.7,1.95,8,12.39,17,deck
+25326,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,11.4,,0,,0,neither
+25427,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,11.6,11.7,4,,0,ground
+25482,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,19.6,3.03,3,19.73,13,deck
+25586,Vertical (DOTD),,CENTRAL BUSINESS DISTRICT,26.1,3.28,20,26.28,26,deck
+25738,Vertical No. 1 Grate(11.5x55),,BYWATER,27.1,,0,27.32,11,deck
+25770,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,13.2,1.98,8,13.76,6,deck
+25947,Mountable,,WEST RIVERSIDE,10.8,10.89,5,,0,ground
+25961,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,45.6,-0.56,3,45.99,3,deck
+25977,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,31.0,-0.06,3,31.2,10,deck
+26028,Mountable,,PONTCHARTRAIN PARK,46.1,4.8,16,46.07,23,deck
+26037,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,32.0,-0.65,8,31.95,6,deck
+26065,Mountable,,DESIRE AREA,18.1,,0,18.06,13,deck
+26119,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.0,1.15,12,26.46,27,deck
+26141,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,10.5,,0,10.92,18,deck
+26183,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,21.1,1.97,6,21.03,11,deck
+26374,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,20.8,2.0,5,26.49,33,neither
+26392,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.8,,1,25.8,18,deck
+26442,Vertical (DOTD),South Claiborne Avenue,CENTRAL BUSINESS DISTRICT,24.4,-1.22,5,24.31,8,deck
+26464,Mountable,,VIAVANT - VENETIAN ISLES,27.4,,0,27.13,11,deck
+26743,Vertical No. 1 Grate(11.5x55),,LAKESHORE - LAKE VISTA,11.2,11.6,5,,0,ground
+27000,Drop Inlet (DOTD),South Johnson Street,TULANE - GRAVIER,25.7,-2.03,8,25.74,11,deck
+27031,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.4,,0,30.66,16,deck
+27124,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,31.4,-0.28,6,31.57,8,deck
+27141,Mountable,South Broad Street,B. W. COOPER,30.0,,0,30.32,17,deck
+27151,Drop Inlet (DOTD),Saint Philip Street,TREME - LAFITTE,22.7,-1.44,4,22.85,16,deck
+27214,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.2,-2.36,7,25.38,11,deck
+27324,Mountable,Alvar Street,DESIRE AREA,22.8,,0,22.78,7,deck
+27362,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,20.4,0.76,7,20.5,11,deck
+27384,Mountable,South Broad Street,GERT TOWN,29.8,,0,30.5,17,deck
+27419,Vertical (DOTD),Poydras Street,CENTRAL BUSINESS DISTRICT,23.4,,0,23.1,6,deck
+27523,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,22.7,,0,22.5,7,deck
+27657,Mountable,,DESIRE AREA,21.5,3.19,14,20.24,16,neither
+27691,Vertical (DOTD),,B. W. COOPER,26.2,3.6,7,26.37,23,deck
+27743,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,29.0,-1.05,6,29.02,33,deck
+27763,Drop Inlet (DOTD),Earhart Boulevard,CENTRAL BUSINESS DISTRICT,27.8,0.21,8,27.47,8,deck
+27815,Vertical No. 1 Grate(11.5x55),,CENTRAL BUSINESS DISTRICT,15.9,16.26,8,,0,ground
+27871,Vertical No. 1 Grate(11.5x55),Dufossat Street,WEST RIVERSIDE,10.3,8.36,5,,0,neither
+27979,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,26.3,-1.27,5,26.35,18,deck
+28004,Drop Inlet (DOTD),South Broad Street,B. W. COOPER,29.4,,1,30.2,17,deck
+28023,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,17.9,,0,18.11,8,deck
+28063,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,31.3,-2.08,5,31.25,11,deck
+28177,Mountable,,AUDUBON,18.8,18.9,7,,0,ground
+28235,Drop Inlet (DOTD),South Johnson Street,TULANE - GRAVIER,25.5,,1,25.8,8,deck
+28241,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,23.6,-1.72,4,22.87,10,deck
+28258,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.3,,0,24.27,8,deck
+28322,Vertical (DOTD),,TULANE - GRAVIER,25.8,,0,25.72,8,deck
+28337,Mountable,,LITTLE WOODS,47.5,4.79,5,47.14,5,deck
+28444,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.8,1.59,10,30.78,34,deck
+28488,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.0,-3.03,4,25.43,12,deck
+28511,Drop Inlet (DOTD),South Broad Street,B. W. COOPER,29.4,,0,29.63,17,deck
+28590,Mountable,,DESIRE AREA,19.3,,0,19.42,13,deck
+28612,Mountable,,PONTCHARTRAIN PARK,12.2,8.81,7,12.31,23,deck
+28635,Mountable,,BYWATER,22.0,,0,22.05,14,deck
+28698,Vertical (DOTD),Lakeshore Drive,LAKESHORE - LAKE VISTA,13.5,13.67,6,,0,ground
+28753,Vertical No. 1 Grate(11.5x55),Alabo Street,HOLY CROSS,19.7,19.26,3,,0,ground
+28806,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.7,,0,23.72,8,deck
+28920,Drop Inlet (DOTD),,DESIRE AREA,66.3,,0,66.01,11,deck
+29017,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.4,,0,27.28,36,deck
+29103,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,,0,30.67,13,deck
+29140,Mountable,Mazant Street,BYWATER,18.0,,0,17.77,15,deck
+29162,Mountable,,LITTLE WOODS,13.4,3.33,5,12.99,16,deck
+29296,Mountable,,MID-CITY,16.6,,0,17.01,21,deck
+29297,Drop Inlet (DOTD),Hope Street,ST. ROCH,21.8,,0,22.13,9,deck
+29331,Drop Inlet (DOTD),Stroelitz Street,HOLLYGROVE,23.8,,0,24.21,13,deck
+29379,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,13.8,0.82,9,13.63,28,deck
+29428,Drop Inlet (DOTD),Tulane Avenue,TULANE - GRAVIER,28.1,,0,28.25,13,deck
+29525,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.9,,0,24.65,10,deck
+29598,Mountable,Mazant Street,BYWATER,13.8,,0,13.61,15,deck
+29615,Mountable,,DESIRE AREA,33.5,,0,33.16,14,deck
+29616,Mountable,,WEST RIVERSIDE,10.8,10.91,11,,0,ground
+29667,Mountable,,DESIRE AREA,28.4,,0,28.21,18,deck
+29719,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.6,,2,30.78,15,deck
+29774,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.0,,0,23.77,13,deck
+29886,Vertical (DOTD),,LOWER GARDEN DISTRICT,14.9,15.47,6,,0,ground
+29935,Vertical No. 1 Grate(11.5x55),Stroelitz Street,HOLLYGROVE,10.9,,0,11.61,12,deck
+30118,Mountable,Constitution Place,ST. ROCH,23.8,,0,23.49,17,deck
+30243,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,14.4,0.55,7,14.32,9,deck
+30271,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,23.8,-2.04,5,24.17,13,deck
+30402,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,11.4,11.84,6,,0,ground
+30403,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.5,,0,26.69,17,deck
+30428,Drop Inlet (DOTD),,TULANE - GRAVIER,29.3,-2.07,6,29.39,4,deck
+30441,Drop Inlet (DOTD),Hope Street,ST. ROCH,24.4,,0,24.6,12,deck
+30550,Drop Inlet (DOTD),Montegut Street,ST. CLAUDE,17.2,,0,16.61,10,deck
+30754,Drop Inlet (DOTD),,PINES VILLAGE,66.6,,0,66.36,16,deck
+30850,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.6,-2.66,3,25.92,17,deck
+30919,Drop Inlet (DOTD),,DESIRE AREA,67.0,,0,66.61,11,deck
+30989,Mountable,Marengo Street,IRISH CHANNEL,10.3,10.26,16,,0,ground
+31041,Mountable,Eleonore Street,WEST RIVERSIDE,10.9,11.01,12,,0,ground
+31099,Vertical (DOTD),,LAKE TERRACE & OAKS,10.3,10.38,12,,0,ground
+31146,Mountable,Mazant Street,BYWATER,11.2,,0,11.14,15,deck
+31240,Drop Inlet (DOTD),,DESIRE AREA,33.2,4.92,3,33.11,9,deck
+31289,Mountable,Old Gentilly Road,VIAVANT - VENETIAN ISLES,22.9,3.09,8,22.62,29,deck
+31314,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,46.0,,0,46.23,8,deck
+31332,Drop Inlet (DOTD),,B. W. COOPER,31.0,,0,30.99,8,deck
+31347,Mountable,France Road,DESIRE AREA,15.4,2.71,5,15.49,9,deck
+31357,Drop Inlet (DOTD),South Galvez Street,TULANE - GRAVIER,26.0,-1.14,12,26.06,5,deck
+31497,Mountable,South Broad Street,GERT TOWN,22.4,,0,23.0,16,deck
+31680,Drop Inlet (DOTD),,TULANE - GRAVIER,29.6,-2.03,5,29.67,9,deck
+31952,Vertical No. 1 Grate(11.5x55),Almonaster Avenue,FLORIDA AREA,21.9,,0,23.34,16,neither
+32148,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,31.5,,0,31.47,4,deck
+32155,Mountable,,AUDUBON,20.3,20.15,3,,0,ground
+32156,Drop Inlet (DOTD),,PINES VILLAGE,67.0,,0,66.8,17,deck
+32209,Vertical (DOTD),,TULANE - GRAVIER,26.1,,0,46.25,34,neither
+32251,Mountable,Behrman Avenue,BEHRMAN,21.3,2.04,15,,0,neither
+32347,Drop Inlet (DOTD),,DESIRE AREA,66.3,,0,65.84,8,deck
+32475,Mountable,,LITTLE WOODS,42.2,5.72,6,41.85,7,deck
+32701,Mountable,South Broad Street,GERT TOWN,30.1,,0,30.39,18,deck
+32715,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,22.8,-2.23,5,23.03,23,deck
+32792,Mountable,Mazant Street,BYWATER,17.9,,0,17.77,15,deck
+32842,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,18.2,1.77,4,18.47,10,deck
+32884,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,16.1,15.29,4,,0,ground
+32966,Vertical (DOTD),,B. W. COOPER,26.1,,0,46.8,31,neither
+33012,Drop Inlet (DOTD),Saint Ferdinand Street,ST. CLAUDE,21.4,,2,21.11,10,deck
+33107,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,12.3,-2.14,8,12.35,19,deck
+33145,Vertical No. 1 Grate(11.5x55),,LAKE TERRACE & OAKS,15.1,14.93,5,,0,ground
+33224,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,21.1,,0,20.29,5,deck
+33319,Mountable,South Broad Street,B. W. COOPER,29.3,,1,29.9,14,deck
+33391,Drop Inlet (DOTD),Gravier Street,CENTRAL BUSINESS DISTRICT,10.5,-2.61,3,,0,neither
+33403,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,23.7,-0.88,6,23.45,13,deck
+33440,Drop Inlet (DOTD),,TULANE - GRAVIER,25.6,-2.15,5,25.74,11,deck
+33452,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,25.5,,0,25.33,13,deck
+33748,Mountable,Alvar Street,DESIRE AREA,17.4,,0,17.08,9,deck
+33945,Drop Inlet (DOTD),South Johnson Street,TULANE - GRAVIER,25.5,-1.82,5,25.77,7,deck
+33992,Mountable,,LAKE TERRACE & OAKS,44.0,2.5,6,44.09,28,deck
+34025,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,31.2,0.25,6,31.3,9,deck
+34116,Mountable,,DESIRE AREA,34.0,-5.09,6,33.85,16,deck
+34127,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,16.5,,0,,0,neither
+34224,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,23.0,,0,23.14,28,deck
+34250,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.7,-2.88,6,25.64,27,deck
+34252,Drop Inlet (DOTD),,DESIRE AREA,66.7,,0,66.3,10,deck
+34323,Drop Inlet (DOTD),Tulane Avenue,TULANE - GRAVIER,27.8,-1.87,3,27.89,17,deck
+34416,Vertical (DOTD),Saint Claude Avenue,HOLY CROSS,16.4,17.27,8,,0,ground
+34422,Mountable,Eleonore Street,WEST RIVERSIDE,10.1,10.31,10,,0,ground
+34461,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,19.1,1.54,7,19.06,16,deck
+34481,Mountable,Almonaster Avenue,FLORIDA AREA,21.4,,0,23.33,17,neither
+34553,Vertical (DOTD),South Claiborne Avenue,CENTRAL BUSINESS DISTRICT,23.0,-2.3,9,23.03,5,deck
+34596,Mountable,South Broad Street,B. W. COOPER,30.1,,0,30.4,22,deck
+34689,Mountable,,PONTCHARTRAIN PARK,37.6,7.87,8,37.57,27,deck
+34738,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,48.6,-2.53,5,48.8,6,deck
+34943,Vertical No. 1 Grate(11.5x55),Port of New Orleans Place,LOWER GARDEN DISTRICT,18.1,18.28,8,,0,ground
+34953,Mountable,Almonaster Avenue,DESIRE AREA,32.2,-0.7,3,32.36,7,deck
+35009,Vertical No. 1 Grate(11.5x55),General Ogden Street,HOLLYGROVE,21.2,-3.79,3,21.45,12,deck
+35192,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,30.9,,0,31.04,9,deck
+35427,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,21.3,,0,21.79,31,deck
+35627,Mountable,Almonaster Avenue,FLORIDA AREA,28.4,-3.0,4,29.45,15,neither
+35948,Mountable,South Broad Street,GERT TOWN,30.2,,0,30.52,20,deck
+35978,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,11.4,,0,,0,neither
+36016,Drop Inlet (DOTD),Florida Avenue,ST. ROCH,24.5,,0,24.74,14,deck
+36135,Vertical No. 1 Grate(11.5x55),,WEST RIVERSIDE,10.4,11.44,7,,0,ground
+36266,Mountable,Tchoupitoulas Street,ST. THOMAS DEV,12.6,12.67,4,,0,ground
+36345,Vertical (DOTD),Saint Ferdinand Street,ST. CLAUDE,19.1,-0.93,3,18.86,9,deck
+36357,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,29.5,-1.9,8,29.51,20,deck
+36398,Mountable,Jourdan Road,VIAVANT - VENETIAN ISLES,13.4,5.87,3,12.99,15,deck
+36474,Drop Inlet (DOTD),South Galvez Street,TULANE - GRAVIER,25.9,-1.13,6,25.88,5,deck
+36497,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,18.6,,0,18.8,8,deck
+36512,Drop Inlet (DOTD),,TULANE - GRAVIER,25.6,-1.41,3,25.82,9,deck
+36535,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.4,,0,26.7,38,deck
+36610,Drop Inlet (DOTD),,B. W. COOPER,31.1,0.97,3,31.38,4,deck
+36626,Mountable,,LAKE TERRACE & OAKS,13.8,3.25,6,13.88,15,deck
+36640,Mountable,Almonaster Avenue,FLORIDA AREA,12.6,,0,13.97,14,neither
+36856,Drop Inlet (DOTD),Hope Street,SEVENTH WARD,14.5,,0,14.65,16,deck
+36870,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,21.4,,0,23.73,14,neither
+36888,Mountable,,DESIRE AREA,28.6,5.0,11,28.3,14,deck
+36938,Drop Inlet (DOTD),,TULANE - GRAVIER,25.5,-1.46,5,25.84,10,deck
+37063,Drop Inlet (DOTD),Gravier Street,TULANE - GRAVIER,30.1,-2.44,6,30.04,9,deck
+37095,Mountable,France Road,DESIRE AREA,16.7,2.54,19,16.88,15,deck
+37342,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.4,1.32,9,26.73,23,deck
+37424,Vertical No. 1 Grate(11.5x55),Tchoupitoulas Street,CENTRAL BUSINESS DISTRICT,11.0,6.5,3,,0,neither
+37579,Drop Inlet (DOTD),Montegut Street,ST. CLAUDE,27.9,,0,27.62,18,deck
+37624,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,31.4,-1.44,16,31.56,11,deck
+37725,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.8,,0,24.83,13,deck
+37773,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.4,,0,24.42,13,deck
+37797,Mountable,South Broad Street,GERT TOWN,18.9,,0,19.33,17,deck
+38081,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,19.0,0.95,4,19.19,11,deck
+38163,Drop Inlet (DOTD),,PINES VILLAGE,66.8,,0,66.63,12,deck
+38180,Mountable,South Broad Street,B. W. COOPER,29.6,,0,30.58,14,deck
+38400,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.8,-2.67,9,25.91,10,deck
+38450,Drop Inlet (DOTD),,B. W. COOPER,32.9,,2,32.96,6,deck
+38536,Vertical (DOTD),Poydras Street,TULANE - GRAVIER,17.6,-3.12,6,19.79,24,neither
+38693,Drop Inlet (DOTD),,DESIRE AREA,66.5,,0,65.86,9,deck
+38803,Mountable,,DESIRE AREA,25.1,,0,25.14,13,deck
+38924,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,25.4,2.55,5,25.76,18,deck
+38993,Mountable,,DESIRE AREA,32.8,,0,32.63,16,deck
+39004,Vertical (DOTD),,TULANE - GRAVIER,26.3,,0,45.7,30,neither
+39043,Drop Inlet (DOTD),Press Street,ST. CLAUDE,24.5,,0,24.21,13,deck
+39067,Drop Inlet (DOTD),Tulane Avenue,TULANE - GRAVIER,27.6,-1.69,13,27.72,9,deck
+39070,Drop Inlet (DOTD),South Claiborne Avenue,B. W. COOPER,16.3,,1,16.42,19,deck
+39158,Mountable,Soccer Field Drive,AUDUBON,17.1,17.12,6,,0,ground
+39254,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,,0,30.67,16,deck
+39466,Drop Inlet (DOTD),,B. W. COOPER,20.3,,1,20.75,7,deck
+39482,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.7,,0,24.74,11,deck
+39515,Drop Inlet (DOTD),Saint Ferdinand Street,ST. CLAUDE,16.8,-1.29,5,16.32,13,deck
+39696,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,10.4,,0,10.99,18,deck
+39756,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,27.2,,0,27.58,15,deck
+39862,Mountable,Eleonore Street,WEST RIVERSIDE,10.1,10.17,14,,0,ground
+39876,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,40.5,,0,12.24,11,neither
+39904,Mountable,Howard Avenue,B. W. COOPER,30.4,,0,30.96,15,deck
+40083,Mountable,East Drive,AUDUBON,19.8,19.76,5,,0,ground
+40113,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,21.2,,0,21.51,3,deck
+40128,Drop Inlet (DOTD),,TULANE - GRAVIER,24.5,-2.42,8,26.18,10,neither
+40155,Mountable,Almonaster Avenue,FLORIDA AREA,18.2,,0,20.09,17,neither
+40231,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,17.3,17.39,8,,0,ground
+40416,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,38.2,4.13,15,37.92,29,deck
+40720,Drop Inlet (DOTD),Press Street,ST. CLAUDE,29.1,,0,28.92,14,deck
+40732,Mountable,Nashville Avenue,WEST RIVERSIDE,10.3,10.48,13,,0,ground
+40755,Mountable,South Broad Street,B. W. COOPER,12.1,,1,13.06,14,deck
+40858,Mountable,South Broad Street,B. W. COOPER,15.1,,0,15.96,16,deck
+40961,Mountable,France Road,DESIRE AREA,19.7,2.27,13,19.9,9,deck
+40990,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,29.3,,1,29.38,34,deck
+41146,Drop Inlet (DOTD),Lincoln Beach Boulevard,LITTLE WOODS,34.1,-1.76,9,33.97,34,deck
+41152,Drop Inlet (DOTD),,PINES VILLAGE,61.2,7.91,7,61.06,15,deck
+41291,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,31.0,0.29,6,30.87,13,deck
+41311,Drop Inlet (DOTD),Hope Street,ST. ROCH,21.9,-1.81,8,21.97,3,deck
+41393,Mountable,Poydras Street,CENTRAL BUSINESS DISTRICT,11.8,12.14,8,,0,ground
+41407,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.5,,0,24.58,8,deck
+41417,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.1,,1,24.21,13,deck
+41473,Vertical (DOTD),Poydras Street,TULANE - GRAVIER,22.7,,0,22.76,6,deck
+41626,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.3,11.5,3,122.43,17,ground
+41741,Drop Inlet (DOTD),Hope Street,ST. ROCH,21.9,,0,21.89,10,deck
+41787,Mountable,,DESIRE AREA,34.0,-3.66,7,33.89,17,deck
+41814,Drop Inlet (DOTD),Airline Highway,HOLLYGROVE,17.7,-3.13,5,17.31,15,deck
+42006,Drop Inlet (DOTD),South Broad Street,B. W. COOPER,29.8,,0,29.9,18,deck
+42112,Mountable,,DESIRE AREA,33.5,3.29,4,33.12,14,deck
+42193,Mountable,Almonaster Avenue,FLORIDA AREA,27.7,,0,29.42,13,neither
+42357,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,18.6,,0,18.88,13,deck
+42399,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.7,1.73,16,30.77,28,deck
+42464,Mountable,,DESIRE AREA,34.1,,0,33.96,18,deck
+42470,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.5,-0.32,4,30.76,13,deck
+42541,Vertical (DOTD),,CENTRAL BUSINESS DISTRICT,25.8,2.69,6,25.49,8,deck
+42547,Mountable,,DESIRE AREA,31.7,,0,31.5,14,deck
+42611,Mountable,,DESIRE AREA,34.4,,0,34.2,19,deck
+42670,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.8,1.86,8,27.04,28,deck
+42739,Vertical (DOTD),South Claiborne Avenue,CENTRAL BUSINESS DISTRICT,23.2,,0,23.0,11,deck
+42790,Drop Inlet (DOTD),Florida Avenue,ST. ROCH,24.8,,0,25.02,16,deck
+42798,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,38.6,,0,10.01,11,neither
+42831,Mountable,,PONTCHARTRAIN PARK,29.7,8.27,5,29.47,19,deck
+42860,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,19.2,,0,19.6,33,deck
+42947,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,27.6,,0,61.92,29,neither
+43006,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.4,11.52,6,,0,ground
+43039,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.7,,0,25.08,15,deck
+43181,Vertical No. 1 Grate(11.5x55),Calhoun Street,AUDUBON,17.2,-3.08,7,,0,neither
+43327,Drop Inlet (DOTD),,PINES VILLAGE,67.1,,0,66.91,17,deck
+43434,Mountable,South Broad Street,GERT TOWN,14.8,,0,15.75,16,deck
+43472,Vertical (DOTD),,TULANE - GRAVIER,31.1,,0,25.78,15,neither
+43729,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,12.3,,0,12.66,10,deck
+43974,Drop Inlet (DOTD),,B. W. COOPER,29.1,,0,29.18,11,deck
+44001,Mountable,Almonaster Avenue,FLORIDA AREA,15.1,,1,17.16,16,neither
+44002,Vertical No. 1 Grate(11.5x55),,CENTRAL BUSINESS DISTRICT,15.4,16.65,14,,0,ground
+44059,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,25.0,,0,24.98,11,deck
+44162,Drop Inlet (DOTD),North Robertson Street,ST. CLAUDE,29.5,0.8,8,29.01,9,deck
+44238,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,16.9,0.83,3,16.95,7,deck
+44254,Drop Inlet (DOTD),Florida Avenue,ST. ROCH,25.2,,0,25.41,14,deck
+44258,Mountable,,PONTCHARTRAIN PARK,13.7,6.64,6,13.7,23,deck
+44358,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,25.8,-2.61,7,26.05,11,deck
+44417,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.1,,0,24.42,5,deck
+44606,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,0.13,14,30.71,14,deck
+44656,Mountable,,DESIRE AREA,34.6,,0,34.29,17,deck
+44765,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,28.0,-0.48,9,28.16,11,deck
+44786,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,16.1,0.22,10,16.56,27,deck
+44802,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,16.4,0.39,6,16.33,11,deck
+44807,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.3,11.67,4,125.77,7,ground
+44877,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.8,,0,24.68,12,deck
+44908,Vertical (DOTD),,LAKE TERRACE & OAKS,13.7,13.7,5,,0,ground
+44917,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,25.2,,0,25.53,33,deck
+45068,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,13.8,,0,14.1,18,deck
+45069,Drop Inlet (DOTD),Hope Street,ST. ROCH,23.6,,0,23.55,13,deck
+45281,Vertical (DOTD),,LAKE TERRACE & OAKS,17.5,17.66,8,,0,ground
+45305,Vertical (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,10.5,11.04,10,,0,ground
+45345,Drop Inlet (DOTD),Saint Ferdinand Street,ST. CLAUDE,14.4,,0,14.47,19,deck
+45421,Mountable,,LAKE TERRACE & OAKS,41.2,5.33,14,41.11,27,deck
+45475,Vertical (DOTD),,TULANE - GRAVIER,26.1,3.51,22,26.24,25,deck
+45573,Drop Inlet (DOTD),Hope Street,SEVENTH WARD,14.3,,0,14.51,15,deck
+45761,Drop Inlet (DOTD),,DESIRE AREA,66.8,,0,66.54,8,deck
+45773,Drop Inlet (DOTD),Tulane Avenue,TULANE - GRAVIER,28.7,-1.85,7,28.73,7,deck
+45863,Mountable,Alvar Street,DESIRE AREA,21.2,,0,20.95,10,deck
+45921,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,31.3,,1,31.25,4,deck
+46022,Mountable,Mazant Street,BYWATER,17.9,,0,17.76,14,deck
+46031,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.9,-2.01,6,25.65,8,deck
+46086,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,25.1,,0,24.97,12,deck
+46127,Vertical No. 1 Grate(11.5x55),Franklin Avenue,ST. ROCH,16.1,,0,16.01,12,deck
+46156,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,13.9,,0,13.63,15,deck
+46200,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,19.2,0.83,10,19.16,8,deck
+46329,Mountable,Almonaster Avenue,FLORIDA AREA,31.0,,0,31.21,14,deck
+46420,Mountable,South Norman C Francis Parkway,MID-CITY,22.0,,0,22.1,14,deck
+46654,Mountable,,PONTCHARTRAIN PARK,17.7,,0,17.84,32,deck
+46685,Drop Inlet (DOTD),,VIAVANT - VENETIAN ISLES,11.6,1.03,6,11.39,9,deck
+46731,Vertical (DOTD),Lakeshore Drive,LAKESHORE - LAKE VISTA,13.6,13.8,4,,0,ground
+47052,Mountable,Stars & Stripes Boulevard,LITTLE WOODS,17.4,,0,17.42,11,deck
+47100,Mountable,South Broad Street,GERT TOWN,29.1,,1,29.42,21,deck
+47240,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.9,-2.24,4,,0,neither
+47241,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.7,1.72,21,30.77,33,deck
+47430,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.3,,0,24.58,18,deck
+47435,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,11.5,,0,12.1,16,deck
+47466,Drop Inlet (DOTD),,VIAVANT - VENETIAN ISLES,66.8,,0,66.28,11,deck
+47529,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,28.3,-0.48,4,28.43,16,deck
+47587,Vertical No. 1 Grate(11.5x55),Royal Street,FRENCH QUARTER,10.4,5.04,4,,0,neither
+47685,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,27.4,-1.5,14,27.62,14,deck
+47838,Drop Inlet (DOTD),Tulane Avenue,TULANE - GRAVIER,28.3,-1.97,5,28.39,8,deck
+47865,Drop Inlet (DOTD),Lafitte Avenue,TREME - LAFITTE,30.1,-1.07,9,30.17,25,deck
+47916,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,11.6,,0,,0,neither
+47978,Mountable,,DESIRE AREA,24.8,3.6,3,24.95,17,deck
+48027,Drop Inlet (DOTD),Montegut Street,ST. CLAUDE,14.9,-0.82,3,14.42,9,deck
+48137,Mountable,Florida Avenue,ST. ROCH,24.6,-3.09,6,24.36,13,deck
+48209,Drop Inlet (DOTD),,GENTILLY WOODS,66.8,,0,66.47,15,deck
+48278,Drop Inlet (DOTD),,VIAVANT - VENETIAN ISLES,66.9,,0,66.75,12,deck
+48351,Mountable,South Broad Street,GERT TOWN,29.6,,0,30.1,16,deck
+48358,Vertical No. 1 Grate(11.5x55),,LAKE TERRACE & OAKS,20.2,20.36,6,,0,ground
+48468,Mountable,South Broad Street,GERT TOWN,30.1,,0,30.69,19,deck
+48539,Mountable,,PONTCHARTRAIN PARK,12.5,8.17,4,12.7,23,deck
+48563,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,25.0,,0,24.74,16,deck
+48653,Drop Inlet (DOTD),,ST. ROCH,25.1,,1,25.34,21,deck
+48718,Mountable,Almonaster Avenue,FLORIDA AREA,24.8,,0,26.54,16,neither
+48889,Vertical (DOTD),South Claiborne Avenue,CENTRAL BUSINESS DISTRICT,24.5,-0.97,7,24.51,8,deck
+48984,Drop Inlet (DOTD),Elysian Fields Avenue,SEVENTH WARD,11.5,,0,11.78,12,deck
+49004,Mountable,,WEST RIVERSIDE,10.5,10.54,8,,0,ground
+49063,Drop Inlet (DOTD),,GENTILLY WOODS,66.7,,0,66.18,13,deck
+49066,Mountable,Soccer Field Drive,AUDUBON,19.5,19.32,10,,0,ground
+49087,Drop Inlet (DOTD),,B. W. COOPER,11.7,0.72,3,12.07,14,deck
+49107,Mountable,River Drive,AUDUBON,19.9,19.97,9,,0,ground
+49136,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.4,,0,24.65,13,deck
+49151,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,15.9,15.78,5,,0,ground
+49236,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.5,,0,24.6,4,deck
+49285,Mountable,Howard Avenue,B. W. COOPER,30.2,,0,30.4,17,deck
+49348,Vertical (DOTD),South Claiborne Avenue,CENTRAL BUSINESS DISTRICT,24.9,-0.85,7,24.71,16,deck
+49355,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.5,-0.72,4,30.77,18,deck
+49435,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,16.3,,0,16.51,7,deck
+49461,Vertical (DOTD),Poydras Street,CENTRAL BUSINESS DISTRICT,12.3,-1.14,8,,0,neither
+49483,Mountable,France Road,DESIRE AREA,12.1,3.24,5,11.92,4,deck
+49484,Drop Inlet (DOTD),,DESIRE AREA,67.1,,0,66.53,8,deck
+49514,Drop Inlet (DOTD),Feliciana Street,ST. CLAUDE,10.5,,0,9.71,15,deck
+49522,Drop Inlet (DOTD),Howard Avenue,B. W. COOPER,32.3,,0,32.59,6,deck
+49570,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,11.0,11.22,5,,0,ground
+49640,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.4,0.72,7,67.63,47,neither
+49779,Vertical No. 1 Grate(11.5x55),,LAKESHORE - LAKE VISTA,10.1,10.18,5,,0,ground
+49894,Mountable,,DESIRE AREA,25.2,1.0,4,24.93,13,deck
+50025,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,-0.02,4,30.79,14,deck
+50029,Mountable,,VIAVANT - VENETIAN ISLES,35.5,4.83,15,35.41,29,deck
+50062,Mountable,France Road,DESIRE AREA,21.4,1.83,23,21.52,15,deck
+50100,Vertical (DOTD),Poydras Street,TULANE - GRAVIER,23.6,,0,23.92,12,deck
+50337,Mountable,,DESIRE AREA,33.9,,0,33.7,16,deck
+50496,Mountable,,LITTLE WOODS,17.7,,0,17.29,8,deck
+50501,Mountable,,DESIRE AREA,21.1,,0,20.36,15,deck
+50518,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.4,,0,26.69,17,deck
+50588,Drop Inlet (DOTD),,DIXON,11.5,,0,45.09,34,neither
+50593,Mountable,Mazant Street,BYWATER,18.1,,0,18.06,14,deck
+50659,Drop Inlet (DOTD),,LAKESHORE - LAKE VISTA,12.0,12.22,5,,0,ground
+50691,Vertical No. 1 Grate(11.5x55),Constitution Place,ST. ROCH,21.0,,0,20.66,8,deck
+50725,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,17.7,1.86,6,17.91,14,deck
+50827,Mountable,River Drive,AUDUBON,19.9,19.86,16,,0,ground
+50838,Vertical (DOTD),,TULANE - GRAVIER,26.1,3.62,6,26.16,28,deck
+50841,Mountable,South Norman C Francis Parkway,MID-CITY,18.8,,0,18.86,9,deck
+50907,Mountable,South Broad Street,GERT TOWN,30.0,,0,30.7,17,deck
+50946,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.6,,0,24.44,13,deck
+50997,Drop Inlet (DOTD),,DESIRE AREA,32.4,,0,95.45,11,neither
+51013,Drop Inlet (DOTD),Bolivar Street,TULANE - GRAVIER,38.8,-2.22,5,38.85,3,deck
+51038,Drop Inlet (DOTD),South Johnson Street,TULANE - GRAVIER,25.6,-1.62,5,25.64,7,deck
+51111,Mountable,,LITTLE WOODS,25.7,,0,25.58,10,deck
+51453,Mountable,South Peters Street,LOWER GARDEN DISTRICT,10.2,10.1,8,,0,ground
+51468,Mountable,Almonaster Avenue,FLORIDA AREA,12.6,,0,13.94,36,neither
+51472,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,18.1,,0,18.36,10,deck
+51517,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.7,0.58,5,30.8,18,deck
+51570,Mountable,,PONTCHARTRAIN PARK,17.9,9.13,6,17.68,17,deck
+51574,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.7,,0,27.04,37,deck
+51705,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,23.8,-2.73,6,23.78,4,deck
+51706,Mountable,,PONTCHARTRAIN PARK,13.9,4.95,12,14.06,13,deck
+51732,Mountable,,DESIRE AREA,26.8,3.69,10,26.59,16,deck
+51768,Vertical No. 1 Grate(11.5x55),Piety Drive,GENTILLY WOODS,13.0,-5.68,7,,0,neither
+51818,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,44.2,-2.52,9,44.64,5,deck
+51827,Drop Inlet (DOTD),,TULANE - GRAVIER,30.6,,1,30.86,9,deck
+51859,Drop Inlet (DOTD),Montegut Street,ST. CLAUDE,17.2,,0,16.86,17,deck
+52031,Vertical (DOTD),Poydras Street,TULANE - GRAVIER,23.0,,0,50.36,14,neither
+52057,Drop Inlet (DOTD),South Claiborne Avenue,B. W. COOPER,19.3,1.31,13,19.32,14,deck
+52060,Drop Inlet (DOTD),,B. W. COOPER,32.5,1.84,4,32.66,8,deck
+52100,Mountable,Almonaster Avenue,FLORIDA AREA,19.9,,0,20.22,16,deck
+52162,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.7,2.26,12,30.76,33,deck
+52231,Drop Inlet (DOTD),Tulane Avenue,MID-CITY,16.1,,0,16.39,14,deck
+52242,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,19.1,0.27,11,19.52,22,deck
+52305,Vertical (DOTD),,LAKE TERRACE & OAKS,10.3,10.35,5,,0,ground
+52417,Mountable,Henry Clay Avenue,WEST RIVERSIDE,10.5,10.84,8,,0,ground
+52438,Drop Inlet (DOTD),,GERT TOWN,19.3,,0,19.47,16,deck
+52479,Drop Inlet (DOTD),,ST. ROCH,24.8,-1.29,7,24.92,22,deck
+52487,Vertical (DOTD),South Claiborne Avenue,CENTRAL BUSINESS DISTRICT,24.9,-0.95,3,24.73,8,deck
+52548,Drop Inlet (DOTD),North Robertson Street,TREME - LAFITTE,16.9,,0,17.05,16,deck
+52666,Drop Inlet (DOTD),,ST. ROCH,25.1,,0,25.2,16,deck
+52704,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,13.6,,0,13.75,15,deck
+52732,Drop Inlet (DOTD),Hope Street,ST. ROCH,21.8,,0,21.95,17,deck
+52748,Vertical (DOTD),,TULANE - GRAVIER,25.8,2.77,8,25.68,26,deck
+52763,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.3,11.43,4,124.96,10,ground
+52845,Drop Inlet (DOTD),North Robertson Street,TREME - LAFITTE,25.9,-0.93,7,25.98,13,deck
+52924,Mountable,,DESIRE AREA,28.5,,1,28.31,11,deck
+53038,Vertical (DOTD),,B. W. COOPER,26.7,3.64,4,26.62,19,deck
+53090,Mountable,Florida Avenue,ST. ROCH,15.8,-5.32,11,16.04,9,deck
+53148,Mountable,,DESIRE AREA,18.1,,0,17.42,17,deck
+53181,Mountable,South Broad Street,B. W. COOPER,22.5,,0,23.41,16,deck
+53183,Mountable,,VIAVANT - VENETIAN ISLES,24.8,4.27,8,24.45,17,deck
+53248,Mountable,,AUDUBON,19.3,19.26,7,,0,ground
+53282,Mountable,River Drive,AUDUBON,18.2,18.13,6,,0,ground
+53427,Drop Inlet (DOTD),Florida Avenue,ST. ROCH,24.5,,0,24.64,12,deck
+53492,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.7,0.29,8,30.79,16,deck
+53582,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.9,,0,24.83,9,deck
+53627,Drop Inlet (DOTD),South Galvez Street,TULANE - GRAVIER,27.8,,0,28.09,7,deck
+53647,Mountable,Constitution Place,ST. ROCH,22.9,,0,20.66,31,neither
+53736,Mountable,Lincoln Beach Boulevard,LITTLE WOODS,18.5,4.14,4,18.74,7,deck
+53742,Drop Inlet (DOTD),Press Street,ST. CLAUDE,26.9,-0.77,8,26.82,8,deck
+53752,Mountable,,AUDUBON,21.1,21.07,3,,0,ground
+53981,Drop Inlet (DOTD),,GENTILLY WOODS,67.4,,0,67.07,14,deck
+54025,Mountable,Howard Avenue,B. W. COOPER,30.2,,0,30.98,17,deck
+54085,Mountable,,PONTCHARTRAIN PARK,13.6,,0,13.81,24,deck
+54172,Vertical No. 1 Grate(11.5x55),,CENTRAL BUSINESS DISTRICT,17.4,17.93,5,,0,ground
+54191,Mountable,Alvar Street,DESIRE AREA,14.0,,0,13.58,8,deck
+54305,Drop Inlet (DOTD),,GENTILLY WOODS,66.4,,0,65.68,8,deck
+54498,Mountable,River Drive,AUDUBON,18.3,18.28,7,,0,ground
+54500,Mountable,Franklin Avenue,ST. ROCH,12.2,-4.57,3,11.97,9,deck
+54551,Mountable,Florida Avenue,ST. ROCH,21.0,-4.04,5,20.81,10,deck
+54557,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,25.0,2.51,16,24.56,30,deck
+54739,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,47.8,-1.24,5,47.9,12,deck
+54792,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.8,,0,27.4,34,deck
+54836,Vertical (DOTD),,B. W. COOPER,26.5,3.88,9,26.56,32,deck
+54948,Mountable,Almonaster Avenue,FLORIDA AREA,22.9,,0,23.33,17,deck
+54996,Vertical No. 1 Grate(11.5x55),Florida Avenue,ST. ROCH,23.5,,0,22.99,12,deck
+55020,Mountable,,AUDUBON,19.5,19.25,7,,0,ground
+55066,Mountable,South Broad Street,GERT TOWN,30.1,,0,30.34,15,deck
+55183,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.1,,0,23.97,14,deck
+55203,Mountable,,DESIRE AREA,22.2,3.57,7,22.39,17,deck
+55230,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,24.9,1.98,13,25.28,29,deck
+55268,Vertical No. 1 Grate(11.5x55),Constitution Place,ST. ROCH,16.7,,0,16.47,18,deck
+55304,Mountable,,LAKE TERRACE & OAKS,46.2,,0,46.14,28,deck
+55639,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,27.1,,0,27.2,34,deck
+55809,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,11.6,,0,11.81,20,deck
+55845,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,16.0,16.17,16,,0,ground
+55865,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.7,-2.69,12,25.68,18,deck
+55962,Mountable,South Broad Street,GERT TOWN,12.2,,0,12.53,17,deck
+55990,Drop Inlet (DOTD),Chef Menteur Highway,PINES VILLAGE,29.9,4.16,8,29.69,33,deck
+55994,Drop Inlet (DOTD),,GERT TOWN,16.9,,0,16.99,10,deck
+56105,Vertical (DOTD),,TULANE - GRAVIER,26.0,,0,46.0,34,neither
+56219,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,29.2,,2,29.36,33,deck
+56435,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,17.3,17.59,12,,0,ground
+56537,Mountable,Howard Avenue,GERT TOWN,30.2,,0,30.79,17,deck
+56621,Drop Inlet (DOTD),Howard Avenue,GERT TOWN,30.0,,0,30.69,17,deck
+56698,Drop Inlet (DOTD),Hope Street,ST. ROCH,21.9,-1.81,8,21.99,21,deck
+56719,Drop Inlet (DOTD),,LAKE TERRACE & OAKS,29.6,6.49,11,29.47,19,deck
+56766,Drop Inlet (DOTD),,VIAVANT - VENETIAN ISLES,10.2,0.66,7,10.14,8,deck
+56777,Drop Inlet (DOTD),Tulane Avenue,TULANE - GRAVIER,28.9,-2.24,10,28.84,8,deck
+56815,Mountable,Julia Street,CENTRAL BUSINESS DISTRICT,10.4,10.54,10,,0,ground
+57022,Mountable,South Broad Street,B. W. COOPER,29.7,,0,30.51,24,deck
+57172,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,48.5,-1.31,5,48.99,6,deck
+57216,Drop Inlet (DOTD),Florida Avenue,ST. ROCH,24.8,,0,24.89,15,deck
+57277,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,25.7,-1.73,5,,1,neither
+57286,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,27.7,,2,27.82,12,deck
+57371,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,27.2,,2,27.29,12,deck
+57534,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,16.7,,0,17.15,7,deck
+57689,Vertical No. 1 Grate(11.5x55),Almonaster Avenue,FLORIDA AREA,10.8,-6.28,4,11.09,14,deck
+57749,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.6,,0,26.93,35,deck
+57794,Mountable,River Drive,AUDUBON,18.1,18.16,5,,0,ground
+57797,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,28.2,,0,59.38,34,neither
+57841,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,48.7,6.95,6,48.52,14,deck
+57952,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.2,-2.0,7,25.55,16,deck
+58016,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.4,,0,24.19,4,deck
+58017,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,43.9,,1,43.89,16,deck
+58033,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.3,,0,66.62,42,neither
+58135,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,29.9,-1.36,3,30.03,28,deck
+58152,Drop Inlet (DOTD),Bolivar Street,TULANE - GRAVIER,43.2,-2.15,6,43.68,10,deck
+58198,Drop Inlet (DOTD),Tulane Avenue,TULANE - GRAVIER,28.4,-1.8,5,28.53,6,deck
+58225,Mountable,,MID-CITY,19.6,-1.87,8,20.32,12,deck
+58325,Drop Inlet (DOTD),Press Street,ST. CLAUDE,29.3,,0,28.8,13,deck
+58407,Vertical No. 1 Grate(11.5x55),,LAKE TERRACE & OAKS,10.6,10.62,7,,0,ground
+58468,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,20.5,-0.59,8,20.27,11,deck
+58525,Mountable,,DESIRE AREA,13.8,,0,14.04,18,deck
+58549,Mountable,South Broad Street,MID-CITY,13.6,,0,14.49,19,deck
+58587,Mountable,,VIAVANT - VENETIAN ISLES,20.9,-0.18,5,20.41,16,deck
+58627,Mountable,,AUDUBON,20.4,20.07,6,,0,ground
+58640,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.7,0.28,9,30.7,16,deck
+58684,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,28.2,-1.09,3,28.53,12,deck
+58693,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.7,-0.27,9,24.0,5,deck
+58718,Drop Inlet (DOTD),South Claiborne Avenue,B. W. COOPER,26.3,,0,26.94,30,deck
+58778,Drop Inlet (DOTD),Tulane Avenue,MID-CITY,12.2,,0,12.56,16,deck
+58792,Vertical (DOTD),South Claiborne Avenue,CENTRAL BUSINESS DISTRICT,25.5,0.84,3,25.09,10,deck
+58836,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,11.4,12.19,5,,0,ground
+58881,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,27.0,-1.28,6,27.17,15,deck
+58908,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,30.8,-2.56,6,31.09,4,deck
+58932,Vertical (DOTD),,TULANE - GRAVIER,26.0,,0,46.15,29,neither
+58971,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,25.4,,0,25.56,13,deck
+59028,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,10.3,10.26,7,,0,ground
+59079,Drop Inlet (DOTD),Tulane Avenue,TULANE - GRAVIER,29.1,-2.3,6,29.04,22,deck
+59102,Mountable,Canal Street,CENTRAL BUSINESS DISTRICT,10.4,10.11,8,,0,ground
+59117,Drop Inlet (DOTD),South Galvez Street,TULANE - GRAVIER,26.2,-1.1,5,26.5,10,deck
+59157,Drop Inlet (DOTD),South Galvez Street,TULANE - GRAVIER,25.7,-1.19,6,25.8,5,deck
+59327,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,21.8,,0,21.93,9,deck
+59404,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.7,,0,26.71,13,deck
+59422,Mountable,France Road,DESIRE AREA,13.7,2.75,4,13.65,7,deck
+59536,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.7,-2.83,7,25.7,25,deck
+59643,Mountable,,VIAVANT - VENETIAN ISLES,31.4,4.23,9,31.09,13,deck
+59662,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,25.2,,0,25.24,8,deck
+59700,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,32.8,,0,32.61,18,deck
+59780,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.7,2.17,14,30.78,33,deck
+59782,Drop Inlet (DOTD),Tulane Avenue,MID-CITY,25.4,-1.26,11,25.62,10,deck
+59854,Mountable,,DESIRE AREA,11.6,,0,11.31,18,deck
+59933,Drop Inlet (DOTD),Magnolia Street,CENTRAL BUSINESS DISTRICT,22.7,-1.46,7,22.58,14,deck
+59938,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,21.4,0.26,8,21.76,27,deck
+60007,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,25.1,,0,25.06,10,deck
+60125,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,,0,30.76,13,deck
+60174,Drop Inlet (DOTD),,GENTILLY WOODS,66.5,,0,66.11,3,deck
+60192,Mountable,,DESIRE AREA,10.1,,0,9.81,15,deck
+60228,Drop Inlet (DOTD),,VIAVANT - VENETIAN ISLES,66.2,,0,65.78,11,deck
+60238,Mountable,Howard Avenue,GERT TOWN,30.2,,0,30.4,18,deck
+60251,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.2,11.77,3,,0,ground
+60317,Drop Inlet (DOTD),Chef Menteur Highway,PINES VILLAGE,38.2,3.28,6,37.92,34,deck
+60599,Mountable,,AUDUBON,18.1,18.12,8,,0,ground
+60758,Vertical (DOTD),Poydras Street,CENTRAL BUSINESS DISTRICT,22.9,-1.92,4,22.46,4,deck
+60910,Mountable,,LITTLE WOODS,34.7,2.9,8,34.45,15,deck
+60958,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.8,-2.47,9,25.87,19,deck
+61022,Drop Inlet (DOTD),Tulane Avenue,TULANE - GRAVIER,29.3,-2.22,7,29.42,9,deck
+61023,Mountable,,,47.6,,0,47.56,26,deck
+61127,Mountable,,LITTLE WOODS,35.2,1.77,6,34.62,21,deck
+61129,Mountable,,DESIRE AREA,23.4,3.59,6,23.02,16,deck
+61132,Drop Inlet (DOTD),Howard Avenue,B. W. COOPER,30.0,,0,30.31,16,deck
+61187,Mountable,Lincoln Beach Boulevard,LITTLE WOODS,30.3,4.29,3,30.66,25,deck
+61219,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.3,1.13,13,26.49,25,deck
+61223,Drop Inlet (DOTD),Press Street,ST. CLAUDE,29.4,,0,29.17,16,deck
+61521,Mountable,,DESIRE AREA,20.6,3.55,4,20.69,16,deck
+61573,Mountable,,LITTLE WOODS,46.1,,0,45.79,24,deck
+61691,Drop Inlet (DOTD),Tulane Avenue,MID-CITY,24.3,-0.9,7,24.59,16,deck
+61797,Drop Inlet (DOTD),,DESIRE AREA,32.9,4.01,4,64.93,16,neither
+61817,Mountable,,PONTCHARTRAIN PARK,25.4,9.61,6,25.56,16,deck
+61836,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,14.9,-0.35,11,15.2,16,deck
+61892,Vertical (DOTD),,CENTRAL BUSINESS DISTRICT,24.5,,0,24.68,6,deck
+61990,Drop Inlet (DOTD),,GENTILLY WOODS,67.2,,0,67.11,17,deck
+62158,Vertical No. 1 Grate(11.5x55),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.6,9.1,12,,0,neither
+62186,Vertical No. 1 Grate(11.5x55),Florida Avenue,ST. ROCH,21.0,,0,20.79,11,deck
+62225,Vertical (DOTD),,CENTRAL BUSINESS DISTRICT,25.7,1.17,9,25.62,11,deck
+62308,Vertical No. 1 Grate(11.5x55),Florida Avenue,ST. ROCH,24.6,,0,24.4,17,deck
+62332,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.6,,0,24.72,6,deck
+62338,Mountable,East Drive,AUDUBON,19.6,19.63,8,,0,ground
+62380,Vertical (DOTD),,LOWER GARDEN DISTRICT,18.6,18.77,3,,0,ground
+62389,Drop Inlet (DOTD),Iberville Street,TULANE - GRAVIER,30.5,,0,30.66,12,deck
+62395,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,10.7,,0,11.1,19,deck
+62481,Drop Inlet (DOTD),Saint Philip Street,TREME - LAFITTE,20.0,-0.94,10,20.26,17,deck
+62485,Mountable,Tchoupitoulas Street,ST. THOMAS DEV,12.9,15.03,3,,0,neither
+62493,Mountable,,DESIRE AREA,34.8,,0,34.39,15,deck
+62623,Mountable,,PONTCHARTRAIN PARK,21.5,8.82,11,21.45,22,deck
+62663,Vertical No. 1 Grate(11.5x55),,LAKE TERRACE & OAKS,10.8,11.2,4,,0,ground
+62767,Mountable,Alvar Street,DESIRE AREA,26.8,,0,26.52,10,deck
+62784,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,25.1,-4.1,7,25.33,10,deck
+62858,Mountable,,PONTCHARTRAIN PARK,44.2,6.22,5,44.03,19,deck
+63038,Mountable,Old Gentilly Road,VIAVANT - VENETIAN ISLES,12.7,3.91,12,12.5,29,deck
+63056,Drop Inlet (DOTD),,TULANE - GRAVIER,29.5,-2.1,5,29.46,3,deck
+63114,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.4,11.81,3,126.61,6,ground
+63356,Vertical No. 1 Grate(11.5x55),Florida Avenue,ST. ROCH,19.0,-4.08,3,18.64,28,deck
+63409,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,10.9,2.25,9,11.29,8,deck
+63513,Mountable,South Broad Street,MID-CITY,11.1,,0,11.54,15,deck
+63663,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,12.4,12.61,4,,0,ground
+63806,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,25.1,1.76,4,25.65,29,deck
+63812,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,18.8,-2.42,9,19.09,4,deck
+63932,Vertical (DOTD),South Claiborne Avenue,CENTRAL BUSINESS DISTRICT,24.3,,0,24.2,8,deck
+64028,Mountable,,AUDUBON,20.5,20.07,6,,0,ground
+64044,Vertical No. 1 Grate(11.5x55),Constitution Place,ST. ROCH,21.0,-5.21,7,20.54,17,deck
+64140,Mountable,South Norman C Francis Parkway,MID-CITY,22.0,,0,22.11,12,deck
+64152,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,29.8,,0,30.06,12,deck
+64168,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.6,,0,27.17,34,deck
+64245,Drop Inlet (DOTD),,DIXON,23.6,-2.85,8,23.99,28,deck
+64256,Drop Inlet (DOTD),,TULANE - GRAVIER,31.4,0.56,6,31.64,9,deck
+64280,Mountable,,LITTLE WOODS,46.1,2.7,4,45.94,10,deck
+64523,Drop Inlet (DOTD),Howard Avenue,GERT TOWN,30.2,,0,30.33,17,deck
+64621,Mountable,,LITTLE WOODS,40.6,2.44,8,40.71,22,deck
+64979,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,-0.31,5,30.77,12,deck
+65026,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,17.9,0.77,9,17.79,6,deck
+65053,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,48.7,,0,49.16,14,deck
+65070,Drop Inlet (DOTD),Perdido Street,TULANE - GRAVIER,42.3,,0,14.2,14,neither
+65416,Drop Inlet (DOTD),,B. W. COOPER,30.1,,0,30.86,15,deck
+65441,Mountable,Downman Road,LITTLE WOODS,22.6,,0,22.34,14,deck
+65566,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,30.2,3.88,14,29.66,25,deck
+65841,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,15.4,,0,14.67,11,deck
+65887,Vertical No. 1 Grate(11.5x55),State Street,WEST RIVERSIDE,10.1,10.48,14,,0,ground
+66022,Mountable,Eagle Street,DIXON,22.4,-2.42,6,22.57,9,deck
+66055,Drop Inlet (DOTD),Bolivar Street,TULANE - GRAVIER,36.1,-1.89,3,36.27,10,deck
+66178,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.6,-2.65,8,25.68,22,deck
+66244,Drop Inlet (DOTD),South Galvez Street,TULANE - GRAVIER,27.4,,2,27.44,8,deck
+66433,Mountable,Florida Avenue,ST. ROCH,23.4,,0,22.94,25,deck
+66442,Vertical No. 1 Grate(11.5x55),Almonaster Avenue,FLORIDA AREA,13.9,,1,14.22,11,deck
+66446,Mountable,River Drive,AUDUBON,18.2,18.22,3,,0,ground
+66509,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,27.6,-1.48,5,27.86,14,deck
+66579,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,10.4,10.28,6,,0,ground
+66643,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.6,-0.48,7,30.71,16,deck
+66701,Mountable,,DESIRE AREA,24.9,3.93,3,24.56,18,deck
+66778,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,29.7,-1.08,13,29.88,28,deck
+66934,Drop Inlet (DOTD),Feliciana Street,ST. CLAUDE,10.1,,0,9.96,18,deck
+66985,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,22.3,-1.11,9,22.37,13,deck
+67040,Mountable,,GERT TOWN,19.1,,0,19.72,19,deck
+67046,Vertical (DOTD),Poydras Street,TULANE - GRAVIER,24.4,,0,23.65,10,deck
+67121,Vertical No. 1 Grate(11.5x55),Soniat Street,WEST RIVERSIDE,10.2,11.03,3,,0,ground
+67124,Vertical (DOTD),Poydras Street,CENTRAL BUSINESS DISTRICT,23.6,,2,23.59,5,deck
+67161,Mountable,,PONTCHARTRAIN PARK,18.1,-1.71,11,18.23,13,deck
+67186,Drop Inlet (DOTD),,ST. ROCH,24.3,,0,24.94,15,deck
+67193,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.5,,0,30.7,14,deck
+67261,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,27.4,-1.41,6,27.66,11,deck
+67299,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.7,1.9,6,26.85,28,deck
+67333,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,28.4,-0.66,10,28.57,14,deck
+67337,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,15.1,-1.72,8,,0,neither
+67371,Mountable,Soccer Field Drive,AUDUBON,19.2,19.53,3,,0,ground
+67455,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,44.8,,1,44.9,10,deck
+67530,Vertical (DOTD),,CENTRAL BUSINESS DISTRICT,25.8,3.1,5,25.6,6,deck
+67533,Drop Inlet (DOTD),Florida Avenue,ST. ROCH,25.3,,0,25.36,15,deck
+67617,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,12.6,,0,13.06,18,deck
+67743,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.7,1.16,5,30.83,17,deck
+67813,Vertical No. 1 Grate(11.5x55),,LAKE TERRACE & OAKS,15.7,15.79,5,,0,ground
+67959,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,16.2,,0,16.37,16,deck
+68056,Mountable,,LITTLE WOODS,37.7,,0,37.21,7,deck
+68111,Vertical (DOTD),,B. W. COOPER,26.2,3.4,14,26.59,14,deck
+68122,Drop Inlet (DOTD),Saint Ferdinand Street,ST. CLAUDE,14.3,,1,14.08,13,deck
+68123,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,17.2,2.67,8,17.39,14,deck
+68237,Mountable,Florida Avenue,ST. ROCH,24.6,,0,24.36,25,deck
+68515,Drop Inlet (DOTD),North Claiborne Avenue,ST. CLAUDE,17.4,,0,17.07,15,deck
+68563,Vertical (DOTD),,CENTRAL BUSINESS DISTRICT,25.9,2.94,7,25.94,13,deck
+68617,Mountable,Almonaster Avenue,FLORIDA AREA,10.7,,0,10.65,17,deck
+68733,Drop Inlet (DOTD),,B. W. COOPER,31.5,,1,31.67,5,deck
+68849,Drop Inlet (DOTD),Canal Street,TULANE - GRAVIER,30.6,,0,30.83,8,deck
+68864,Vertical No. 1 Grate(11.5x55),Florida Avenue,ST. ROCH,21.1,-4.14,5,20.73,19,deck
+68869,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,17.3,17.36,3,158.62,18,ground
+68977,Drop Inlet (DOTD),,DIXON,18.5,-2.45,11,18.79,28,deck
+69056,Drop Inlet (DOTD),,PINES VILLAGE,52.6,4.9,10,52.44,15,deck
+69089,Drop Inlet (DOTD),,DIXON,24.8,-2.13,12,25.26,38,deck
+69105,Drop Inlet (DOTD),Ursulines Avenue,TREME - LAFITTE,10.8,-0.4,9,10.84,16,deck
+69127,Vertical (DOTD),,LAKESHORE - LAKE VISTA,12.6,12.8,9,,0,ground
+69168,Mountable,,DESIRE AREA,30.3,3.74,8,30.25,19,deck
+69288,Mountable,South Broad Street,GERT TOWN,12.1,,0,13.06,19,deck
+69400,Drop Inlet (DOTD),Bolivar Street,TULANE - GRAVIER,41.3,-2.57,3,41.46,4,deck
+69649,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,27.1,1.15,12,27.31,25,deck
+69677,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.6,,0,66.69,46,neither
+69727,Mountable,,DESIRE AREA,12.4,2.3,5,12.16,10,deck
+69796,Drop Inlet (DOTD),Elysian Fields Avenue,SEVENTH WARD,14.5,,0,14.52,18,deck
+69891,Mountable,,DESIRE AREA,23.9,,0,23.35,16,deck
+69902,Vertical (DOTD),,DIXON,10.4,-3.31,3,10.79,33,deck
+69947,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,16.6,,0,16.82,11,deck
+69990,Mountable,,AUDUBON,20.7,21.1,4,,0,ground
+70008,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,14.0,,0,14.28,16,deck
+70039,Mountable,Soccer Field Drive,AUDUBON,17.9,17.81,6,,0,ground
+70099,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,34.8,,0,34.17,19,deck
+70143,Mountable,,DESIRE AREA,33.8,,0,33.58,15,deck
+70201,Mountable,Petit Bayou Lane,VILLAGE DE LEST,11.6,-4.94,3,,0,neither
+70214,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,18.7,1.61,9,18.67,15,deck
+70246,Drop Inlet (DOTD),Montegut Street,ST. CLAUDE,27.8,0.66,6,27.5,10,deck
+70253,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.0,,0,24.02,13,deck
+70331,Mountable,Canal Street,CENTRAL BUSINESS DISTRICT,14.2,,0,,0,neither
+70351,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,13.6,-2.49,3,14.16,6,deck
+70539,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,14.2,0.69,5,14.21,15,deck
+70570,Mountable,,DESIRE AREA,26.8,,0,26.35,18,deck
+70599,Drop Inlet (DOTD),Tulane Avenue,DIXON,26.8,,0,50.75,14,neither
+70641,Mountable,Old Gentilly Road,VIAVANT - VENETIAN ISLES,20.6,2.93,12,20.28,33,deck
+70651,Drop Inlet (DOTD),,VIAVANT - VENETIAN ISLES,13.1,0.65,7,13.1,4,deck
+70670,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,15.1,0.77,7,14.98,4,deck
+70678,Drop Inlet (DOTD),,GENTILLY WOODS,67.1,,0,67.0,19,deck
+70796,Mountable,,BYWATER,22.5,,0,22.55,16,deck
+70901,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.5,1.42,10,27.02,20,deck
+70924,Mountable,South Broad Street,GERT TOWN,30.3,,0,30.53,16,deck
+70933,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,24.0,,0,24.39,33,deck
+70959,Drop Inlet (DOTD),,LAKE TERRACE & OAKS,25.6,7.02,6,25.55,18,deck
+71023,Mountable,,DESIRE AREA,33.7,,0,33.6,35,deck
+71066,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,17.2,0.89,4,17.45,10,deck
+71129,Mountable,,LOWER GARDEN DISTRICT,18.4,16.93,10,,0,ground
+71150,Drop Inlet (DOTD),Saint Ferdinand Street,ST. CLAUDE,19.0,,0,19.13,15,deck
+71169,Vertical (DOTD),South Claiborne Avenue,CENTRAL BUSINESS DISTRICT,25.4,0.1,8,25.13,4,deck
+71184,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,25.9,-2.25,4,25.82,15,deck
+71242,Mountable,,VIAVANT - VENETIAN ISLES,20.0,4.09,9,19.7,12,deck
+71248,Mountable,Henderson Street,LOWER GARDEN DISTRICT,14.8,14.86,4,,0,ground
+71290,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.5,,0,24.43,12,deck
+71300,Drop Inlet (DOTD),Bertrand Street,TULANE - GRAVIER,28.8,-2.11,12,28.75,10,deck
+71463,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,14.5,1.14,7,14.59,14,deck
+71481,Mountable,Florida Avenue,ST. ROCH,19.1,,0,18.59,23,deck
+71579,Mountable,South Norman C Francis Parkway,MID-CITY,23.3,,0,23.47,11,deck
+71582,Drop Inlet (DOTD),Tulane Avenue,MID-CITY,22.7,,0,22.89,10,deck
+71682,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,27.2,-1.33,5,27.33,15,deck
+71714,Mountable,Alonzo Street,WEST RIVERSIDE,11.5,11.58,20,,0,ground
+71740,Drop Inlet (DOTD),Saint Ferdinand Street,ST. CLAUDE,12.0,-1.09,6,11.85,10,deck
+71848,Mountable,Franklin Avenue,ST. ROCH,14.1,,0,11.78,33,neither
+71877,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.7,,0,24.95,8,deck
+71889,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.5,,0,30.74,16,deck
+71901,Mountable,Mazant Street,BYWATER,14.5,,0,14.59,14,deck
+71954,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,48.3,,0,48.56,14,deck
+72092,Mountable,Alonzo Street,WEST RIVERSIDE,11.4,11.57,11,,0,ground
+72161,Mountable,South Broad Street,B. W. COOPER,30.1,,0,30.72,28,deck
+72223,Vertical (DOTD),,TULANE - GRAVIER,25.8,2.31,18,25.66,27,deck
+72236,Mountable,South Norman C Francis Parkway,MID-CITY,18.8,,0,18.96,13,deck
+72245,Drop Inlet (DOTD),Conti Street,TULANE - GRAVIER,30.6,0.07,3,30.79,15,deck
+72320,Drop Inlet (DOTD),,B. W. COOPER,27.5,,0,27.52,11,deck
+72332,Vertical No. 1 Grate(11.5x55),Florida Avenue,ST. ROCH,24.7,-3.51,8,24.34,23,deck
+72393,Mountable,South Broad Street,GERT TOWN,30.0,,0,30.45,19,deck
+72483,Vertical (DOTD),Poydras Street,TULANE - GRAVIER,21.3,,0,21.16,7,deck
+72600,Vertical (DOTD),,TULANE - GRAVIER,25.9,3.31,3,26.19,19,deck
+72630,Drop Inlet (DOTD),Bolivar Street,TULANE - GRAVIER,37.1,-1.99,4,37.51,7,deck
+72662,Drop Inlet (DOTD),Florida Avenue,ST. ROCH,24.6,-1.71,6,24.83,5,deck
+72727,Mountable,South Broad Street,GERT TOWN,15.4,,0,15.98,18,deck
+72822,Vertical (DOTD),,B. W. COOPER,26.5,,0,45.97,35,neither
+72944,Mountable,South Broad Street,GERT TOWN,12.2,,0,12.62,15,deck
+72982,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,24.0,,0,24.39,31,deck
+72993,Vertical (DOTD),,LAKESHORE - LAKE VISTA,10.8,11.04,7,,0,ground
+73051,Drop Inlet (DOTD),Magnolia Street,CENTRAL BUSINESS DISTRICT,22.7,-0.83,4,22.66,16,deck
+73065,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,30.7,1.76,11,30.79,36,deck
+73183,Mountable,Florida Avenue,ST. ROCH,19.0,-4.61,5,18.69,13,deck
+73186,Drop Inlet (DOTD),South Norman C Francis Parkway,GERT TOWN,16.9,,0,17.1,14,deck
+73262,Drop Inlet (DOTD),Saint Ferdinand Street,ST. CLAUDE,12.0,,0,11.96,16,deck
+73315,Mountable,,DESIRE AREA,30.4,,0,30.16,17,deck
+73431,Mountable,South Norman C Francis Parkway,MID-CITY,10.9,,0,11.12,28,deck
+73451,Drop Inlet (DOTD),,DIXON,10.9,-3.29,12,11.26,28,deck
+73600,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,19.5,0.52,9,19.46,12,deck
+73750,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.6,-0.98,5,23.14,17,deck
+73879,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,19.8,0.94,8,19.96,10,deck
+73929,Vertical (DOTD),,LAKE TERRACE & OAKS,10.5,10.76,3,,0,ground
+73955,Vertical (DOTD),South Claiborne Avenue,CENTRAL CITY,26.6,1.15,3,26.72,23,deck
+73995,Drop Inlet (DOTD),South Broad Street,B. W. COOPER,29.5,,0,30.07,18,deck
+74093,Mountable,,DESIRE AREA,29.1,,0,28.67,18,deck
+74112,Drop Inlet (DOTD),,DIXON,25.9,-1.35,3,26.56,28,deck
+74192,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,26.9,,0,27.16,13,deck
+74221,Mountable,France Road,DESIRE AREA,22.8,1.38,8,22.98,8,deck
+74275,Vertical (DOTD),,LAKESHORE - LAKE VISTA,12.3,12.82,6,,0,ground
+74437,Drop Inlet (DOTD),,B. W. COOPER,29.6,,0,29.64,11,deck
+74445,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,29.5,-1.04,4,29.7,31,deck
+74705,Vertical No. 1 Grate(11.5x55),,LAKE TERRACE & OAKS,15.9,15.71,8,,0,ground
+74706,Mountable,South Broad Street,GERT TOWN,23.0,,0,22.98,18,deck
+74732,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.1,1.73,5,26.84,7,deck
+74921,Drop Inlet (DOTD),,CENTRAL BUSINESS DISTRICT,21.8,0.43,8,22.02,15,deck
+74979,Drop Inlet (DOTD),South Galvez Street,TULANE - GRAVIER,26.5,-0.94,11,26.71,9,deck
+75048,Mountable,,DESIRE AREA,32.9,,1,33.72,20,deck
+75089,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,24.7,-1.96,5,25.06,13,deck
+75180,Drop Inlet (DOTD),Iberville Street,TULANE - GRAVIER,30.6,,0,30.73,15,deck
+75308,Drop Inlet (DOTD),,GENTILLY WOODS,67.3,,0,66.92,13,deck
+75341,Vertical (DOTD),,TULANE - GRAVIER,25.8,2.63,16,25.95,23,deck
+75377,Drop Inlet (DOTD),,B. W. COOPER,14.8,,2,15.14,15,deck
+75396,Drop Inlet (DOTD),,DESIRE AREA,67.3,,0,66.68,13,deck
+75483,Vertical (DOTD),,TULANE - GRAVIER,26.0,,0,46.81,32,neither
+75675,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.3,11.55,11,131.94,6,ground
+75732,Vertical (DOTD),Earhart Boulevard,B. W. COOPER,26.8,1.41,5,27.27,28,deck
+75760,Drop Inlet (DOTD),,VIAVANT - VENETIAN ISLES,66.9,,0,66.5,10,deck
+75791,Mountable,Lincoln Beach Boulevard,,48.2,,0,47.75,6,deck
+75869,Mountable,Mazant Street,BYWATER,11.2,,0,11.23,14,deck
+76029,Mountable,,LITTLE WOODS,25.7,3.98,4,25.21,5,deck
+76055,Drop Inlet (DOTD),Magnolia Street,CENTRAL BUSINESS DISTRICT,22.5,-0.58,8,22.51,12,deck
+76118,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,25.6,,0,24.38,16,neither
+76180,Vertical No. 1 Grate(11.5x55),,DESIRE AREA,34.6,,0,34.15,13,deck
+76324,Mountable,,DESIRE AREA,26.7,4.27,5,26.38,16,deck
+76343,Mountable,Howard Avenue,GERT TOWN,29.9,,0,30.43,16,deck
+76347,Vertical (DOTD),Lafayette Street,TULANE - GRAVIER,12.4,,0,10.93,12,neither
+76386,Mountable,Almonaster Avenue,FLORIDA AREA,26.3,,0,26.42,10,deck
+76394,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,25.1,,0,25.32,6,deck
+76434,Drop Inlet (DOTD),,DIXON,26.1,-1.08,4,26.43,23,deck
+76447,Mountable,,DESIRE AREA,32.5,3.96,4,32.15,16,deck
+76493,Vertical No. 1 Grate(11.5x55),,LAKE TERRACE & OAKS,10.1,9.75,3,,0,ground
+76515,Drop Inlet (DOTD),,B. W. COOPER,22.3,0.72,3,22.47,7,deck
+76602,Drop Inlet (DOTD),,B. W. COOPER,10.8,,0,11.02,15,deck
+76653,Drop Inlet (DOTD),Montegut Street,ST. CLAUDE,19.6,,0,19.23,7,deck
+76690,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,22.2,,0,22.4,5,deck
+76718,Mountable,,LITTLE WOODS,29.6,,0,29.38,7,deck
+76766,Mountable,South Broad Street,GERT TOWN,30.1,,0,30.79,18,deck
+76856,Drop Inlet (DOTD),South Broad Street,MID-CITY,29.4,,0,30.06,14,deck
+77017,Mountable,,DESIRE AREA,13.9,2.06,4,13.78,17,deck
+77132,Drop Inlet (DOTD),Gravier Street,TULANE - GRAVIER,29.7,-2.26,9,29.85,9,deck
+77201,Vertical (DOTD),Poydras Street,CENTRAL BUSINESS DISTRICT,21.4,-1.63,6,,1,neither
+77205,Drop Inlet (DOTD),,PINES VILLAGE,35.0,4.28,10,34.8,33,deck
+77304,Mountable,,LITTLE WOODS,47.7,,0,47.49,16,deck
+77318,Vertical (DOTD),,LOWER GARDEN DISTRICT,18.7,19.1,4,151.84,16,ground
+77400,Drop Inlet (DOTD),Chef Menteur Highway,VIAVANT - VENETIAN ISLES,19.9,0.55,10,19.79,8,deck
+77658,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,30.6,-2.0,5,30.89,21,deck
+77708,Mountable,,,48.2,,0,47.95,5,deck
+77878,Drop Inlet (DOTD),,PINES VILLAGE,66.9,,0,66.77,16,deck
+77883,Drop Inlet (DOTD),,VIAVANT - VENETIAN ISLES,66.7,,0,66.65,10,deck
+77992,Mountable,France Road,DESIRE AREA,16.7,3.24,5,17.2,14,deck
+78082,Mountable,,DESIRE AREA,10.7,1.38,4,10.51,9,deck
+78144,Mountable,Tchoupitoulas Street,WEST RIVERSIDE,10.4,10.32,5,,0,ground
+78158,Mountable,,DESIRE AREA,33.1,,0,32.9,11,deck
+78167,Drop Inlet (DOTD),North Claiborne Avenue,ST. CLAUDE,27.4,,0,27.07,16,deck
+78202,Drop Inlet (DOTD),Poydras Street,TULANE - GRAVIER,48.1,-1.99,4,48.42,14,deck
+78238,Mountable,Port of New Orleans Place,CENTRAL BUSINESS DISTRICT,16.4,,0,,0,neither
+78263,Mountable,South Broad Street,GERT TOWN,30.1,,0,30.26,16,deck
+78298,Drop Inlet (DOTD),,B. W. COOPER,31.8,1.34,3,31.89,5,deck
+78316,Mountable,Convention Center Boulevard,LOWER GARDEN DISTRICT,10.8,10.81,3,,0,ground
+78330,Drop Inlet (DOTD),Lafayette Street,TULANE - GRAVIER,26.6,-2.11,6,26.8,9,deck
+78670,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,26.4,,0,26.84,28,deck
+78746,Mountable,Leontine Street,WEST RIVERSIDE,10.1,10.11,6,,0,ground
+78865,Mountable,South Norman C Francis Parkway,GERT TOWN,12.9,,0,13.07,15,deck
+78920,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.7,-0.18,8,30.81,16,deck
+78938,Mountable,,LITTLE WOODS,21.7,,1,21.41,4,deck
+78986,Drop Inlet (DOTD),Montegut Street,ST. CLAUDE,19.7,,0,19.29,12,deck
+79121,Drop Inlet (DOTD),Old Gentilly Road,VIAVANT - VENETIAN ISLES,20.2,0.76,9,20.16,12,deck
+79135,Drop Inlet (DOTD),,GENTILLY WOODS,67.3,,0,66.88,10,deck
+79189,Drop Inlet (DOTD),,B. W. COOPER,30.2,,0,30.47,13,deck
+79240,Mountable,Almonaster Avenue,FLORIDA AREA,29.2,,0,29.42,13,deck
+79254,Drop Inlet (DOTD),Hope Street,ST. ROCH,19.5,,0,19.58,14,deck
+79261,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,26.5,,2,26.67,12,deck
+79450,Vertical No. 1 Grate(11.5x55),Franklin Avenue,ST. ROCH,16.2,-5.09,4,15.9,26,deck
+79469,Drop Inlet (DOTD),North Claiborne Avenue,TULANE - GRAVIER,30.5,-0.28,7,30.66,15,deck
+79515,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,35.5,,0,6.28,10,neither
+79571,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,30.7,-2.49,9,30.84,6,deck
+79625,Mountable,,DESIRE AREA,15.9,3.18,6,15.6,13,deck
+79856,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,26.6,-1.09,7,26.71,14,deck
+79870,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,29.0,-1.12,8,28.95,37,deck
+79875,Drop Inlet (DOTD),,DIXON,14.7,-3.36,11,15.05,30,deck
+79944,Vertical No. 1 Grate(11.5x55),Charlene Drive,READ BLVD WEST,16.7,-2.24,17,,0,neither
+79959,Vertical (DOTD),South Claiborne Avenue,CENTRAL BUSINESS DISTRICT,23.9,,2,23.93,8,deck
+79983,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,23.9,,0,23.82,11,deck
+80018,Vertical No. 1 Grate(11.5x55),Franklin Avenue,ST. ROCH,12.2,,0,12.03,8,deck
+80073,Mountable,Almonaster Avenue,DESIRE AREA,31.6,-0.7,3,32.36,9,deck
+80266,Vertical (DOTD),West Stadium Drive,CENTRAL BUSINESS DISTRICT,25.6,0.87,10,25.18,6,deck
+80414,Drop Inlet (DOTD),Convention Center Boulevard,LOWER GARDEN DISTRICT,11.0,11.39,6,,0,ground
+80432,Vertical (DOTD),,TULANE - GRAVIER,25.9,2.67,17,26.01,19,deck
+80458,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,16.1,,0,16.56,20,deck
+80462,Drop Inlet (DOTD),,DIXON,27.2,,0,52.64,15,neither
+80498,Mountable,Henry Clay Avenue,WEST RIVERSIDE,10.5,10.69,6,,0,ground
+80558,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.1,,2,24.27,8,deck
+80636,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,11.6,,0,11.96,3,deck
+80684,Drop Inlet (DOTD),,VIAVANT - VENETIAN ISLES,66.6,,0,66.11,10,deck
+80744,Mountable,,CENTRAL BUSINESS DISTRICT,14.1,14.18,5,,0,ground
+80781,Drop Inlet (DOTD),Howard Avenue,GERT TOWN,29.5,,0,30.38,19,deck
+80796,Drop Inlet (DOTD),,DIXON,27.3,,0,27.48,13,deck
+80808,Vertical No. 1 Grate(11.5x55),Annunciation Street,WEST RIVERSIDE,10.5,8.55,4,,0,neither
+80848,Drop Inlet (DOTD),Press Street,ST. CLAUDE,24.6,,0,24.23,15,deck
+80924,Drop Inlet (DOTD),Hope Street,ST. ROCH,19.3,,0,19.72,13,deck
+80942,Vertical (DOTD),South Claiborne Avenue,B. W. COOPER,22.8,,0,23.12,38,deck
+81011,Mountable,Soccer Field Drive,AUDUBON,19.5,19.49,8,,0,ground
+81025,Mountable,South Broad Street,GERT TOWN,30.0,,0,30.6,14,deck
+81040,Drop Inlet (DOTD),Elysian Fields Avenue,ST. ROCH,21.2,,0,21.28,16,deck
+81060,Drop Inlet (DOTD),,PINES VILLAGE,66.4,,0,66.26,14,deck
+81157,Mountable,,DESIRE AREA,33.2,,0,33.07,17,deck
+81158,Drop Inlet (DOTD),Chef Menteur Highway,PINES VILLAGE,24.9,2.75,10,24.59,30,deck
+81200,Drop Inlet (DOTD),South Claiborne Avenue,TULANE - GRAVIER,26.7,-1.46,9,26.89,13,deck
+81384,Drop Inlet (DOTD),,PINES VILLAGE,67.3,,0,67.07,14,deck
+81431,Vertical (DOTD),South Claiborne Avenue,TULANE - GRAVIER,24.5,,0,24.46,14,deck
+81512,Vertical No. 1 Grate(11.5x55),River Drive,AUDUBON,18.0,18.16,8,,0,ground
+81528,Drop Inlet (DOTD),North Claiborne Avenue,TREME - LAFITTE,29.1,-1.23,4,29.19,34,deck

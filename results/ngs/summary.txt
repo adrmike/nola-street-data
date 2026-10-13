@@ -1,0 +1,22 @@
+NGS marks in Orleans Parish (stCounty LA,ORLEANS): 832
+  vertSource: {'NOT PUB': 738, '(blank)': 82, 'GPS OBS': 9, 'LEVELING': 2, 'ADJUSTED': 1}
+  with a published NAVD88 orthoHt: 12  (vertEpoch: {'2009.55': 12})
+
+lidar (2021 QL1 ground) minus published mark height, ft:
+  AU3362 V 387                  59 = STAINLESS STEEL ROD IN SLEEVE (10 FT.+) GPS OBS   mark   0.72  lidar   1.23  diff  +0.51
+  AU2196 DISTRICT 1 A           49 = STAINLESS STEEL ROD W/O SLEEVE (10 FT.+ GPS OBS   mark  10.56  lidar  11.07  diff  +0.51
+  AT0760 V 375                  59 = STAINLESS STEEL ROD IN SLEEVE (10 FT.+) GPS OBS   mark   2.13  lidar   2.69  diff  +0.56
+  AU0429 A 148                  31 = SET IN A PAVEMENT SUCH AS STREET SIDEWA LEVELING  mark   5.58  lidar   none  diff    n/a
+  AU0668 M 152                  36 = SET IN A MASSIVE STRUCTURE              GPS OBS   mark  20.08  lidar  19.41  diff  -0.67
+  BJ1342 ALCO                   37 = SET IN A MASSIVE RETAINING WALL         GPS OBS   mark   5.84  lidar   3.82  diff  -2.02
+  BJ1400 AIRPORT                37 = SET IN A MASSIVE RETAINING WALL         ADJUSTED  mark   9.27  lidar   none  diff    n/a
+  BH1821 H 375                  49 = STAINLESS STEEL ROD W/O SLEEVE (10 FT.+ GPS OBS   mark  -6.43  lidar  -5.62  diff  +0.81
+  DO8512 MARY_289 LSU C4G CORS                                               GPS OBS   mark  10.76  lidar   2.73  diff  -8.03
+  BH1890 WASTE WELL 2 RESET     0 = UNSPECIFIED SETTING                      GPS OBS   mark   4.53  lidar   2.74  diff  -1.78
+  BH1134 E 3146                 9 = POST (STONE OR PRECAST CONCRETE)         GPS OBS   mark   5.12  lidar   4.91  diff  -0.20
+  BH1164 PIKE RESET             7 = SET IN TOP OF CONCRETE MONUMENT          LEVELING  mark   8.07  lidar   8.13  diff  +0.06
+
+ground-type settings (rod, pavement, post, concrete monument): n=6  median +0.51 ft  range -0.20 .. +0.81
+
+caveats: heights are epoch 2009.55, lidar Nov 2021 (12 years of subsidence); rod marks sit
+below grade in sleeves and disks sit on structures, so mark top != ground surface

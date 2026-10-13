@@ -1,0 +1,41 @@
+as of 2026-10-13 20:43 UTC
+source https://maps.dotd.la.gov/road/rest/services/Roads_and_Highways_OpenData/MapServer (layers 91 Ownership, 19 Parish); current events only (ToDate IS NULL)
+
+== Orleans local routes (RouteID 071_*): 7,447 events, 1,851.6 mi
+  ownership   4    1558.6 mi
+  ownership  26     291.1 mi
+  ownership   2       1.4 mi
+  ownership   1       0.6 mi
+  DataYear: {2020: 6705, None: 465, 2023: 170, 2022: 107}
+
+== Orleans state-system routes (RouteID 999_*, clipped to ParishFIPS 071): 342 route parts, 291.8 mi
+  ownership   1     291.2 mi
+  ownership   4       0.6 mi
+  by route (mi by ownership code):
+    999_I-10                     1: 104.5  4: 0.0
+    999_US 90                    1: 64.2
+    999_I-510                    1: 18.6
+    999_I-610                    1: 18.1
+    999_US 90 BUS                1: 14.9
+    999_LA 47                    1: 14.4
+    999_LA 428                   1: 10.4
+    999_US 11                    1: 8.3
+    999_LA 39                    1: 7.8
+    999_LA 46                    1: 7.0
+    999_US 61                    1: 4.8
+    999_LA 406                   1: 4.0
+    999_LA 3021                  1: 4.0
+    999_LA 407                   1: 3.2  4: 0.6
+    999_LA 1264                  1: 2.4
+    999_LA 611-9                 1: 1.3
+    999_LA 1253                  1: 1.2
+    999_LA 3139                  1: 1.0
+    999_LA 3019                  1: 0.9
+    999_LA 611-1                 1: 0.0
+
+== routes intersecting each lidar patch (route, ownership codes)
+  mid_city    11 routes; state-owned (code 1): 999_US 61
+  claiborne   18 routes; state-owned (code 1): 999_I-10, 999_US 90, 999_US 90 BUS
+  esplanade   12 routes; state-owned (code 1): none
+  nola_east    3 routes; state-owned (code 1): 999_I-10
+  poydras     19 routes; state-owned (code 1): none

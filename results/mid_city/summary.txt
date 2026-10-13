@@ -1,0 +1,30 @@
+ground points: 559,443  over 1452 x 1457 ft
+bridge deck points: 0
+manholes: 66  catch basins: 107  curb features: 1
+
+A/B. recorded vs lidar ground (lidar minus recorded):
+  manhole rims : n=57  median -0.52 ft  robust sd 0.23 ft  | share > 0: 2%
+  catch basins : n=79  median +0.09 ft  robust sd 0.22 ft  | share > 0: 62%
+  catch basins off by >5 ft (bad records): 0
+  catch basins 2.5-7 ft below lidar (invert-like): 0
+
+C. gutter profiles along mapped curb lines:
+  profiles: 40  stations with data: 4953
+  station noise (robust sd about a 30 ft running median): 0.036 ft
+  typical along-curb grade over 30 ft: 0.41%  (= 0.12 ft of fall per 30 ft)
+
+D. are inlets at low points? (median of 15-40 ft either side minus at-inlet; >0 = inlet is low)
+  inlets  : n=53  median +0.17 ft  robust sd 0.18 ft  | share > 0: 83%
+  control : n=82  median +0.00 ft  robust sd 0.13 ft  | share > 0: 50%
+  inlet minus control median: +0.17 ft
+
+E. inlet locations vs mapped curb lines (plausibility, not ground truth):
+  inlets: 107  median distance to curb line: 1.1 ft
+  within 3 ft: 94%  | 3-10 ft: 6%  | over 10 ft: 0%
+  inlet pairs closer than 3 ft (likely duplicates): 2
+  bridge deck within 10 ft: 0 inlets, 0 of the 0 over 10 ft from a curb line
+  by type (n, median ft to curb line, n over 10 ft, n with Elevation >5 ft off lidar, n with deck within 10 ft):
+    Vertical No. 1 Grate(11.5x55)    74     1.1     0     0     0
+    Vertical (DOTD)                  18     1.0     0     0     0
+    Mountable                        11     1.2     0     0     0
+    Drop Inlet (DOTD)                 4     0.7     0     0     0

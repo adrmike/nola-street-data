@@ -1,0 +1,31 @@
+where 'Elevation > 10': 1251 records, 146 tiles; lidar LA_2021GNO_1_C22 classes 2 and 17
+labels: deck = within 1.0 ft of bridge-deck lidar, ground = within 1.5 ft of ground lidar
+
+by recorded elevation
+                                    n   deck  ground  neither
+  10-15 ft                        242    129      85       28
+  15-20 ft                        206    139      53       14
+  over 20 ft                      803    741       8       54
+
+by type
+                                    n   deck  ground  neither
+  DOTD types                      777    690      37       50
+  other types                     474    319     109       46
+
+deck matches, recorded minus deck: median -0.09 ft, p05 -0.58, p95 +0.42
+
+neither: 96  (no deck points within 5 ft: 35, no ground points: 63)
+
+over 20 ft and deck, by street (top 12):
+  None                                  162
+  South Claiborne Avenue                120
+  North Claiborne Avenue                 69
+  South Broad Street                     42
+  Earhart Boulevard                      24
+  Poydras Street                         23
+  Lafayette Street                       23
+  Florida Avenue                         21
+  Tulane Avenue                          14
+  Chef Menteur Highway                   13
+  Canal Street                           13
+  Almonaster Avenue                      12

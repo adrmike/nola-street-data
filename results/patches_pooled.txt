@@ -1,0 +1,9 @@
+patch       rim n  rim med  rim rsd | basin n  basin med  basin rsd  >5ft | inlets low  control low | <=3ft of curb
+mid_city       57    -0.52     0.23 |      79      +0.09       0.22     0 |  44/53   83%   41/82   50% | 101/107  94%
+claiborne      42    -0.37     0.22 |      35      +0.24       0.29    19 |   8/13   62%    5/12   42% | 146/222  66%
+esplanade      60    -0.40     0.18 |      76      +0.08       0.22     0 |  48/52   92%   21/60   35% | 115/119  97%
+nola_east       4    +1.21     0.30 |      20      +1.21       0.34     0 |  12/12  100%   11/22   50% |  20/25   80%
+poydras        70    -0.24     0.22 |      57      +0.94       1.00     3 |  21/28   75%    9/14   64% | 121/137  88%
+
+pooled inlets at a low point: 133/158 (84%); control stations: 87/190 (46%)
+first four patches only: inlets 112/130 (86%); control 78/176 (44%)

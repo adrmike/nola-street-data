@@ -1,0 +1,27 @@
+ground points: 110,000  over 640 x 80 ft
+bridge deck points: 0
+manholes: 2  catch basins: 8  curb features: 1
+
+A/B. recorded vs lidar ground (lidar minus recorded):
+  manhole rims : n=2  median -0.02 ft  robust sd 0.01 ft  | share > 0: 0%
+  catch basins : n=8  median +0.09 ft  robust sd 0.03 ft  | share > 0: 100%
+  catch basins off by >5 ft (bad records): 0
+  catch basins 2.5-7 ft below lidar (invert-like): 0
+
+C. gutter profiles along mapped curb lines:
+  profiles: 2  stations with data: 412
+  station noise (robust sd about a 30 ft running median): 0.033 ft
+  typical along-curb grade over 30 ft: 0.22%  (= 0.07 ft of fall per 30 ft)
+
+D. are inlets at low points? (median of 15-40 ft either side minus at-inlet; >0 = inlet is low)
+  inlets  : n=8  median +0.08 ft  robust sd 0.02 ft  | share > 0: 88%
+  control : n=53  median -0.03 ft  robust sd 0.04 ft  | share > 0: 25%
+  inlet minus control median: +0.11 ft
+
+E. inlet locations vs mapped curb lines (plausibility, not ground truth):
+  inlets: 8  median distance to curb line: 0.5 ft
+  within 3 ft: 100%  | 3-10 ft: 0%  | over 10 ft: 0%
+  inlet pairs closer than 3 ft (likely duplicates): 0
+  bridge deck within 10 ft: 0 inlets, 0 of the 0 over 10 ft from a curb line
+  by type (n, median ft to curb line, n over 10 ft, n with Elevation >5 ft off lidar, n with deck within 10 ft):
+    (null)                            8     0.5     0     0     0

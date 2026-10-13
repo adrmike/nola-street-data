@@ -1,0 +1,25 @@
+layer,objectid,recorded_ft,lidar_ft,lidar_minus_recorded,n_pts,street
+manhole_rim,4237,-7.76382884,-6.788,0.976,9,
+manhole_rim,6957,-8.67256711,-7.297,1.376,7,
+manhole_rim,37538,-8.14667774,-7.113,1.034,9,
+manhole_rim,45634,-8.25811058,-6.762,1.496,6,
+catch_basin,1054,-8.5,-7.589,0.911,11,Read Boulevard
+catch_basin,1833,-9.4,-8.087,1.313,7,Read Boulevard
+catch_basin,3433,-8.9,-7.664,1.236,14,Read Boulevard
+catch_basin,12870,-9.0,-7.493,1.507,11,Interstate 10 Service Road South
+catch_basin,12872,-9.4,-8.045,1.355,5,Read Boulevard
+catch_basin,28810,-8.3,-7.119,1.181,5,Read Boulevard
+catch_basin,41436,-8.6,-7.352,1.248,5,Read Boulevard
+catch_basin,42488,-9.2,-7.464,1.736,13,Interstate 10 Service Road South
+catch_basin,45040,-8.4,-7.415,0.985,9,Interstate 10 Service Road South
+catch_basin,48525,-8.6,-7.904,0.696,9,Read Boulevard
+catch_basin,53277,-8.9,-7.923,0.977,9,Read Boulevard
+catch_basin,60114,-8.3,-7.369,0.931,6,Interstate 10 Service Road South
+catch_basin,62307,-8.3,-6.89,1.41,7,Read Boulevard
+catch_basin,65283,-8.1,-7.047,1.053,8,
+catch_basin,65488,-9.1,-7.438,1.662,11,Interstate 10 Service Road South
+catch_basin,69968,-9.0,-7.689,1.311,6,Read Boulevard
+catch_basin,75074,-8.8,-7.782,1.018,10,Read Boulevard
+catch_basin,76264,-8.7,-8.018,0.682,10,Read Boulevard
+catch_basin,79909,-9.4,-7.631,1.769,7,Interstate 10 Service Road South
+catch_basin,81046,-7.3,-6.545,0.755,5,Interstate 10 Service Road South

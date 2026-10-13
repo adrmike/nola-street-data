@@ -1,0 +1,8 @@
+Lakeview H&H study (DPW 724), Appendix C.2 survey vs 2021 QL1 lidar and City manholes (OpenGov_Drainage/1)
+surveyed structures with TOC: 189  types: {'dmh': 179, 'dmh drop inlet': 4, 'cb': 1, 'mh': 4, 'vault': 1}
+nearest City manhole: within 3 ft 11, within 10 ft 66, median 13.1 ft; matched with a usable RimEl_Ft: 66
+
+differences (ft):
+  lidar minus survey TOC                 n=186  median -0.18  robust sd 0.18  p05 -0.60  p95 +0.18
+  lidar minus City RimEl_Ft              n= 65  median -0.24  robust sd 0.31  p05 -0.69  p95 +0.25
+  survey TOC minus City RimEl_Ft         n= 66  median -0.03  robust sd 0.33  p05 -0.55  p95 +0.49

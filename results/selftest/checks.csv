@@ -1,0 +1,11 @@
+layer,objectid,recorded_ft,lidar_ft,lidar_minus_recorded,n_pts,street
+manhole_rim,100,-2.5500000000000003,-2.566,-0.016,44,
+manhole_rim,101,-2.5500000000000003,-2.574,-0.024,48,
+catch_basin,0,-3.0,-2.913,0.087,37,
+catch_basin,1,-3.0,-2.94,0.06,38,
+catch_basin,2,-3.0,-2.915,0.085,48,
+catch_basin,3,-3.0,-2.934,0.066,45,
+catch_basin,4,-3.0,-2.889,0.111,38,
+catch_basin,5,-3.0,-2.847,0.153,50,
+catch_basin,6,-3.0,-2.897,0.103,42,
+catch_basin,7,-3.0,-2.531,0.469,31,
