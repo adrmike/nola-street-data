@@ -50,7 +50,7 @@ What this shows:
 - **Evidence: the field holds surface elevation, not invert.** Real inverts would sit 3–6 ft below the surface. Only 1 of 2,828 basins in the random tiles did.
 - **Evidence: the values come from the 2023 Cyclomedia capture.** Every record with an elevation also carries a Cyclomedia `CMID` and a 2023 `CMrecordedat`. No record without a `CMID` has an elevation.
 - **Inference: the elevations aren't independent of the lidar.** They were probably sampled from Cyclomedia's mobile lidar, not surveyed. That explains why they track the 2021 lidar so closely.
-- **Evidence: the old "+20 ft tail" is elevated roadways.** Those 803 values are deck elevations of inlets on I-10, US 90 and their ramps. They are not errors and not depths. 1,009 inlets in all sit within 1 ft of 2021 bridge-deck points.
+- **Evidence: most elevations above 20 ft are elevated roadways.** 741 of the 803 values above 20 ft match bridge-deck lidar within 1 ft. They're deck elevations of inlets on I-10, US 90 and their ramps, not errors and not depths. 1,009 inlets in all sit within 1 ft of 2021 bridge-deck points.
 - **Evidence: there's a local pocket of invert-like values in the CBD.** In the Poydras patch, 17 of 60 basins sit 2.5–7 ft below the surface. They concentrate on Camp St (7 of 10), Poydras St (6 of 10) and Magazine St (3 of 8). Manhole rims in the same patch read normally (−0.24 ft).
 - **Hypothesis: that pocket came from a project's as-built inverts.** Unconfirmed.
 

@@ -60,6 +60,5 @@ On a synthetic street where every inlet truly sits at a low point, check D score
 ## Caveats
 
 - **Seeded EPQS sample.** `check_drainage.py --seed 1` picks the same records only while the layer counts stay the same.
-- **Earlier unseeded numbers are superseded.** The draft's EPQS figures (−0.23, +0.29, −28.43 ft) came from unseeded runs and can't be regenerated. These pages use the seeded run.
 - **Mixed EPQS sources.** EPQS returns the source raster's acquisition date. 12 of the 80 sampled points came from a 2017 raster, not 2021.
 - **Horizontal alignment.** Lidar goes EPSG:3857 → 3452 through PDAL, and City geometry is reprojected by the ArcGIS server. Inlets land a median 0.9–2.1 ft from the mapped curb lines in every patch, so the two paths agree to about a foot. That's inference, not a geodetic test.

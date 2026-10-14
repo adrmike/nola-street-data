@@ -8,7 +8,7 @@ Each item is labelled evidence (measured here, with a committed command) or infe
 
 - **Evidence: the 2021 public lidar resolves existing drainage.** Across five ~400 m patches, 84% of City inlets sit at gutter low points, against 46% of random curb stations. It's the best public surface, about 0.2 ft below surveyed manhole castings. [Lidar](datasets/lidar-2021.md)
 - **Evidence: catch basin "InvertElevation" is the street surface,** sampled during Cyclomedia's 2023 drive. It matches the Cyclomedia-linked `Z` to 0.1 ft, and in 120 random tiles only 1 of 2,828 basins sat at an invert-like depth. [Catch basins](datasets/catch-basins.md)
-- **Evidence: the "+20 ft tail" is real.** 741 of those 803 inlets sit on elevated roadways and match bridge-deck lidar within 1 ft. It isn't bad data or depth. [Catch basins](datasets/catch-basins.md)
+- **Evidence: most catch-basin elevations above 20 ft are elevated roadways.** 741 of those 803 inlets match bridge-deck lidar within 1 ft. They aren't bad data or depths. [Catch basins](datasets/catch-basins.md)
 - **Evidence: City elevations shift by area against the lidar, and rims and basins shift together.** Rims run −0.31 ft and basins +0.24 ft citywide, with r = 0.76 between per-tile medians. Read Blvd reads +1.2 ft on both. [Manholes](datasets/manholes.md)
 - **Inference: the shift lives in a shared reference,** the lidar surface or common vertical control, not in either layer. Subsidence would push the two layers apart.
 - **Evidence: depth data exists but isn't published.** City H&H studies describe surveyed inverts, a 2014 drainage GIS with inverts, and the City's SWMM models. One report publishes its 189-structure survey table. [H&H studies](datasets/hh-studies.md)

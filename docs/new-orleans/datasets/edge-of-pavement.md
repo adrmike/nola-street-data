@@ -32,7 +32,7 @@ On Claiborne, 50 of the 54 inlets more than 10 ft from a curb line have 2021 bri
 
 - **Evidence: off-curb inlets on Claiborne sit under or beside the I-10 deck,** and most of them have at-grade elevations.
 - **Inference: under the deck, the polygon doesn't trace the street-level curbs.** It was digitized from aerial imagery, which sees the deck, not the street beneath. Curb inlets more than 10 ft from a "curb" point at the line, not the inlet.
-- **Hypothesis, unconfirmed: some are neutral-ground drop inlets under the deck.** This was the earlier explanation. It can cover at most the 23 drop inlets.
+- **Hypothesis, unconfirmed: some are neutral-ground drop inlets under the deck.** It can cover at most the 23 drop inlets.
 
 ## Defects
 
