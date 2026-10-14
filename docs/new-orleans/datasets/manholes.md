@@ -55,16 +55,16 @@ Per-tile rim and basin medians correlate at r = 0.76.
 What this shows:
 
 - **Evidence: in Lakeview, the City rims agree with an independent survey.** The median difference is −0.03 ft. The surveyed castings themselves sit 0.18 ft above the lidar surface. So most of the "rims read high against lidar" gap there is geometry, not bad records.
-- **Evidence: the rim and basin layers shift together from area to area,** while the gap between them stays near 0.5 ft. The two layers come from different sources: rims from the older drainage GIS, basins from the 2023 Cyclomedia capture.
-- **Inference: the area-to-area variation is in something both layers share,** either the lidar surface or a common vertical control. Subsidence doesn't fit. Rims predate the 2021 lidar and basins postdate it, so subsidence would push the two offsets in opposite directions.
+- **Evidence: the rim and basin layers shift together from area to area,** while the gap between them stays near 0.5 ft.
+- **Inference: the area-to-area variation is in something both layers share,** either the lidar surface or a common vertical control. Subsidence fits poorly. Basins carry 2023 capture dates, after the 2021 lidar. If rims were set before 2021 (their dates are unknown), subsidence would push the two offsets in opposite directions.
 - **Evidence: Read Blvd's +1.2 ft is a local extreme.** NOLA East neighborhood medians for rims run from −0.94 (Pines Village) to +0.34 (Read Blvd West), with Little Woods at +0.06 over 9 tiles.
-- **Evidence: positions are approximate.** In Lakeview, surveyed manholes sit a median 13 ft from the nearest City manhole, with no systematic shift. That fits the Lakeview study's description of the 2014 drainage layer as "rubber-sheeted" with approximate locations.
+- **Evidence: positions are approximate in Lakeview.** Surveyed manholes sit a median 13 ft from the nearest City manhole; only 66 of 189 are within 10 ft. That fits the Lakeview study's description of the 2014 drainage layer as "rubber-sheeted" with approximate locations. It assumes the nearest City manhole is the same structure.
 
 ## Defects
 
-| Defect | Basis | Records affected | Reported upstream |
+| Defect | Basis | Records affected | Raised with data holder |
 |---|---|---|---|
-| `RimEl_Ft = -100` placeholder | [layer_stats.txt](../../../results/layer_stats.txt) | 93 | not yet |
+| `RimEl_Ft = -100` on 93 records, probably a placeholder | [layer_stats.txt](../../../results/layer_stats.txt) | 93 | not yet |
 | No datum, epoch or units stated | layer metadata | 48,317 | not yet |
 | Positions a median 13 ft from surveyed positions (Lakeview) | [survey_lakeview](../../../results/survey_lakeview) | one area; extent unknown | not yet |
 | No provenance: created and edit fields are empty | [layer_stats.txt](../../../results/layer_stats.txt) | 48,317 | not yet |

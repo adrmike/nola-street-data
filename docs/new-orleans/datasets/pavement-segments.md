@@ -34,7 +34,7 @@ As of 2026-10-13. These are the City's street segments: 25,129 block-level lines
 
 ## Defects
 
-| Defect | Basis | Records affected | Reported upstream |
+| Defect | Basis | Records affected | Raised with data holder |
 |---|---|---|---|
 | Lanes, speed, jurisdiction and condition fields are published empty | [layer_stats.txt](../../../results/layer_stats.txt) | 25,129 | not yet |
 | `FunctionalClassification` uses the string `'None'` instead of null | same | 17,148 | not yet |

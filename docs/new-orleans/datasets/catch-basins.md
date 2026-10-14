@@ -11,7 +11,7 @@ As of 2026-10-13. These are the City's inlet records: 81,602 points with locatio
 | Vertical datum, units | Not stated, and `Elevation_unit` is null on every record. Values track NAVD88 lidar in feet (inference) |
 | Records | 81,602 |
 | Source last modified | `last_edited_date` falls between 2026-09-04 23:09 and 2026-09-05 07:08 UTC on every record, which looks like a bulk load |
-| Verdict | Locations: good. `Elevation`: street surface at the grate, not invert. It comes from the 2023 Cyclomedia capture and sits within about 0.3 ft of the 2021 lidar. About 1,000 inlets on elevated roadways carry deck elevations |
+| Verdict | Locations: good. `Elevation`: street surface at the grate, not invert, within about 0.3 ft of the 2021 lidar. Probably captured in the 2023 Cyclomedia drive (inference). About 1,000 inlets on elevated roadways carry deck elevations |
 
 ## Fields
 
@@ -48,15 +48,15 @@ Offsets are lidar ground minus `Elevation`, in feet. Positive means the value si
 What this shows:
 
 - **Evidence: the field holds surface elevation, not invert.** Real inverts would sit 3–6 ft below the surface. Only 1 of 2,828 basins in the random tiles did.
-- **Evidence: the values come from the 2023 Cyclomedia capture.** Every record with an elevation also carries a Cyclomedia `CMID` and a 2023 `CMrecordedat`. No record without a `CMID` has an elevation.
-- **Inference: the elevations aren't independent of the lidar.** They were probably sampled from Cyclomedia's mobile lidar, not surveyed. That explains why they track the 2021 lidar so closely.
+- **Evidence: elevations and Cyclomedia records go together.** Every record with an elevation also carries a Cyclomedia `CMID` and a 2023 `CMrecordedat`, and no record without a `CMID` has an elevation.
+- **Inference: the elevations were captured in Cyclomedia's 2023 drive,** probably sampled from its mobile lidar rather than surveyed. That would explain why they track the 2021 lidar so closely, and why they aren't independent of it. The CBD pocket below is a counterexample: those records also carry Cyclomedia IDs, yet sit 2.5–7 ft below the street.
 - **Evidence: most elevations above 20 ft are elevated roadways.** 741 of the 803 values above 20 ft match bridge-deck lidar within 1 ft. They're deck elevations of inlets on I-10, US 90 and their ramps, not errors and not depths. 1,009 inlets in all sit within 1 ft of 2021 bridge-deck points.
 - **Evidence: there's a local pocket of invert-like values in the CBD.** In the Poydras patch, 17 of 60 basins sit 2.5–7 ft below the surface. They concentrate on Camp St (7 of 10), Poydras St (6 of 10) and Magazine St (3 of 8). Manhole rims in the same patch read normally (−0.24 ft).
 - **Hypothesis: that pocket came from a project's as-built inverts.** Unconfirmed.
 
 ## Defects
 
-| Defect | Basis | Records affected | Reported upstream |
+| Defect | Basis | Records affected | Raised with data holder |
 |---|---|---|---|
 | `Elevation` is aliased InvertElevation but holds surface elevation | lidar comparisons above | 71,053 | not yet |
 | No units: `Elevation_unit` is null | [layer_stats.txt](../../../results/layer_stats.txt) | 81,602 | not yet |
@@ -65,7 +65,7 @@ What this shows:
 | 1,049 Drainage/0 records are missing from the Iris layer | [iris_vs_drainage.txt](../../../results/iris_vs_drainage.txt) | 1,049 | not yet |
 | No provenance: `created_user` and `Installed` are empty, and every edit date falls in one 8-hour window | [layer_stats.txt](../../../results/layer_stats.txt) | 81,559 | not yet |
 
-Full write-ups are on the [errata page](../errata.md).
+These are our findings, not the publisher's. What we measured and what we infer are separated on the [errata page](../errata.md).
 
 ## Gaps
 

@@ -21,7 +21,7 @@ As of 2026-10-13. Most of the missing data was collected for public projects and
 
 These are drafts for Michael to send; nothing has been sent.
 
-1. **City GIS (gis@nola.gov): errata and the datum question.** Cover rows E1–E12 on the [errata page](errata.md). Ask for the vertical datum, epoch and source of `RimEl_Ft` and catch basin `Elevation`, and why `Elevation` is aliased InvertElevation.
+1. **City GIS (gis@nola.gov): errata and the datum question.** Cover rows E1–E11 on the [errata page](errata.md). Ask for the vertical datum, epoch and source of `RimEl_Ft` and catch basin `Elevation`, and why `Elevation` is aliased InvertElevation.
 2. **City records request: Cyclomedia.** Ask for the contract, license terms, deliverables and accuracy specification, plus the derived shapefiles named in the Lakeview data log.
 3. **City records request: drainage models and surveys.** Ask for the PCSWMM models, the 2014 adjusted drainage system GIS, DPW 723 Appendix B and the Batture CADD files.
 4. **DOTD records request: one pilot corridor.** Ask for drainage plan and as-built sheets.

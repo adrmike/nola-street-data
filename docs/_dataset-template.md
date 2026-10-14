@@ -34,10 +34,10 @@ As of YYYY-MM-DD. One sentence on what it holds and what it's good for.
 
 ## Defects
 
-| Defect | Basis | Records affected | Reported upstream |
+| Defect | Basis | Records affected | Raised with data holder |
 |---|---|---|---|
 
-Full write-ups are on the [errata page](../errata.md).
+Our findings, not the publisher's. Details on the [errata page](../errata.md).
 
 ## Gaps
 

@@ -2,7 +2,7 @@
 
 I want residents to be able to propose real changes to their own streets, with drawings an engineer can check instead of redraw. That has to start from public data, so this repo audits it: what New Orleans publishes about its streets and drainage, how good it actually is (measured, not stated), what's broken, what's missing, and where the missing stuff probably lives.
 
-It's a catalog, not a mirror. Pages link to the live City and USGS services, and every number on them comes from a script and a command in this repo. Defects get reported to City GIS before they get published here.
+It's a catalog, not a mirror. Pages link to the live City and USGS services, and every number on them comes from a script and a command in this repo. The [errata](docs/new-orleans/errata.md) are our findings, not official ones. We'd like to raise them with the data holders where we can find a contact.
 
 The write-up lives in [docs/](docs/). The [New Orleans catalog](docs/new-orleans/) has one page per dataset, all built from [the dataset template](docs/_dataset-template.md). The folder-per-place layout leaves room for Jefferson Parish or anywhere else later.
 

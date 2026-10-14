@@ -30,15 +30,15 @@ The test is check E: how far each City inlet sits from the nearest mapped curb l
 
 On Claiborne, 50 of the 54 inlets more than 10 ft from a curb line have 2021 bridge-deck points within 10 ft. 30 of the 54 are Vertical (DOTD) curb inlets. 23 are DOTD drop inlets.
 
-- **Evidence: off-curb inlets on Claiborne sit under or beside the I-10 deck,** and most of them have at-grade elevations.
-- **Inference: under the deck, the polygon doesn't trace the street-level curbs.** It was digitized from aerial imagery, which sees the deck, not the street beneath. Curb inlets more than 10 ft from a "curb" point at the line, not the inlet.
+- **Evidence: off-curb inlets on Claiborne sit under or beside the I-10 deck,** and none of the 54 has a deck-height elevation.
+- **Inference: under the deck, the polygon doesn't trace the street-level curbs.** It was digitized from aerial imagery, which sees the deck, not the street beneath. The inlet positions could also be off; this check can't tell which layer is wrong.
 - **Hypothesis, unconfirmed: some are neutral-ground drop inlets under the deck.** It can cover at most the 23 drop inlets.
 
 ## Defects
 
-| Defect | Basis | Records affected | Reported upstream |
+| Defect | Basis | Records affected | Raised with data holder |
 |---|---|---|---|
-| Curb lines under elevated roadways don't match street-level inlets | [claiborne](../../../results/claiborne) check E | one corridor measured | not yet |
+| Inlets under the I-10 deck sit far from the mapped curb lines; which layer is off is unknown | [claiborne](../../../results/claiborne) check E | one corridor measured | not yet |
 | 2013 imagery; no edit date on the service | catalog record | whole layer | not yet |
 | Layer name typo, "Edge of payment" | service metadata | n/a | not yet |
 

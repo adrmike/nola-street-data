@@ -7,7 +7,7 @@ As of 2026-10-13. Public data supports dimensionally honest street proposals in 
 Each item is labelled evidence (measured here, with a committed command) or inference (interpretation).
 
 - **Evidence: the 2021 public lidar resolves existing drainage.** Across five ~400 m patches, 84% of City inlets sit at gutter low points, against 46% of random curb stations. It's the best public surface, about 0.2 ft below surveyed manhole castings. [Lidar](datasets/lidar-2021.md)
-- **Evidence: catch basin "InvertElevation" is the street surface,** sampled during Cyclomedia's 2023 drive. It matches the Cyclomedia-linked `Z` to 0.1 ft, and in 120 random tiles only 1 of 2,828 basins sat at an invert-like depth. [Catch basins](datasets/catch-basins.md)
+- **Evidence: catch basin "InvertElevation" holds the street surface,** not inverts. In 120 random tiles, only 1 of 2,799 basins sat at an invert-like depth below the lidar. The values match the Cyclomedia-linked `Z` in the Iris layer to 0.1 ft. Inference: they were captured during Cyclomedia's 2023 drive. [Catch basins](datasets/catch-basins.md)
 - **Evidence: most catch-basin elevations above 20 ft are elevated roadways.** 741 of those 803 inlets match bridge-deck lidar within 1 ft. They aren't bad data or depths. [Catch basins](datasets/catch-basins.md)
 - **Evidence: City elevations shift by area against the lidar, and rims and basins shift together.** Rims run −0.31 ft and basins +0.24 ft citywide, with r = 0.76 between per-tile medians. Read Blvd reads +1.2 ft on both. [Manholes](datasets/manholes.md)
 - **Inference: the shift lives in a shared reference,** the lidar surface or common vertical control, not in either layer. Subsidence would push the two layers apart.
@@ -44,6 +44,6 @@ Licensing note: the City's ArcGIS services carry either no license text or a dis
 
 ## Pages
 
-- [Errata](errata.md): defects, to be reported to City GIS before publishing
+- [Errata](errata.md): possible defects we found, with what we measured kept separate from what we infer. These are our findings, not the publishers'
 - [Gaps and records requests](gaps.md)
 - [Methods](methods.md): every command behind every number

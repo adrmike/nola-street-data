@@ -34,7 +34,7 @@ The Lakeview study reports that its survey found many pipes recorded with the wr
 
 ## Defects
 
-| Defect | Basis | Records affected | Reported upstream |
+| Defect | Basis | Records affected | Raised with data holder |
 |---|---|---|---|
 | No units on `HEIGHT` / `WIDTH` | layer metadata | 72,959 | not yet |
 | No provenance dates | [layer_stats.txt](../../../results/layer_stats.txt) | 72,959 | not yet |
