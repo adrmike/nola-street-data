@@ -30,6 +30,8 @@ Every command, its output folder and the conventions are on the [methods page](d
 | `rim_map.py` | numpy, PDAL | Random tiles citywide: how rim and basin offsets vary by area |
 | `survey_rim_check.py` | numpy, PDAL, pdftotext | City rims and the lidar vs the survey table in a City H&H report |
 | `ngs_check.py` | numpy, PDAL | Lidar vs NGS survey marks with published heights |
+| `drain_lines_check.py` | stdlib | Are drain lines drawn routes or straight node-to-node links? |
+| `errata_layers.py` | stdlib; PDAL for `--rasters` | GIS layers and lidar rasters for checking the errata by eye ([how to view](results/gis/README.md)) |
 
 ```bash
 python3 scripts/layer_stats.py > results/layer_stats.txt

@@ -22,7 +22,7 @@ Each item is labelled evidence (measured here, with a committed command) or infe
 |---|---|---|---|---|---|
 | [Catch basins](datasets/catch-basins.md) | City GIS | 81,602 inlets: location, type, surface elevation | Surface elevation within ~0.3 ft of lidar; 1,009 deck inlets; one CBD pocket of invert-like values | CC0 (data.nola.gov copy) | Locations and relative grade, not depth |
 | [Manholes](datasets/manholes.md) | City GIS | 48,317 rims | Rims −0.31 ft vs lidar citywide, varying by area; −0.03 ft vs survey in Lakeview; positions ~13 ft off there | not stated | Surface control after per-area correction |
-| [Drain lines](datasets/drain-lines.md) | City GIS | 72,959 pipes: size, topology | `HEIGHT` on 96%; no inverts | not stated | Network and pipe size only |
+| [Drain lines](datasets/drain-lines.md) | City GIS | 72,959 straight node-to-node links: size, shape code | Not pipe alignments; 57% of box culverts lack a height; no inverts | not stated | Connectivity and pipe size only |
 | [Edge of Pavement](datasets/edge-of-pavement.md) | City GIS | Curb-line polygons, 2013 imagery | 66–97% of inlets within 3 ft; wrong under I-10 | not stated | Base map; verify on site |
 | [Pavement segments](datasets/pavement-segments.md) | City GIS | 25,129 blocks: width, right-of-way | Widths on 76%; lanes, speed, jurisdiction, condition empty | not stated | Starting widths only |
 | [2021 lidar](datasets/lidar-2021.md) | USGS / LaDOTD | Point cloud, DEM | NVA 7.86 cm stated; −0.18 ft vs 186 surveyed castings | Public domain | Vertical reference for existing conditions |

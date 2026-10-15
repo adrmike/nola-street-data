@@ -5,6 +5,7 @@ As of 2026-10-13. Most of the missing data was collected for public projects and
 | Gap | Probably lives in | Evidence it exists | How to get it | Status |
 |---|---|---|---|---|
 | Pipe and basin inverts, city streets | City PCSWMM models (13 pump-station areas); 2014 "adjusted drainage system" GIS; Batture LLC survey CADD files; DPW 723 Appendix B | [H&H studies](datasets/hh-studies.md): the reports describe and use all four | Records request to the City (DPW / Office of Resilience and Sustainability) | not sent |
+| Actual pipe alignments | as-built drawings; S&WB records | the public drain lines are straight node-to-node links ([drain lines](datasets/drain-lines.md)) | Same request | not sent |
 | Design-grade street surface: gutter profiles, cross slope, curb height | Cyclomedia 2023 mobile capture | Iris `CMssurl` links to Cyclomedia Street Smart; the City's [Cyclomedia release](https://www.cyclomedia.com/it/node/786) describes ~2,000 miles | Records request: contract, license terms, deliverables list | not sent |
 | Current curb and sidewalk geometry | "Pavement Edge (Cyclomedia)" and "Sidewalks (Cyclomedia)" shapefiles; JIRR design surveys | Lakeview H&H data log, items 43–44 | Same request as above | not sent |
 | Cyclomedia-derived manholes | "Manholes (Cyclomedia)" shapefile | Lakeview H&H data log, item 42 | Same request | not sent |
@@ -21,7 +22,7 @@ As of 2026-10-13. Most of the missing data was collected for public projects and
 
 These are drafts for Michael to send; nothing has been sent.
 
-1. **City GIS (gis@nola.gov): errata and the datum question.** Cover rows E1–E11 on the [errata page](errata.md). Ask for the vertical datum, epoch and source of `RimEl_Ft` and catch basin `Elevation`, and why `Elevation` is aliased InvertElevation.
+1. **City GIS (gis@nola.gov): errata and the datum question.** Cover rows E1–E13 on the [errata page](errata.md). Ask for the vertical datum, epoch and source of `RimEl_Ft` and catch basin `Elevation`, and why `Elevation` is aliased InvertElevation.
 2. **City records request: Cyclomedia.** Ask for the contract, license terms, deliverables and accuracy specification, plus the derived shapefiles named in the Lakeview data log.
 3. **City records request: drainage models and surveys.** Ask for the PCSWMM models, the 2014 adjusted drainage system GIS, DPW 723 Appendix B and the Batture CADD files.
 4. **DOTD records request: one pilot corridor.** Ask for drainage plan and as-built sheets.

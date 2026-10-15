@@ -18,7 +18,7 @@ City services are live, so City-side counts drift as records get edited. Lidar r
 | Output | Command | Reads |
 |---|---|---|
 | [layer_stats.txt](../../results/layer_stats.txt) | `python3 scripts/layer_stats.py > results/layer_stats.txt` | City GIS |
-| [iris_vs_drainage.txt](../../results/iris_vs_drainage.txt) | `python3 scripts/compare_iris.py > results/iris_vs_drainage.txt` | City GIS |
+| [iris_vs_drainage.txt](../../results/iris_vs_drainage.txt), [iris_drainage_only.csv](../../results/iris_drainage_only.csv) | `python3 scripts/compare_iris.py > results/iris_vs_drainage.txt` | City GIS |
 | [epqs/sample.txt](../../results/epqs/sample.txt) | `python3 scripts/check_drainage.py 40 --seed 1 > results/epqs/sample.txt` | City GIS, USGS EPQS |
 | [epqs/tail.txt](../../results/epqs/tail.txt) | `python3 scripts/check_drainage.py 40 --tail --seed 1 > results/epqs/tail.txt` | City GIS, USGS EPQS |
 | [mid_city/](../../results/mid_city) | `python3 scripts/block_lidar_check.py --out results/mid_city` | City GIS, 2021 lidar |
@@ -33,6 +33,9 @@ City services are live, so City-side counts drift as records get edited. Lidar r
 | [survey_lakeview/](../../results/survey_lakeview) | `curl -o /tmp/lakeview.pdf https://nola.gov/nola/media/Resilience/CNO_HHLV_Report_FINAL_20250401.pdf`<br>`python3 scripts/survey_rim_check.py --pdf /tmp/lakeview.pdf --out results/survey_lakeview` | City report (232 MB), City GIS, 2021 lidar |
 | [ngs/](../../results/ngs) | `python3 scripts/ngs_check.py --out results/ngs` | NGS API, 2021 lidar |
 | [dotd_ownership.txt](../../results/dotd_ownership.txt) | `python3 scripts/dotd_ownership.py > results/dotd_ownership.txt` | LA DOTD |
+| [drain_lines/mid_city/](../../results/drain_lines/mid_city) | `python3 scripts/drain_lines_check.py --center 29.96375,-90.0965 --size 914 --out results/drain_lines/mid_city` | City GIS |
+| [drain_lines/tiles/](../../results/drain_lines/tiles) | `python3 scripts/drain_lines_check.py --tiles 40 --seed 1 --out results/drain_lines/tiles` | City GIS |
+| [gis/](../../results/gis) | `python3 scripts/errata_layers.py --out results/gis --rasters claiborne` | committed results, City GIS, LA DOTD, 2021 lidar (rasters) |
 
 Lidar patches stream 10–20 MB of points into `<out>/ground.csv`. That file is not committed. `--reuse` reruns the analysis on it without streaming again. The exact PDAL bounds are in each folder's `ground.csv.pipeline.json`.
 

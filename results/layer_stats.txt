@@ -1,4 +1,4 @@
-as of 2026-10-13 20:53 UTC
+as of 2026-10-14 19:36 UTC
 source https://maps.nola.gov/server/rest/services/OpenGov/OpenGov_Drainage/MapServer
 
 == Catch basins (layer 0)
@@ -44,16 +44,16 @@ source https://maps.nola.gov/server/rest/services/OpenGov/OpenGov_Drainage/MapSe
   Florida Avenue                                    21
   Almonaster Avenue                                 20
   Tulane Avenue                                     15
-  Chef Menteur Highway                              13
   Canal Street                                      13
+  Chef Menteur Highway                              13
   Chef Menteur Hwy                                  12
-  Howard Avenue                                     11
   Hope Street                                       11
+  Howard Avenue                                     11
+  South Galvez Street                               10
   Bolivar Street                                    10
   Constitution Place                                10
-  South Galvez Street                               10
-  Old Gentilly Road                                  8
   Elysian Fields Avenue                              8
+  Old Gentilly Road                                  8
 
 -- Neighborhood, tail records (top 10)
   TULANE - GRAVIER                                 255
@@ -83,6 +83,15 @@ source https://maps.nola.gov/server/rest/services/OpenGov/OpenGov_Drainage/MapSe
   HEIGHT populated (not null, not 0)            70,315   96.4%
   WIDTH populated (not null, not 0)              3,392    4.6%
   most common HEIGHT values (value, n)         [(10.0, 16661), (15.0, 14006), (18.0, 10048), (12.0, 8073), (21.0, 6331), (24.0, 6101), (30.0, 1839), (36.0, 1769), (27.0, 1641), (42.0, 519)]
+  coded domains published for layer 2          none
+  PROFILE: n, HEIGHT min-max, WIDTH min-max, n HEIGHT missing (null or 0), n WIDTH missing, n both missing
+    C         68,615  H 0-116  W 0-0  H missing      1  W missing 68,615  both     1
+    B          2,739  H 0-192  W 0-341  H missing  1,558  W missing     37  both     1
+    O            789  H 0-84  W 0-1164  H missing    741  W missing    566  both   566
+    E            467  H 10-78  W 12-122  H missing      0  W missing      0  both     0
+    W            150  H 0-0  W 0-0  H missing    150  W missing    150  both   150
+    D            143  H 0-48  W 0-0  H missing    142  W missing    143  both   142
+    U             56  H 0-10  W 0-0  H missing     52  W missing     56  both    52
   invert or elevation fields                   none
   all fields                                   OBJECTID, FROM_NODE, TO_NODE, TYPE, PROFILE, HEIGHT, WIDTH, LENGTH, UPSTREAM, SYSTEM, Label, PIPEID, NODEID, GISID, DPWZONE, BASIN, JIDSTLAB, CD2015x, CD2025x, Shape, Shape.STLength(), created_user, created_date, last_edited_user, last_edited_date, GlobalID
   created_date range                           null .. null  (null on 72,959)
@@ -113,7 +122,7 @@ source https://maps.nola.gov/server/rest/services/OpenGov/OpenGov_Drainage/MapSe
   Width_unit values                            [('ft', 25129)]
   FunctionalClassification                     [('None', 17148), ('Minor Arterial', 3076), ('Major Collector', 2444), ('Principal Arterial', 1233), ('Interstate', 540), ('Minor Collector', 494), ('', 186), ('X', 8)]
   created_date range                           null .. null  (null on 25,129)
-  last_edited_date range                       2026-07-06 23:29 UTC .. 2026-10-13 15:21 UTC  (null on 0)
+  last_edited_date range                       2026-07-06 23:29 UTC .. 2026-10-14 19:29 UTC  (null on 0)
 
 == Edge of Pavement polygon (https://maps.nola.gov/server/rest/services/Basemap/Vector_Basemap/FeatureServer/2)
   layer name                                   Edge of payment

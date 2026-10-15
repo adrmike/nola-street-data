@@ -43,7 +43,8 @@ Offsets are lidar ground minus `Elevation`, in feet. Positive means the value si
 | Inlets at a gutter low point (check D) | 5 patches | 158 | 133 (84%) vs 46% of control stations | | [patches_pooled.txt](../../../results/patches_pooled.txt) |
 | `Elevation` > 20 ft within 1 ft of bridge-deck lidar | citywide | 803 | 741 (92%); recorded minus deck median −0.09 ft | | [deck_check](../../../results/deck_check) |
 | `Elevation` 10–20 ft within 1 ft of bridge deck | citywide | 448 | 268 | | same |
-| Invert-like offset, +2.5 to +7 ft | 120 random tiles | 2,828 | 1 | | [rim_map/records.csv](../../../results/rim_map/records.csv) |
+| Invert-like offset, +2.5 to +7 ft | 120 random tiles | 2,828 | 1 | | [rim_map/summary.txt](../../../results/rim_map/summary.txt) |
+| Field check of positions, by eye | One residential block (location withheld) | one block | Inlet positions match the GIS closely | | Michael McCoy, October 2026; visual, not measured |
 
 What this shows:
 

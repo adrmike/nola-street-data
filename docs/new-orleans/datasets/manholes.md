@@ -38,6 +38,7 @@ Offsets are lidar ground minus `RimEl_Ft`, in feet. Negative means the record si
 | Field survey top of casting minus `RimEl_Ft` | Lakeview, Batture LLC survey | 66 | −0.03 | 0.33 | [survey_lakeview](../../../results/survey_lakeview) |
 | Lidar minus survey top of casting | same | 186 | −0.18 | 0.18 | same |
 | Survey position to nearest City manhole | same | 189 | median 13.1 ft; 66 within 10 ft | | same |
+| Field check of positions, by eye | One residential block (location withheld) | one block | Manhole positions match the GIS closely | | Michael McCoy, October 2026; visual, not measured |
 
 ### By area
 

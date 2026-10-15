@@ -127,6 +127,18 @@ def drain_lines():
     line("HEIGHT populated (not null, not 0)", count(2, POP.format(f="HEIGHT")), total)
     line("WIDTH populated (not null, not 0)", count(2, POP.format(f="WIDTH")), total)
     print(f"  {'most common HEIGHT values (value, n)':<44} {groups(2, POP.format(f='HEIGHT'), 'HEIGHT')[:10]}")
+    dom = get(f"{BASE}/queryDomains", {"layers": "[2]", "f": "json"}).get("domains")
+    print(f"  {'coded domains published for layer 2':<44} {dom or 'none'}")
+    print("  PROFILE: n, HEIGHT min-max, WIDTH min-max, n HEIGHT missing (null or 0), n WIDTH missing, n both missing")
+    hmiss = dict(groups(2, "HEIGHT IS NULL OR HEIGHT = 0", "PROFILE"))
+    wmiss = dict(groups(2, "WIDTH IS NULL OR WIDTH = 0", "PROFILE"))
+    bmiss = dict(groups(2, "(HEIGHT IS NULL OR HEIGHT = 0) AND (WIDTH IS NULL OR WIDTH = 0)", "PROFILE"))
+    rows = stats(2, "1=1", [("count", "OBJECTID", "n"), ("min", "HEIGHT", "hlo"), ("max", "HEIGHT", "hhi"),
+                            ("min", "WIDTH", "wlo"), ("max", "WIDTH", "whi")], "PROFILE")
+    for r in sorted(rows, key=lambda r: -r["n"]):
+        p = r["PROFILE"]
+        print(f"    {lbl(p):<8} {r['n']:>7,}  H {r['hlo']:g}-{r['hhi']:g}  W {r['wlo']:g}-{r['whi']:g}  "
+              f"H missing {hmiss.get(p, 0):>6,}  W missing {wmiss.get(p, 0):>6,}  both {bmiss.get(p, 0):>5,}")
     fields = [f["name"] for f in get(f"{BASE}/2", {"f": "json"})["fields"]]
     inv = [f for f in fields if "inv" in f.lower() or "elev" in f.lower()]
     print(f"  {'invert or elevation fields':<44} {', '.join(inv) or 'none'}")

@@ -6,6 +6,8 @@ As of 2026-10-13.
 
 We'd like to raise these with the data holders where we can find a contact. The last column tracks that.
 
+To check any row by eye, the [GIS layers](../../results/gis) put each item on a map. Their README has QGIS setup steps.
+
 ## Possible defects in City data
 
 | ID | Dataset | What we measured | What we take it to mean | Records | Raised with data holder |
@@ -21,6 +23,8 @@ We'd like to raise these with the data holders where we can find a contact. The 
 | E9 | [Drain lines](datasets/drain-lines.md) | `HEIGHT` and `WIDTH` carry no units. Created and edit dates are null on every record ([layer_stats.txt](../../results/layer_stats.txt)) | `HEIGHT` values (10, 15, 18, 12, 21, 24 …) look like pipe diameters in inches | 72,959 | not yet |
 | E10 | [Edge of Pavement](datasets/edge-of-pavement.md) | On S Claiborne, 54 of 222 inlets sit more than 10 ft from the mapped curb line. 50 of those 54 have bridge-deck lidar within 10 ft. Other patches have 0–6 such inlets. The layer is named "Edge of payment" ([claiborne](../../results/claiborne)) | Under the I-10 deck, the curb polygon probably traces what aerial imagery saw, not the street-level curbs. Inlet positions could also be off; this check can't tell which layer is wrong | one corridor | not yet |
 | E11 | [Pavement segments](datasets/pavement-segments.md) | `NumberofLanes`, `SpeedZone`, `Jurisdiction` and both OCI fields are empty on every record. `FunctionalClassification` holds the string `'None'` on 17,148 ([layer_stats.txt](../../results/layer_stats.txt)) | These fields are in the schema but carry no data | 25,129 | not yet |
+| E12 | Drain lines | 2,644 lines have no `HEIGHT`, nearly all of them non-circular: 1,558 of 2,739 `PROFILE` B lines, 741 of 789 O, and all 150 W. No coded domain defines the `PROFILE` codes ([layer_stats.txt](../../results/layer_stats.txt)) | Most box culverts have no recorded height, so their capacity can't be computed. B, O and E look like box, open channel and elliptical, judged by which dimensions they carry. W, D and U are unknown | 2,644 | not yet |
+| E13 | Drain lines | In a 3,000 ft box in Mid-City and in 40 random tiles, 1,355 of 1,356 lines are straight two-vertex segments. 76–78% of line ends sit within 1 ft of a manhole or inlet. `LENGTH` matches the drawn length within 1% on 82–90% of lines ([drain_lines](../../results/drain_lines)) | The lines are schematic node-to-node links, not pipe alignments, and `LENGTH` is computed from the drawing. Nothing in the layer says so | 72,959 | not yet |
 
 ## Open questions
 

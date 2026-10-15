@@ -1,0 +1,15 @@
+40 random 250 m tiles (seed 1) of 2920 with >= 5 manholes
+lines fully inside: 812  (manholes + basins in the areas: 1679)
+
+vertices per line: 2: 811, 3: 1
+  straight two-vertex, single-part lines: 811 of 812
+  multi-part lines: 0
+
+line ends to nearest manhole or basin (ft): n=1624  median 0.00  within 1 ft 76%  within 3 ft 76%  over 10 ft 18%
+  nearest is a manhole: 1418, a basin: 206
+  ends more than 3 ft from any node: 388; of those, on another drain line (within 1 ft): 192
+  neither: 196 (12% of ends); distance to nearest node median 12.9 ft, p25-p75 8.9-23.1 ft
+
+LENGTH / drawn length: n=812  median 1.000  within 0.99-1.01 82%
+
+PROFILE in these lines: C: 760, B: 31, E: 14, O: 7

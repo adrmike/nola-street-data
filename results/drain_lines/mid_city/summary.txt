@@ -1,0 +1,15 @@
+box 914 m square centred 29.96375,-90.0965
+lines fully inside: 544  (manholes + basins in the areas: 872)
+
+vertices per line: 2: 544
+  straight two-vertex, single-part lines: 544 of 544
+  multi-part lines: 0
+
+line ends to nearest manhole or basin (ft): n=1088  median 0.00  within 1 ft 78%  within 3 ft 79%  over 10 ft 17%
+  nearest is a manhole: 935, a basin: 153
+  ends more than 3 ft from any node: 232; of those, on another drain line (within 1 ft): 97
+  neither: 135 (12% of ends); distance to nearest node median 12.8 ft, p25-p75 9.6-20.0 ft
+
+LENGTH / drawn length: n=544  median 1.000  within 0.99-1.01 90%
+
+PROFILE in these lines: C: 530, B: 14

@@ -7,10 +7,13 @@ Joined on GISID. Reports overlap, position differences, Z vs Elevation, the +20 
 and Cyclomedia field coverage.
 
 Stdlib only. Usage:  python3 scripts/compare_iris.py > results/iris_vs_drainage.txt
+Also writes results/iris_drainage_only.csv (records in Drainage/0 with no Iris/0 match).
 """
 import collections
+import csv
 import datetime as dt
 import math
+import os
 import statistics
 
 from check_drainage import BASE, get
@@ -69,8 +72,14 @@ if __name__ == "__main__":
               f"records sharing a GISID: {dup:,}")
     keys = [k for k in d if k and k in i and len(d[k]) == 1 and len(i[k]) == 1]
     print(f"  GISIDs unique in both and matched: {len(keys):,}")
-    print(f"  GISIDs only in Drainage/0: {sum(1 for k in d if k and k not in i):,}  "
+    only_d = sorted((d[k][0]["attributes"]["OBJECTID"], k) for k in d if k and k not in i)
+    print(f"  GISIDs only in Drainage/0: {len(only_d):,}  "
           f"only in Iris/0: {sum(1 for k in i if k and k not in d):,}")
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "iris_drainage_only.csv"),
+              "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["objectid", "gisid"])
+        w.writerows(only_d)
 
     print("\n== matched records: position (ft, state plane)")
     dist, xy_vs_shape = [], []
